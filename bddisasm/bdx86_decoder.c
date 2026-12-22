@@ -2860,7 +2860,7 @@ NdDecodeWithContextMini(
 {
     ND_INTERNAL_CONTEXT iCtx;
     ND_SIZET toFetch;
-    ND_UINT8 iBytes[ND_MAX_INSTRUCTION_LENGTH];
+    ND_UINT8 iBytes[ND_MAX_INSTRUCTION_LENGTH] = { 0 };
     const ND_UINT8 *iCode = ND_NULL;
 
     // validate
