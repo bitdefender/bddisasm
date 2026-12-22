@@ -37,7 +37,7 @@ Note that the version available on vcpkg may not always be the latest.
 
 This is the recommended way of using the library.
 
-Prerequesites:
+Prerequisites:
 
 - CMake 3.16 or newer (older version may work, but they have not been tested)
 - Ninja (optional, but recommended, especially on Windows)
