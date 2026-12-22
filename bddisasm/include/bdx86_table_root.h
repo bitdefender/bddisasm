@@ -212,14 +212,14 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_f7_modrmreg_02_leaf =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_f7_modrmreg_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2660, // TEST Ev,Iz
+    2652, // TEST Ev,Iz
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_f7_modrmreg_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2659, // TEST Ev,Iz
+    2651, // TEST Ev,Iz
     0,
 };
 
@@ -284,14 +284,14 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_f6_modrmreg_02_leaf =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_f6_modrmreg_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2658, // TEST Eb,Ib
+    2650, // TEST Eb,Ib
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_f6_modrmreg_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2657, // TEST Eb,Ib
+    2649, // TEST Eb,Ib
     0,
 };
 
@@ -2448,15 +2448,40 @@ const ND_TABLE_MODRM_REG gLegacyMap_opcode_d8_modrmreg =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_d7_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4162, // XLATB
+    4156, // XLATB
     0,
 };
 
-const ND_TABLE_INSTRUCTION gLegacyMap_opcode_d6_leaf = 
+const ND_TABLE_INSTRUCTION gLegacyMap_opcode_d6_auxiliary_05_leaf = 
+{
+    ND_ILUT_INSTRUCTION,
+    2688, // UDB
+    0,
+};
+
+const ND_TABLE_INSTRUCTION gLegacyMap_opcode_d6_auxiliary_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
     2224, // SALC
     0,
+};
+
+const ND_TABLE_AUXILIARY gLegacyMap_opcode_d6_auxiliary = 
+{
+    ND_ILUT_AUXILIARY,
+    0,
+    {
+        /* 00 */ (const void *)&gLegacyMap_opcode_d6_auxiliary_00_leaf,
+        /* 01 */ (const void *)ND_NULL,
+        /* 02 */ (const void *)ND_NULL,
+        /* 03 */ (const void *)ND_NULL,
+        /* 04 */ (const void *)ND_NULL,
+        /* 05 */ (const void *)&gLegacyMap_opcode_d6_auxiliary_05_leaf,
+        /* 06 */ (const void *)ND_NULL,
+        /* 07 */ (const void *)ND_NULL,
+        /* 08 */ (const void *)ND_NULL,
+        /* 09 */ (const void *)ND_NULL,
+    }
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_d5_no64_00_leaf = 
@@ -2875,7 +2900,7 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_c8_leaf =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_c7_modrmreg_07_modrmmod_01_modrmrm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4149, // XBEGIN Jz
+    4143, // XBEGIN Jz
     0,
 };
 
@@ -2931,7 +2956,7 @@ const ND_TABLE_MODRM_REG gLegacyMap_opcode_c7_modrmreg =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_c6_modrmreg_07_modrmmod_01_modrmrm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4146, // XABORT Ib
+    4140, // XABORT Ib
     0,
 };
 
@@ -3735,14 +3760,14 @@ const ND_TABLE_AUXILIARY gLegacyMap_opcode_aa_auxiliary =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_a9_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2656, // TEST rAX,Iz
+    2648, // TEST rAX,Iz
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_a8_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2655, // TEST AL,Ib
+    2647, // TEST AL,Ib
     0,
 };
 
@@ -4207,7 +4232,7 @@ const ND_TABLE_DSIZE gLegacyMap_opcode_9c_dsize =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_9b_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4127, // WAIT
+    4121, // WAIT
     0,
 };
 
@@ -4300,56 +4325,56 @@ const ND_TABLE_DSIZE gLegacyMap_opcode_98_dsize =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_97_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4159, // XCHG Zv,rAX
+    4153, // XCHG Zv,rAX
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_96_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4158, // XCHG Zv,rAX
+    4152, // XCHG Zv,rAX
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_95_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4157, // XCHG Zv,rAX
+    4151, // XCHG Zv,rAX
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_94_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4156, // XCHG Zv,rAX
+    4150, // XCHG Zv,rAX
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_93_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4155, // XCHG Zv,rAX
+    4149, // XCHG Zv,rAX
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_92_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4154, // XCHG Zv,rAX
+    4148, // XCHG Zv,rAX
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_91_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4153, // XCHG Zv,rAX
+    4147, // XCHG Zv,rAX
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_90_auxiliary_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4152, // XCHG Zv,rAX
+    4146, // XCHG Zv,rAX
     0,
 };
 
@@ -4540,28 +4565,28 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_88_leaf =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_87_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4151, // XCHG Ev,Gv
+    4145, // XCHG Ev,Gv
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_86_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4150, // XCHG Eb,Gb
+    4144, // XCHG Eb,Gb
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_85_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2654, // TEST Ev,Gv
+    2646, // TEST Ev,Gv
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_84_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2653, // TEST Eb,Gb
+    2645, // TEST Eb,Gb
     0,
 };
 
@@ -4575,7 +4600,7 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_83_modrmreg_07_leaf =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_83_modrmreg_06_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4194, // XOR Ev,Ib
+    4188, // XOR Ev,Ib
     0,
 };
 
@@ -4656,7 +4681,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_82_modrmreg_07_no64 =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_82_modrmreg_06_no64_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4193, // XOR Eb,Ib
+    4187, // XOR Eb,Ib
     0,
 };
 
@@ -4791,7 +4816,7 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_81_modrmreg_07_leaf =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_81_modrmreg_06_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4192, // XOR Ev,Iz
+    4186, // XOR Ev,Iz
     0,
 };
 
@@ -4863,7 +4888,7 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_80_modrmreg_07_leaf =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_80_modrmreg_06_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4191, // XOR Eb,Ib
+    4185, // XOR Eb,Ib
     0,
 };
 
@@ -6298,42 +6323,42 @@ const ND_TABLE_FILTER gLegacyMap_opcode_37_no64 =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_35_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4190, // XOR rAX,Iz
+    4184, // XOR rAX,Iz
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_34_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4189, // XOR AL,Ib
+    4183, // XOR AL,Ib
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_33_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4188, // XOR Gv,Ev
+    4182, // XOR Gv,Ev
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_32_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4187, // XOR Gb,Eb
+    4181, // XOR Gb,Eb
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_31_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4186, // XOR Ev,Gv
+    4180, // XOR Ev,Gv
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_30_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4185, // XOR Eb,Gb
+    4179, // XOR Eb,Gb
     0,
 };
 
@@ -6604,7 +6629,7 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_10_leaf =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ff_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2693, // UD0 Gd,Ed
+    2685, // UD0 Gd,Ed
     0,
 };
 
@@ -8027,7 +8052,7 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_07_prefix_00_
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_07_prefix_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3416, // VMPTRST Mq
+    3409, // VMPTRST Mq
     0,
 };
 
@@ -8072,7 +8097,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_c7_modrmreg_06_prefix_02_modrm
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_06_prefix_02_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3434, // VMXON Mq
+    3427, // VMXON Mq
     0,
 };
 
@@ -8096,7 +8121,7 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_06_prefix_01_
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_06_prefix_01_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3272, // VMCLEAR Mq
+    3265, // VMCLEAR Mq
     0,
 };
 
@@ -8120,7 +8145,7 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_06_prefix_00_
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_06_prefix_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3415, // VMPTRLD Mq
+    3408, // VMPTRLD Mq
     0,
 };
 
@@ -8149,7 +8174,7 @@ const ND_TABLE_MPREFIX gLegacyMap_opcode_0f_opcode_c7_modrmreg_06_prefix =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_05_prefix_00_modrmmod_00_auxiliary_04_norex2_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4231, // XSAVES64 M?
+    4225, // XSAVES64 M?
     0,
 };
 
@@ -8165,7 +8190,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_c7_modrmreg_05_prefix_00_modrm
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_05_prefix_00_modrmmod_00_auxiliary_00_norex2_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4230, // XSAVES M?
+    4224, // XSAVES M?
     0,
 };
 
@@ -8221,7 +8246,7 @@ const ND_TABLE_MPREFIX gLegacyMap_opcode_0f_opcode_c7_modrmreg_05_prefix =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_04_prefix_00_modrmmod_00_auxiliary_04_norex2_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4227, // XSAVEC64 M?
+    4221, // XSAVEC64 M?
     0,
 };
 
@@ -8237,7 +8262,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_c7_modrmreg_04_prefix_00_modrm
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_04_prefix_00_modrmmod_00_auxiliary_00_norex2_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4226, // XSAVEC M?
+    4220, // XSAVEC M?
     0,
 };
 
@@ -8293,7 +8318,7 @@ const ND_TABLE_MPREFIX gLegacyMap_opcode_0f_opcode_c7_modrmreg_04_prefix =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_03_prefix_00_modrmmod_00_auxiliary_04_norex2_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4223, // XRSTORS64 M?
+    4217, // XRSTORS64 M?
     0,
 };
 
@@ -8309,7 +8334,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_c7_modrmreg_03_prefix_00_modrm
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c7_modrmreg_03_prefix_00_modrmmod_00_auxiliary_00_norex2_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4222, // XRSTORS M?
+    4216, // XRSTORS M?
     0,
 };
 
@@ -8624,14 +8649,14 @@ const ND_TABLE_MPREFIX gLegacyMap_opcode_0f_opcode_c2_prefix =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c1_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4148, // XADD Ev,Gv
+    4142, // XADD Ev,Gv
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_c0_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4147, // XADD Eb,Gb
+    4141, // XADD Eb,Gb
     0,
 };
 
@@ -8684,7 +8709,7 @@ const ND_TABLE_AUXILIARY gLegacyMap_opcode_0f_opcode_bd_auxiliary =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_bc_auxiliary_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2687, // TZCNT Gv,Ev
+    2679, // TZCNT Gv,Ev
     0,
 };
 
@@ -8767,7 +8792,7 @@ const ND_TABLE_MODRM_REG gLegacyMap_opcode_0f_opcode_ba_modrmreg =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_b9_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2694, // UD1 Gd,Ed
+    2686, // UD1 Gd,Ed
     0,
 };
 
@@ -8892,7 +8917,7 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_af_leaf =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_03_modrmreg_06_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2698, // UMWAIT Ry
+    2691, // UMWAIT Ry
     0,
 };
 
@@ -8925,7 +8950,7 @@ const ND_TABLE_MODRM_REG gLegacyMap_opcode_0f_opcode_ae_prefix_03_modrmreg =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_02_modrmreg_06_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2697, // UMONITOR mMb
+    2690, // UMONITOR mMb
     0,
 };
 
@@ -9007,7 +9032,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_ae_prefix_02_modrmreg_04_no66 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_02_modrmreg_03_modrmmod_01_auxiliary_05_no1632_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4131, // WRGSBASE Ry
+    4125, // WRGSBASE Ry
     0,
 };
 
@@ -9051,7 +9076,7 @@ const ND_TABLE_MODRM_MOD gLegacyMap_opcode_0f_opcode_ae_prefix_02_modrmreg_03_mo
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_02_modrmreg_02_modrmmod_01_auxiliary_05_no1632_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4130, // WRFSBASE Ry
+    4124, // WRFSBASE Ry
     0,
 };
 
@@ -9216,7 +9241,7 @@ const ND_TABLE_MODRM_MOD gLegacyMap_opcode_0f_opcode_ae_prefix_01_modrmreg_07_mo
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_01_modrmreg_06_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2678, // TPAUSE Ry
+    2670, // TPAUSE Ry
     0,
 };
 
@@ -9287,7 +9312,7 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_00_modrmreg_06_
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_00_modrmreg_06_modrmmod_00_auxiliary_04_norex2_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4229, // XSAVEOPT64 M?
+    4223, // XSAVEOPT64 M?
     0,
 };
 
@@ -9303,7 +9328,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_ae_prefix_00_modrmreg_06_modrm
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_00_modrmreg_06_modrmmod_00_auxiliary_00_norex2_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4228, // XSAVEOPT M?
+    4222, // XSAVEOPT M?
     0,
 };
 
@@ -9354,7 +9379,7 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_00_modrmreg_05_
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_00_modrmreg_05_modrmmod_00_auxiliary_04_norex2_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4221, // XRSTOR64 M?
+    4215, // XRSTOR64 M?
     0,
 };
 
@@ -9370,7 +9395,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_ae_prefix_00_modrmreg_05_modrm
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_00_modrmreg_05_modrmmod_00_auxiliary_00_norex2_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4220, // XRSTOR M?
+    4214, // XRSTOR M?
     0,
 };
 
@@ -9414,7 +9439,7 @@ const ND_TABLE_MODRM_MOD gLegacyMap_opcode_0f_opcode_ae_prefix_00_modrmreg_05_mo
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_00_modrmreg_04_modrmmod_00_auxiliary_04_norex2_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4225, // XSAVE64 M?
+    4219, // XSAVE64 M?
     0,
 };
 
@@ -9430,7 +9455,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_ae_prefix_00_modrmreg_04_modrm
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_ae_prefix_00_modrmreg_04_modrmmod_00_auxiliary_00_norex2_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4224, // XSAVE M?
+    4218, // XSAVE M?
     0,
 };
 
@@ -10130,7 +10155,7 @@ const ND_TABLE_MODRM_MOD gLegacyMap_opcode_0f_opcode_79_prefix_01_modrmmod =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_79_prefix_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3432, // VMWRITE Gy,Ey
+    3425, // VMWRITE Gy,Ey
     0,
 };
 
@@ -10199,7 +10224,7 @@ const ND_TABLE_MODRM_REG gLegacyMap_opcode_0f_opcode_78_prefix_01_modrmreg =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_78_prefix_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3417, // VMREAD Ey,Gy
+    3410, // VMREAD Ey,Gy
     0,
 };
 
@@ -11565,14 +11590,14 @@ const ND_TABLE_MPREFIX gLegacyMap_opcode_0f_opcode_58_prefix =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_57_prefix_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4217, // XORPD Vpd,Wpd
+    4211, // XORPD Vpd,Wpd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_57_prefix_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4218, // XORPS Vps,Wps
+    4212, // XORPS Vps,Wps
     0,
 };
 
@@ -13091,7 +13116,7 @@ const ND_TABLE_MPREFIX gLegacyMap_opcode_0f_opcode_38_opcode_f9_prefix =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_38_opcode_f8_prefix_03_modrmmod_01_no1632_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2705, // URDMSR Rq,Gq
+    2698, // URDMSR Rq,Gq
     0,
 };
 
@@ -13124,7 +13149,7 @@ const ND_TABLE_MODRM_MOD gLegacyMap_opcode_0f_opcode_38_opcode_f8_prefix_03_modr
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_38_opcode_f8_prefix_02_modrmmod_01_no1632_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2709, // UWRMSR Gq,Rq
+    2702, // UWRMSR Gq,Rq
     0,
 };
 
@@ -13200,14 +13225,14 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_38_opcode_f6_prefix_01_le
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_38_opcode_f6_prefix_00_modrmmod_00_auxiliary_04_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4141, // WRSSQ My,Gy
+    4135, // WRSSQ My,Gy
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_38_opcode_f6_prefix_00_modrmmod_00_auxiliary_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4139, // WRSSD My,Gy
+    4133, // WRSSD My,Gy
     0,
 };
 
@@ -13254,14 +13279,14 @@ const ND_TABLE_MPREFIX gLegacyMap_opcode_0f_opcode_38_opcode_f6_prefix =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_38_opcode_f5_prefix_01_modrmmod_00_auxiliary_04_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4145, // WRUSSQ My,Gy
+    4139, // WRUSSQ My,Gy
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_38_opcode_f5_prefix_01_modrmmod_00_auxiliary_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4143, // WRUSSD My,Gy
+    4137, // WRUSSD My,Gy
     0,
 };
 
@@ -15277,7 +15302,7 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_31_leaf =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_30_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4132, // WRMSR
+    4126, // WRMSR
     0,
 };
 
@@ -15310,14 +15335,14 @@ const ND_TABLE_MPREFIX gLegacyMap_opcode_0f_opcode_2f_prefix =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_2e_prefix_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2691, // UCOMISD Vsd,Wsd
+    2683, // UCOMISD Vsd,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_2e_prefix_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2692, // UCOMISS Vss,Wss
+    2684, // UCOMISS Vss,Wss
     0,
 };
 
@@ -17338,14 +17363,14 @@ const ND_TABLE_MPREFIX gLegacyMap_opcode_0f_opcode_16_prefix =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_15_prefix_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2699, // UNPCKHPD Vx,Wx
+    2692, // UNPCKHPD Vx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_15_prefix_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2700, // UNPCKHPS Vx,Wx
+    2693, // UNPCKHPS Vx,Wx
     0,
 };
 
@@ -17364,14 +17389,14 @@ const ND_TABLE_MPREFIX gLegacyMap_opcode_0f_opcode_15_prefix =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_14_prefix_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2701, // UNPCKLPD Vx,Wx
+    2694, // UNPCKLPD Vx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_14_prefix_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2702, // UNPCKLPS Vx,Wx
+    2695, // UNPCKLPS Vx,Wx
     0,
 };
 
@@ -18245,21 +18270,21 @@ const ND_TABLE_MODRM_REG gLegacyMap_opcode_0f_opcode_0d_modrmreg =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_0b_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2695, // UD2
+    2687, // UD2
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_09_auxiliary_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4129, // WBNOINVD
+    4123, // WBNOINVD
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_09_auxiliary_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4128, // WBINVD
+    4122, // WBINVD
     0,
 };
 
@@ -18383,7 +18408,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_01_modrmreg_07_modrmmod_01_mod
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_07_modrmmod_01_modrmrm_07_prefix_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2676, // TLBSYNC
+    2668, // TLBSYNC
     0,
 };
 
@@ -18619,14 +18644,14 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_06_leaf =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_05_prefix_03_modrmmod_01_modrmrm_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4219, // XRESLDTRK
+    4213, // XRESLDTRK
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_05_prefix_03_modrmmod_01_modrmrm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4233, // XSUSLDTRK
+    4227, // XSUSLDTRK
     0,
 };
 
@@ -18691,7 +18716,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_01_modrmreg_05_prefix_02_modrm
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_05_prefix_02_modrmmod_01_modrmrm_05_no1632_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2661, // TESTUI
+    2653, // TESTUI
     0,
 };
 
@@ -18707,7 +18732,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_01_modrmreg_05_prefix_02_modrm
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_05_prefix_02_modrmmod_01_modrmrm_04_no1632_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2696, // UIRET
+    2689, // UIRET
     0,
 };
 
@@ -18770,7 +18795,7 @@ const ND_TABLE_MODRM_MOD gLegacyMap_opcode_0f_opcode_01_modrmreg_05_prefix_02_mo
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_05_prefix_00_modrmmod_01_modrmrm_07_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4137, // WRPKRU
+    4131, // WRPKRU
     0,
 };
 
@@ -18881,42 +18906,42 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_03_modrmmod_0
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_03_modrmmod_01_modrmrm_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3420, // VMSAVE
+    3413, // VMSAVE
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_03_modrmmod_01_modrmrm_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3295, // VMLOAD
+    3288, // VMLOAD
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_03_modrmmod_01_modrmrm_01_prefix_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3275, // VMGEXIT
+    3268, // VMGEXIT
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_03_modrmmod_01_modrmrm_01_prefix_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3274, // VMGEXIT
+    3267, // VMGEXIT
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_03_modrmmod_01_modrmrm_01_prefix_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3297, // VMMCALL
+    3290, // VMMCALL
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_03_modrmmod_01_modrmrm_01_prefix_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3296, // VMMCALL
+    3289, // VMMCALL
     0,
 };
 
@@ -18935,7 +18960,7 @@ const ND_TABLE_MPREFIX gLegacyMap_opcode_0f_opcode_01_modrmreg_03_modrmmod_01_mo
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_03_modrmmod_01_modrmrm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3419, // VMRUN
+    3412, // VMRUN
     0,
 };
 
@@ -18982,35 +19007,35 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_02_modrmmod_0
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_02_modrmmod_01_prefix_00_modrmrm_06_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4234, // XTEST
+    4228, // XTEST
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_02_modrmmod_01_prefix_00_modrmrm_05_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4160, // XEND
+    4154, // XEND
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_02_modrmmod_01_prefix_00_modrmrm_04_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3273, // VMFUNC
+    3266, // VMFUNC
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_02_modrmmod_01_prefix_00_modrmrm_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4232, // XSETBV
+    4226, // XSETBV
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_02_modrmmod_01_prefix_00_modrmrm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4161, // XGETBV
+    4155, // XGETBV
     0,
 };
 
@@ -19174,7 +19199,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_01_modrmreg_01_modrmmod_01_pre
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_01_modrmmod_01_prefix_01_modrmrm_04_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2642, // TDCALL
+    2634, // TDCALL
     0,
 };
 
@@ -19309,7 +19334,7 @@ const ND_TABLE_MODRM_RM gLegacyMap_opcode_0f_opcode_01_modrmreg_00_modrmmod_01_p
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_00_modrmmod_01_prefix_02_modrmrm_06_no1632_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4133, // WRMSRLIST
+    4127, // WRMSRLIST
     0,
 };
 
@@ -19357,7 +19382,7 @@ const ND_TABLE_FILTER gLegacyMap_opcode_0f_opcode_01_modrmreg_00_modrmmod_01_pre
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_00_modrmmod_01_prefix_00_modrmrm_06_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4135, // WRMSRNS
+    4129, // WRMSRNS
     0,
 };
 
@@ -19371,28 +19396,28 @@ const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_00_modrmmod_0
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_00_modrmmod_01_prefix_00_modrmrm_04_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3433, // VMXOFF
+    3426, // VMXOFF
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_00_modrmmod_01_prefix_00_modrmrm_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3418, // VMRESUME
+    3411, // VMRESUME
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_00_modrmmod_01_prefix_00_modrmrm_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3294, // VMLAUNCH
+    3287, // VMLAUNCH
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_01_modrmreg_00_modrmmod_01_prefix_00_modrmrm_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3271, // VMCALL
+    3264, // VMCALL
     0,
 };
 
@@ -19521,14 +19546,14 @@ const ND_TABLE_MPREFIX gLegacyMap_opcode_0f_opcode_00_modrmreg_06_prefix =
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_00_modrmreg_05_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2955, // VERW Ew
+    2948, // VERW Ew
     0,
 };
 
 const ND_TABLE_INSTRUCTION gLegacyMap_opcode_0f_opcode_00_modrmreg_04_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2954, // VERR Ew
+    2947, // VERR Ew
     0,
 };
 
@@ -20225,7 +20250,7 @@ const ND_TABLE_OPCODE gLegacyMap_opcode =
         /* d3 */ (const void *)&gLegacyMap_opcode_d3_modrmreg,
         /* d4 */ (const void *)&gLegacyMap_opcode_d4_no64,
         /* d5 */ (const void *)&gLegacyMap_opcode_d5_no64,
-        /* d6 */ (const void *)&gLegacyMap_opcode_d6_leaf,
+        /* d6 */ (const void *)&gLegacyMap_opcode_d6_auxiliary,
         /* d7 */ (const void *)&gLegacyMap_opcode_d7_leaf,
         /* d8 */ (const void *)&gLegacyMap_opcode_d8_modrmreg,
         /* d9 */ (const void *)&gLegacyMap_opcode_d9_modrmreg,

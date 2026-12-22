@@ -204,7 +204,7 @@ def compute_index(
 def group_find_component(
     instructions: list[instrux.Instruction],
     components: list[GroupComponent]
-) -> dict:
+) -> GroupComponent:
     """ 
     Given a list of instructions and a list of decoding components, return the decoding component that covers all the
     instructions in the list. For example, in an initial call to this function for the list of all legacy instructions
@@ -256,7 +256,7 @@ def group_find_component(
 def group_instructions(
     instructions: list[instrux.Instruction],
     components: list[GroupComponent]
-) -> dict:
+) -> InstructionGroup:
     """ 
     Given a list of instructions and a list of decoding components, find the best grouping component, distribute all 
     instructions inside an array of children entries based on the identified grouping component, and recurse for all 

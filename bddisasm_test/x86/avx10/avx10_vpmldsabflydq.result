@@ -1,0 +1,123 @@
+0000000000000000 6263fd08dc00bd                  VPMLDSABFLYDQ xmm24, xmm0, xmmword ptr [rax], 0xbd
+        DSIZE: 64, ASIZE: 64, VLEN: 128
+        ISA Set: AVX10VPMLDSABFLYDQ, Ins cat: NTT, CET tracked: no
+        CPUID leaf: 0x00000024, sub-leaf: 0x00000001, reg: ecx, bit: 7
+        EVEX Tuple Type: Full
+        Exception class: EVEX, exception type: E4
+        Valid modes
+                R0: yes, R1: yes, R2: yes, R3: yes
+                Real: no, V8086: no, Prot: yes, Compat: yes, Long: yes
+                SMM on: yes, SMM off: yes, SGX on: yes, SGX off: yes, TSX on: yes, TSX off: yes
+                VMXRoot: yes, VMXNonRoot: yes, VMXRoot SEAM: yes, VMXNonRoot SEAM: yes, VMX off: yes
+        Valid prefixes
+                REP: no, REPcc: no, LOCK: no
+                HLE: no, XACQUIRE only: no, XRELEASE only: no
+                BND: no, BHINT: no, DNT: no
+        Operand: 0, Acc:  RW,  Type:   Register, Size: 16, RawSize: 16, Encoding: R, RegType:           Vector, RegSize: 16, RegId: 24, RegCount: 1
+        Operand: 1, Acc:  R-,  Type:   Register, Size: 16, RawSize: 16, Encoding: V, RegType:           Vector, RegSize: 16, RegId: 0, RegCount: 1
+        Operand: 2, Acc:  R-,  Type:     Memory, Size: 16, RawSize: 16, Encoding: M, 
+                Segment: 3, Base: 0, 
+        Operand: 3, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
+
+0000000000000007 6263fd28dc00bd                  VPMLDSABFLYDQ ymm24, ymm0, ymmword ptr [rax], 0xbd
+        DSIZE: 64, ASIZE: 64, VLEN: 256
+        ISA Set: AVX10VPMLDSABFLYDQ, Ins cat: NTT, CET tracked: no
+        CPUID leaf: 0x00000024, sub-leaf: 0x00000001, reg: ecx, bit: 7
+        EVEX Tuple Type: Full
+        Exception class: EVEX, exception type: E4
+        Valid modes
+                R0: yes, R1: yes, R2: yes, R3: yes
+                Real: no, V8086: no, Prot: yes, Compat: yes, Long: yes
+                SMM on: yes, SMM off: yes, SGX on: yes, SGX off: yes, TSX on: yes, TSX off: yes
+                VMXRoot: yes, VMXNonRoot: yes, VMXRoot SEAM: yes, VMXNonRoot SEAM: yes, VMX off: yes
+        Valid prefixes
+                REP: no, REPcc: no, LOCK: no
+                HLE: no, XACQUIRE only: no, XRELEASE only: no
+                BND: no, BHINT: no, DNT: no
+        Operand: 0, Acc:  RW,  Type:   Register, Size: 32, RawSize: 32, Encoding: R, RegType:           Vector, RegSize: 32, RegId: 24, RegCount: 1
+        Operand: 1, Acc:  R-,  Type:   Register, Size: 32, RawSize: 32, Encoding: V, RegType:           Vector, RegSize: 32, RegId: 0, RegCount: 1
+        Operand: 2, Acc:  R-,  Type:     Memory, Size: 32, RawSize: 32, Encoding: M, 
+                Segment: 3, Base: 0, 
+        Operand: 3, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
+
+000000000000000E 6263fd48dc00bd                  VPMLDSABFLYDQ zmm24, zmm0, zmmword ptr [rax], 0xbd
+        DSIZE: 64, ASIZE: 64, VLEN: 512
+        ISA Set: AVX10VPMLDSABFLYDQ, Ins cat: NTT, CET tracked: no
+        CPUID leaf: 0x00000024, sub-leaf: 0x00000001, reg: ecx, bit: 7
+        EVEX Tuple Type: Full
+        Exception class: EVEX, exception type: E4
+        Valid modes
+                R0: yes, R1: yes, R2: yes, R3: yes
+                Real: no, V8086: no, Prot: yes, Compat: yes, Long: yes
+                SMM on: yes, SMM off: yes, SGX on: yes, SGX off: yes, TSX on: yes, TSX off: yes
+                VMXRoot: yes, VMXNonRoot: yes, VMXRoot SEAM: yes, VMXNonRoot SEAM: yes, VMX off: yes
+        Valid prefixes
+                REP: no, REPcc: no, LOCK: no
+                HLE: no, XACQUIRE only: no, XRELEASE only: no
+                BND: no, BHINT: no, DNT: no
+        Operand: 0, Acc:  RW,  Type:   Register, Size: 64, RawSize: 64, Encoding: R, RegType:           Vector, RegSize: 64, RegId: 24, RegCount: 1
+        Operand: 1, Acc:  R-,  Type:   Register, Size: 64, RawSize: 64, Encoding: V, RegType:           Vector, RegSize: 64, RegId: 0, RegCount: 1
+        Operand: 2, Acc:  R-,  Type:     Memory, Size: 64, RawSize: 64, Encoding: M, 
+                Segment: 3, Base: 0, 
+        Operand: 3, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
+
+0000000000000015 6263fd08dcefbd                  VPMLDSABFLYDQ xmm29, xmm0, xmm7, 0xbd
+        DSIZE: 64, ASIZE: 64, VLEN: 128
+        ISA Set: AVX10VPMLDSABFLYDQ, Ins cat: NTT, CET tracked: no
+        CPUID leaf: 0x00000024, sub-leaf: 0x00000001, reg: ecx, bit: 7
+        EVEX Tuple Type: Full
+        Exception class: EVEX, exception type: E4
+        Valid modes
+                R0: yes, R1: yes, R2: yes, R3: yes
+                Real: no, V8086: no, Prot: yes, Compat: yes, Long: yes
+                SMM on: yes, SMM off: yes, SGX on: yes, SGX off: yes, TSX on: yes, TSX off: yes
+                VMXRoot: yes, VMXNonRoot: yes, VMXRoot SEAM: yes, VMXNonRoot SEAM: yes, VMX off: yes
+        Valid prefixes
+                REP: no, REPcc: no, LOCK: no
+                HLE: no, XACQUIRE only: no, XRELEASE only: no
+                BND: no, BHINT: no, DNT: no
+        Operand: 0, Acc:  RW,  Type:   Register, Size: 16, RawSize: 16, Encoding: R, RegType:           Vector, RegSize: 16, RegId: 29, RegCount: 1
+        Operand: 1, Acc:  R-,  Type:   Register, Size: 16, RawSize: 16, Encoding: V, RegType:           Vector, RegSize: 16, RegId: 0, RegCount: 1
+        Operand: 2, Acc:  R-,  Type:   Register, Size: 16, RawSize: 16, Encoding: M, RegType:           Vector, RegSize: 16, RegId: 7, RegCount: 1
+        Operand: 3, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
+
+000000000000001C 6263fd28dce7bd                  VPMLDSABFLYDQ ymm28, ymm0, ymm7, 0xbd
+        DSIZE: 64, ASIZE: 64, VLEN: 256
+        ISA Set: AVX10VPMLDSABFLYDQ, Ins cat: NTT, CET tracked: no
+        CPUID leaf: 0x00000024, sub-leaf: 0x00000001, reg: ecx, bit: 7
+        EVEX Tuple Type: Full
+        Exception class: EVEX, exception type: E4
+        Valid modes
+                R0: yes, R1: yes, R2: yes, R3: yes
+                Real: no, V8086: no, Prot: yes, Compat: yes, Long: yes
+                SMM on: yes, SMM off: yes, SGX on: yes, SGX off: yes, TSX on: yes, TSX off: yes
+                VMXRoot: yes, VMXNonRoot: yes, VMXRoot SEAM: yes, VMXNonRoot SEAM: yes, VMX off: yes
+        Valid prefixes
+                REP: no, REPcc: no, LOCK: no
+                HLE: no, XACQUIRE only: no, XRELEASE only: no
+                BND: no, BHINT: no, DNT: no
+        Operand: 0, Acc:  RW,  Type:   Register, Size: 32, RawSize: 32, Encoding: R, RegType:           Vector, RegSize: 32, RegId: 28, RegCount: 1
+        Operand: 1, Acc:  R-,  Type:   Register, Size: 32, RawSize: 32, Encoding: V, RegType:           Vector, RegSize: 32, RegId: 0, RegCount: 1
+        Operand: 2, Acc:  R-,  Type:   Register, Size: 32, RawSize: 32, Encoding: M, RegType:           Vector, RegSize: 32, RegId: 7, RegCount: 1
+        Operand: 3, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
+
+0000000000000023 6263fd48dce7bd                  VPMLDSABFLYDQ zmm28, zmm0, zmm7, 0xbd
+        DSIZE: 64, ASIZE: 64, VLEN: 512
+        ISA Set: AVX10VPMLDSABFLYDQ, Ins cat: NTT, CET tracked: no
+        CPUID leaf: 0x00000024, sub-leaf: 0x00000001, reg: ecx, bit: 7
+        EVEX Tuple Type: Full
+        Exception class: EVEX, exception type: E4
+        Valid modes
+                R0: yes, R1: yes, R2: yes, R3: yes
+                Real: no, V8086: no, Prot: yes, Compat: yes, Long: yes
+                SMM on: yes, SMM off: yes, SGX on: yes, SGX off: yes, TSX on: yes, TSX off: yes
+                VMXRoot: yes, VMXNonRoot: yes, VMXRoot SEAM: yes, VMXNonRoot SEAM: yes, VMX off: yes
+        Valid prefixes
+                REP: no, REPcc: no, LOCK: no
+                HLE: no, XACQUIRE only: no, XRELEASE only: no
+                BND: no, BHINT: no, DNT: no
+        Operand: 0, Acc:  RW,  Type:   Register, Size: 64, RawSize: 64, Encoding: R, RegType:           Vector, RegSize: 64, RegId: 28, RegCount: 1
+        Operand: 1, Acc:  R-,  Type:   Register, Size: 64, RawSize: 64, Encoding: V, RegType:           Vector, RegSize: 64, RegId: 0, RegCount: 1
+        Operand: 2, Acc:  R-,  Type:   Register, Size: 64, RawSize: 64, Encoding: M, RegType:           Vector, RegSize: 64, RegId: 7, RegCount: 1
+        Operand: 3, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
+

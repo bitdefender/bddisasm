@@ -24,6 +24,11 @@
 #define UNREFERENCED_PARAMETER(P) ((void)(P))
 #endif
 
+// ND_STATUS_INSTRUCTION_TOO_LONG takes priority over ND_STATUS_BUFFER_TOO_SMALL. 
+// When fetching bytes, if an instructon length would exceed the maximum allowed, we will return 
+// ND_STATUS_INSTRUCTION_TOO_LONG even if some of the fetched bytes fall outside the buffer bounds. 
+// Those bytes are never accessed in that case.
+#define ND_CHECK_LEN(len, size) if ((len) > ND_MAX_INSTRUCTION_LENGTH) { return ND_STATUS_INSTRUCTION_TOO_LONG; } else if ((len) > (size)) { return ND_STATUS_BUFFER_TOO_SMALL; }
 
 static const ND_UINT8 gDispsizemap16[4][8] =
 {
@@ -131,12 +136,13 @@ NdIncrementLength(
     ND_UINT8 Length
 )
 {
-    Instrux->Length += Length;
-
-    if (Instrux->Length > ND_MAX_INSTRUCTION_LENGTH)
+    if (ND_MAX_INSTRUCTION_LENGTH < Length ||
+        ND_MAX_INSTRUCTION_LENGTH < Length + Instrux->Length)
     {
         return ND_STATUS_INSTRUCTION_TOO_LONG;
     }
+
+    Instrux->Length += Length;
 
     return ND_STATUS_SUCCESS;
 }
@@ -158,7 +164,7 @@ NdFetchXop(
 
     // Offset points to the 0x8F XOP prefix.
     // One more byte has to follow, the modrm or the second XOP byte.
-    RET_GT((ND_SIZET)Offset + 2, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + 2, Size);
 
     if (((Code[Offset + 1] & 0x1F) < 8))
     {
@@ -166,7 +172,7 @@ NdFetchXop(
     }
 
     // XOP found, make sure the third byte is here.
-    RET_GT((ND_SIZET)Offset + 3, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + 3, Size);
 
     // Make sure we don't have any other prefix.
     if (Instrux->HasOpSize || 
@@ -245,7 +251,7 @@ NdFetchVex2(
 #define Instrux     Ictx->Instrux
 
     // One more byte has to follow, the modrm or the second VEX byte.
-    RET_GT((ND_SIZET)Offset + 2, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + 2, Size);
 
     if ((ND_CODE_64 != Instrux->DefCode) && ((Code[Offset + 1] & 0xC0) != 0xC0))
     {
@@ -305,7 +311,7 @@ NdFetchVex3(
 #define Instrux     Ictx->Instrux
 
     // One more byte has to follow, the modrm or the second VEX byte.
-    RET_GT((ND_SIZET)Offset + 2, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + 2, Size);
 
     if ((ND_CODE_64 != Instrux->DefCode) && ((Code[Offset + 1] & 0xC0) != 0xC0))
     {
@@ -313,7 +319,7 @@ NdFetchVex3(
     }
 
     // VEX found, make sure the third byte is here.
-    RET_GT((ND_SIZET)Offset + 3, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + 3, Size);
 
     // Make sure we don't have any other prefix.
     if (Instrux->HasOpSize || 
@@ -386,7 +392,7 @@ NdFetchEvex(
 #define Instrux     Ictx->Instrux
 
     // One more byte has to follow, the modrm or the second EVEX byte.
-    RET_GT((ND_SIZET)Offset + 2, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + 2, Size);
 
     if ((ND_CODE_64 != Instrux->DefCode) && ((Code[Offset + 1] & 0xC0) != 0xC0))
     {
@@ -395,7 +401,7 @@ NdFetchEvex(
     }
 
     // EVEX found, make sure all the bytes are present. At least 4 bytes in total must be present.
-    RET_GT((ND_SIZET)Offset + 4, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + 4, Size);
 
     // This is EVEX.
     Instrux->HasEvex = ND_TRUE;
@@ -538,7 +544,7 @@ NdFetchRex2(
     }
 
     // One more byte has to follow + one opcode byte.
-    RET_GT((ND_SIZET)Offset + 3, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + 3, Size);
 
     // This is REX2.
     Instrux->HasRex2 = ND_TRUE;
@@ -676,10 +682,7 @@ NdFetchPrefixes(
             ND_SIZET next = (ND_SIZET)Offset + 1;
 
             // At least one opcode byte must follow a REX prefix.
-            if (next >= Size)
-            {
-                return ND_STATUS_BUFFER_TOO_SMALL;
-            }
+            ND_CHECK_LEN(next + 1, Size);
 
             if (prefMap[Code[next]] != ND_PREF_CODE_LEGACY && prefMap[Code[next]] != ND_PREF_CODE_REX)
             {
@@ -732,14 +735,16 @@ NdFetchPrefixes(
         }
 
         // We have found prefixes, update the instruction length and the current offset.
-        Instrux->Length++, Offset++;
-        if (Instrux->Length > ND_MAX_INSTRUCTION_LENGTH)
+        status = NdIncrementLength(Instrux, 1);
+        if (!ND_SUCCESS(status))
         {
-            return ND_STATUS_INSTRUCTION_TOO_LONG;
+            return status;
         }
 
+        Offset++;
+
         // At least one more byte must be available.
-        RET_GT((ND_SIZET)Offset + 1, Size, ND_STATUS_BUFFER_TOO_SMALL);
+        ND_CHECK_LEN((ND_SIZET)Offset + 1, Size);
     }
 
     // The total length of the instruction is the total length of the prefixes right now.
@@ -767,7 +772,7 @@ NdFetchOpcodes(
 #define Instrux     Ictx->Instrux
 
     // Fetch first opcode.
-    RET_GT((ND_SIZET)Offset + 1, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + 1, Size);
     Instrux->PrimaryOpCode = Code[Offset++], Instrux->OpLength++;
 
     // Fetch subsequent opcodes, if the curent one is an escape opcode.
@@ -775,21 +780,21 @@ NdFetchOpcodes(
     {
         Instrux->Exs.m = 1;
 
-        RET_GT((ND_SIZET)Offset + 1, Size, ND_STATUS_BUFFER_TOO_SMALL);
+        ND_CHECK_LEN((ND_SIZET)Offset + 1, Size);
         Instrux->PrimaryOpCode = Code[Offset++], Instrux->OpLength++, Instrux->MainOpOffset++;
 
         if (Instrux->PrimaryOpCode == 0x38)
         {
             Instrux->Exs.m = 2;
 
-            RET_GT((ND_SIZET)Offset + 1, Size, ND_STATUS_BUFFER_TOO_SMALL);
+            ND_CHECK_LEN((ND_SIZET)Offset + 1, Size);
             Instrux->PrimaryOpCode = Code[Offset++], Instrux->OpLength++, Instrux->MainOpOffset++;
         }
         else if (Instrux->PrimaryOpCode == 0x3A)
         {
             Instrux->Exs.m = 3;
 
-            RET_GT((ND_SIZET)Offset + 1, Size, ND_STATUS_BUFFER_TOO_SMALL);
+            ND_CHECK_LEN((ND_SIZET)Offset + 1, Size);
             Instrux->PrimaryOpCode = Code[Offset++], Instrux->OpLength++, Instrux->MainOpOffset++;
         }
     }
@@ -815,7 +820,7 @@ NdFetchOpcode(
 #define Instrux     Ictx->Instrux
 
     // At least one byte must be available, for the fetched opcode.
-    RET_GT((ND_SIZET)Offset + 1, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + 1, Size);
 
     Instrux->OpLength++;
 
@@ -841,7 +846,7 @@ NdFetchModrm(
 #define Instrux     Ictx->Instrux
 
     // At least one byte must be available, for the modrm byte.
-    RET_GT((ND_SIZET)Offset + 1, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + 1, Size);
 
     // If we get called, we assume we have ModRM.
     Instrux->HasModRm = ND_TRUE;
@@ -870,7 +875,7 @@ NdFetchSib(
 #define Instrux     Ictx->Instrux
 
     // At least one more byte must be available, for the sib.
-    RET_GT((ND_SIZET)Offset + 1, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + 1, Size);
 
     // SIB present.
     Instrux->HasSib = ND_TRUE;
@@ -898,7 +903,7 @@ NdFetchDisplacement(
 #define Instrux     Ictx->Instrux
 
     // Make sure enough buffer space is available.
-    RET_GT((ND_SIZET)Offset + DispSize, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + DispSize, Size);
 
     // If we get here, we have displacement.
     Instrux->HasDisp = ND_TRUE;
@@ -1029,7 +1034,7 @@ NdFetchAddressFar(
 {
 #define Instrux     Ictx->Instrux
 
-    RET_GT((ND_SIZET)Offset + AddressSize, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + AddressSize, Size);
 
     Instrux->HasAddr = ND_TRUE;
     Instrux->AddrLength = AddressSize;
@@ -1069,7 +1074,7 @@ NdFetchAddressNear(
 {
 #define Instrux     Ictx->Instrux
 
-    RET_GT((ND_SIZET)Offset + AddressSize, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + AddressSize, Size);
 
     Instrux->HasAddrNear = ND_TRUE;
     Instrux->AddrLength = AddressSize;
@@ -1104,7 +1109,7 @@ NdFetchImmediate(
 {
 #define Instrux     Ictx->Instrux
 
-    RET_GT((ND_SIZET)Offset + ImmediateSize, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + ImmediateSize, Size);
 
     Instrux->HasImm1 = ND_TRUE;
     Instrux->Imm1Length = ImmediateSize;
@@ -1147,7 +1152,7 @@ NdFetchImmediate2(
 {
 #define Instrux     Ictx->Instrux
 
-    RET_GT((ND_SIZET)Offset + ImmediateSize, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + ImmediateSize, Size);
 
     Instrux->HasImm2 = ND_TRUE;
     Instrux->Imm2Length = ImmediateSize;
@@ -1212,7 +1217,7 @@ NdFetchRelativeOffset(
 #define Instrux     Ictx->Instrux
 
     // Make sure we don't outrun the buffer.
-    RET_GT((ND_SIZET)Offset + RelOffsetSize, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + RelOffsetSize, Size);
 
     Instrux->HasRelOffs = ND_TRUE;
     Instrux->RelOffsLength = RelOffsetSize;
@@ -1255,7 +1260,7 @@ NdFetchMoffset(
 {
 #define Instrux     Ictx->Instrux
 
-    RET_GT((ND_SIZET)Offset + MoffsetSize, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + MoffsetSize, Size);
 
     Instrux->HasMoffset = ND_TRUE;
     Instrux->MoffsetLength = MoffsetSize;
@@ -1296,7 +1301,7 @@ NdFetchSseImmediate(
 {
 #define Instrux     Ictx->Instrux
 
-    RET_GT((ND_SIZET)Offset + SseImmSize, Size, ND_STATUS_BUFFER_TOO_SMALL);
+    ND_CHECK_LEN((ND_SIZET)Offset + SseImmSize, Size);
 
     Instrux->HasSseImm = ND_TRUE;
     Instrux->SseImmOffset = Offset;
@@ -2237,12 +2242,14 @@ NdGetVectorLength(
             // Scalar instruction, vector length is 128 bits.
             Instrux->VecMode = Instrux->EfVecMode = ND_VECM_128;
         }
-        else if (Instrux->Evex.u == 0)
-        {
-            // AVX 10 allows SAE/ER for 256-bit vector length, if EVEX.U is 0.
-            // It is unclear whether the EVEX.U bit is ignored or reserved for scalar instructions.
-            Instrux->VecMode = Instrux->EfVecMode = ND_VECM_256;
-        }
+        // Removed due to changes in latest spec. Leaving it commented for other potential changes until APX
+        // specification becomes final.
+        //else if (Instrux->Evex.u == 0)
+        //{
+        //    // AVX 10 allows SAE/ER for 256-bit vector length, if EVEX.U is 0.
+        //    // It is unclear whether the EVEX.U bit is ignored or reserved for scalar instructions.
+        //    Instrux->VecMode = Instrux->EfVecMode = ND_VECM_256;
+        //}
         else
         {
             // Legacy or AVX 10 instruction with U bit set, vector length is 512 bits.
@@ -2407,8 +2414,8 @@ NdGetDecoratorActivation(
     {
         // EVEX.U is used as X4 (inverted) for index extension, when accessing memory.
         // EVEX.U is used as 256-bit SAE/ER semantic, when reg-reg form and b is 1.
-        // Othweriwse, #UD.
-        if (Instrux->Evex.u != 1 && Instrux->ModRm.mod == 3 && Instrux->Exs.bm == 0)
+        // Othweriwse, #UD -> this has been removed in recent spec.
+        if (Instrux->Evex.u != 1 && Instrux->ModRm.mod == 3)
         {
             return ND_STATUS_BAD_EVEX_U;
         }
@@ -2527,7 +2534,7 @@ NdGetDecoratorActivation(
         }
 
         // EVEX.U field must be 1 if mod is reg-reg.
-        if (Instrux->Evex.u == 0 && Instrux->ModRm.mod == 3)
+        if (Instrux->Evex.u != 1 && Instrux->ModRm.mod == 3)
         {
             return ND_STATUS_BAD_EVEX_U;
         }
@@ -2738,7 +2745,7 @@ NdDecodeWithContext(
 {
     ND_INTERNAL_CONTEXT iCtx;
     NDSTATUS status = ND_STATUS_SUCCESS;
-    ND_UINT32 opIndex;
+    ND_SIZET opIndex, codeLen;
 
     // validate
     if (ND_NULL == Instrux)
@@ -2782,9 +2789,11 @@ NdDecodeWithContext(
         nd_memzero(Instrux, sizeof(INSTRUX));
     }
 
+    codeLen = ((Size < ND_MAX_INSTRUCTION_LENGTH) ? Size : ND_MAX_INSTRUCTION_LENGTH);
+
     // Fetch the instruction bytes. Note than in regular decode mode, ND_OPT_SKIP_CACHE_IBYTES is ignored.
     for (opIndex = 0; 
-         opIndex < ((Size < ND_MAX_INSTRUCTION_LENGTH) ? Size : ND_MAX_INSTRUCTION_LENGTH); 
+         opIndex < codeLen; 
          opIndex++)
     {
         Instrux->InstructionBytes[opIndex] = Code[opIndex];
@@ -2796,7 +2805,7 @@ NdDecodeWithContext(
     iCtx.Idbe = ND_NULL;
 
     // Decode the instruction.
-    status = NdDecodeInternal(&iCtx, Instrux->InstructionBytes, Size);
+    status = NdDecodeInternal(&iCtx, Instrux->InstructionBytes, codeLen);
     if (!ND_SUCCESS(status))
     {
         return status;

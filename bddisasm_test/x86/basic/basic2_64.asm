@@ -1,5 +1,6 @@
     bits 64
-    
+
+    db 0xD6         ; UDB
     ud2
     sfence
     lfence

@@ -1,4 +1,17 @@
-0000000000000000 0f0b                            UD2
+0000000000000000 d6                              UDB
+        DSIZE: 32, ASIZE: 64, VLEN: -
+        ISA Set: LONGMODE, Ins cat: MISC, CET tracked: no
+        Valid modes
+                R0: yes, R1: yes, R2: yes, R3: yes
+                Real: yes, V8086: yes, Prot: yes, Compat: yes, Long: yes
+                SMM on: yes, SMM off: yes, SGX on: yes, SGX off: yes, TSX on: yes, TSX off: yes
+                VMXRoot: yes, VMXNonRoot: yes, VMXRoot SEAM: yes, VMXNonRoot SEAM: yes, VMX off: yes
+        Valid prefixes
+                REP: no, REPcc: no, LOCK: no
+                HLE: no, XACQUIRE only: no, XRELEASE only: no
+                BND: no, BHINT: no, DNT: no
+
+0000000000000001 0f0b                            UD2
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: PPRO, Ins cat: MISC, CET tracked: no
         Valid modes
@@ -11,7 +24,7 @@
                 HLE: no, XACQUIRE only: no, XRELEASE only: no
                 BND: no, BHINT: no, DNT: no
 
-0000000000000002 0faef8                          SFENCE
+0000000000000003 0faef8                          SFENCE
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: SSE2, Ins cat: MISC, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 26
@@ -25,7 +38,7 @@
                 HLE: no, XACQUIRE only: no, XRELEASE only: no
                 BND: no, BHINT: no, DNT: no
 
-0000000000000005 0faee8                          LFENCE
+0000000000000006 0faee8                          LFENCE
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: SSE2, Ins cat: MISC, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 26
@@ -39,7 +52,7 @@
                 HLE: no, XACQUIRE only: no, XRELEASE only: no
                 BND: no, BHINT: no, DNT: no
 
-0000000000000008 0faef0                          MFENCE
+0000000000000009 0faef0                          MFENCE
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: SSE2, Ins cat: MISC, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 26
@@ -53,7 +66,7 @@
                 HLE: no, XACQUIRE only: no, XRELEASE only: no
                 BND: no, BHINT: no, DNT: no
 
-000000000000000B 0f01c8                          MONITOR
+000000000000000C 0f01c8                          MONITOR
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: SSE3, Ins cat: MISC, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 3
@@ -71,7 +84,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:  General Purpose, RegSize:  4, RegId: 2, RegCount: 1
 
-000000000000000E 0f01c9                          MWAIT
+000000000000000F 0f01c9                          MWAIT
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: SSE3, Ins cat: MISC, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 3
@@ -87,7 +100,7 @@
         Operand: 0, Acc:  RW,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:  General Purpose, RegSize:  4, RegId: 0, RegCount: 1
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
 
-0000000000000011 0f180b                          PREFETCHT0 byte ptr [rbx]
+0000000000000012 0f180b                          PREFETCHT0 byte ptr [rbx]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: SSE, Ins cat: PREFETCH, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 25
@@ -103,7 +116,7 @@
         Operand: 0, Acc:  P,  Type:     Memory, Size:  1, RawSize:  1, Encoding: M, 
                 Segment: 3, Base: 3, 
 
-0000000000000014 0f1813                          PREFETCHT1 byte ptr [rbx]
+0000000000000015 0f1813                          PREFETCHT1 byte ptr [rbx]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: SSE, Ins cat: PREFETCH, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 25
@@ -119,7 +132,7 @@
         Operand: 0, Acc:  P,  Type:     Memory, Size:  1, RawSize:  1, Encoding: M, 
                 Segment: 3, Base: 3, 
 
-0000000000000017 0f181b                          PREFETCHT2 byte ptr [rbx]
+0000000000000018 0f181b                          PREFETCHT2 byte ptr [rbx]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: SSE, Ins cat: PREFETCH, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 25
@@ -135,7 +148,7 @@
         Operand: 0, Acc:  P,  Type:     Memory, Size:  1, RawSize:  1, Encoding: M, 
                 Segment: 3, Base: 3, 
 
-000000000000001A 0f1803                          PREFETCHNTA byte ptr [rbx]
+000000000000001B 0f1803                          PREFETCHNTA byte ptr [rbx]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: SSE, Ins cat: PREFETCH, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 25
@@ -151,7 +164,7 @@
         Operand: 0, Acc:  P,  Type:     Memory, Size:  1, RawSize:  1, Encoding: M, 
                 Segment: 3, Base: 3, 
 
-000000000000001D 660f42c1                        CMOVC     ax, cx
+000000000000001E 660f42c1                        CMOVC     ax, cx
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: PPRO, Ins cat: CMOV, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 15
@@ -170,7 +183,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: M, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000021 0f42c1                          CMOVC     eax, ecx
+0000000000000022 0f42c1                          CMOVC     eax, ecx
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: PPRO, Ins cat: CMOV, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 15
@@ -189,7 +202,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: M, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000024 480f42c1                        CMOVC     rax, rcx
+0000000000000025 480f42c1                        CMOVC     rax, rcx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: PPRO, Ins cat: CMOV, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 15
@@ -208,7 +221,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: M, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000028 66670f4203                      CMOVC     ax, word ptr [ebx]
+0000000000000029 66670f4203                      CMOVC     ax, word ptr [ebx]
         DSIZE: 16, ASIZE: 32, VLEN: -
         ISA Set: PPRO, Ins cat: CMOV, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 15
@@ -228,7 +241,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-000000000000002D 660f4203                        CMOVC     ax, word ptr [rbx]
+000000000000002E 660f4203                        CMOVC     ax, word ptr [rbx]
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: PPRO, Ins cat: CMOV, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 15
@@ -248,7 +261,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000031 670f4203                        CMOVC     eax, dword ptr [ebx]
+0000000000000032 670f4203                        CMOVC     eax, dword ptr [ebx]
         DSIZE: 32, ASIZE: 32, VLEN: -
         ISA Set: PPRO, Ins cat: CMOV, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 15
@@ -268,7 +281,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000035 0f4203                          CMOVC     eax, dword ptr [rbx]
+0000000000000036 0f4203                          CMOVC     eax, dword ptr [rbx]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: PPRO, Ins cat: CMOV, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 15
@@ -288,7 +301,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000038 67480f4203                      CMOVC     rax, qword ptr [ebx]
+0000000000000039 67480f4203                      CMOVC     rax, qword ptr [ebx]
         DSIZE: 64, ASIZE: 32, VLEN: -
         ISA Set: PPRO, Ins cat: CMOV, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 15
@@ -308,7 +321,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-000000000000003D 0f4203                          CMOVC     eax, dword ptr [rbx]
+000000000000003E 0f4203                          CMOVC     eax, dword ptr [rbx]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: PPRO, Ins cat: CMOV, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 15
@@ -328,7 +341,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000040 0f95c0                          SETNZ     al
+0000000000000041 0f95c0                          SETNZ     al
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -345,7 +358,7 @@
         Operand: 0, Acc:  -W,  Type:   Register, Size:  1, RawSize:  1, Encoding: M, RegType:  General Purpose, RegSize:  1, RegId: 0, RegCount: 1
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000043 0f93c1                          SETNC     cl
+0000000000000044 0f93c1                          SETNC     cl
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -362,7 +375,7 @@
         Operand: 0, Acc:  -W,  Type:   Register, Size:  1, RawSize:  1, Encoding: M, RegType:  General Purpose, RegSize:  1, RegId: 1, RegCount: 1
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000046 400f90c4                        SETO      spl
+0000000000000047 400f90c4                        SETO      spl
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -379,7 +392,7 @@
         Operand: 0, Acc:  -W,  Type:   Register, Size:  1, RawSize:  1, Encoding: M, RegType:  General Purpose, RegSize:  1, RegId: 4, RegCount: 1
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-000000000000004A 400f92c6                        SETC      sil
+000000000000004B 400f92c6                        SETC      sil
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -396,7 +409,7 @@
         Operand: 0, Acc:  -W,  Type:   Register, Size:  1, RawSize:  1, Encoding: M, RegType:  General Purpose, RegSize:  1, RegId: 6, RegCount: 1
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-000000000000004E 0fa2                            CPUID
+000000000000004F 0fa2                            CPUID
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I486REAL, Ins cat: MISC, CET tracked: no
         Valid modes
@@ -413,7 +426,7 @@
         Operand: 2, Acc:  CRW,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 3, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:  General Purpose, RegSize:  4, RegId: 2, RegCount: 1
 
-0000000000000050 660facc80a                      SHRD      ax, cx, 0x0a
+0000000000000051 660facc80a                      SHRD      ax, cx, 0x0a
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: SHIFT, CET tracked: no
         FLAGS access
@@ -432,7 +445,7 @@
         Operand: 2, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 3, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000055 0facc80a                        SHRD      eax, ecx, 0x0a
+0000000000000056 0facc80a                        SHRD      eax, ecx, 0x0a
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: SHIFT, CET tracked: no
         FLAGS access
@@ -451,7 +464,7 @@
         Operand: 2, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 3, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000059 480facc80a                      SHRD      rax, rcx, 0x0a
+000000000000005A 480facc80a                      SHRD      rax, rcx, 0x0a
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: SHIFT, CET tracked: no
         FLAGS access
@@ -470,7 +483,7 @@
         Operand: 2, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 3, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-000000000000005E 660fadc8                        SHRD      ax, cx, cl
+000000000000005F 660fadc8                        SHRD      ax, cx, cl
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: SHIFT, CET tracked: no
         FLAGS access
@@ -489,7 +502,7 @@
         Operand: 2, Acc:  R-,  Type:   Register, Size:  1, RawSize:  1, Encoding: S, RegType:  General Purpose, RegSize:  1, RegId: 1, RegCount: 1
         Operand: 3, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000062 0fadc8                          SHRD      eax, ecx, cl
+0000000000000063 0fadc8                          SHRD      eax, ecx, cl
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: SHIFT, CET tracked: no
         FLAGS access
@@ -508,7 +521,7 @@
         Operand: 2, Acc:  R-,  Type:   Register, Size:  1, RawSize:  1, Encoding: S, RegType:  General Purpose, RegSize:  1, RegId: 1, RegCount: 1
         Operand: 3, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000065 480fadc8                        SHRD      rax, rcx, cl
+0000000000000066 480fadc8                        SHRD      rax, rcx, cl
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: SHIFT, CET tracked: no
         FLAGS access
@@ -527,7 +540,7 @@
         Operand: 2, Acc:  R-,  Type:   Register, Size:  1, RawSize:  1, Encoding: S, RegType:  General Purpose, RegSize:  1, RegId: 1, RegCount: 1
         Operand: 3, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000069 660fa4c80a                      SHLD      ax, cx, 0x0a
+000000000000006A 660fa4c80a                      SHLD      ax, cx, 0x0a
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: SHIFT, CET tracked: no
         FLAGS access
@@ -546,7 +559,7 @@
         Operand: 2, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 3, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-000000000000006E 0fa4c80a                        SHLD      eax, ecx, 0x0a
+000000000000006F 0fa4c80a                        SHLD      eax, ecx, 0x0a
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: SHIFT, CET tracked: no
         FLAGS access
@@ -565,7 +578,7 @@
         Operand: 2, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 3, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000072 480fa4c80a                      SHLD      rax, rcx, 0x0a
+0000000000000073 480fa4c80a                      SHLD      rax, rcx, 0x0a
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: SHIFT, CET tracked: no
         FLAGS access
@@ -584,7 +597,7 @@
         Operand: 2, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 3, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000077 660fa5c8                        SHLD      ax, cx, cl
+0000000000000078 660fa5c8                        SHLD      ax, cx, cl
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: SHIFT, CET tracked: no
         FLAGS access
@@ -603,7 +616,7 @@
         Operand: 2, Acc:  R-,  Type:   Register, Size:  1, RawSize:  1, Encoding: S, RegType:  General Purpose, RegSize:  1, RegId: 1, RegCount: 1
         Operand: 3, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-000000000000007B 0fa5c8                          SHLD      eax, ecx, cl
+000000000000007C 0fa5c8                          SHLD      eax, ecx, cl
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: SHIFT, CET tracked: no
         FLAGS access
@@ -622,7 +635,7 @@
         Operand: 2, Acc:  R-,  Type:   Register, Size:  1, RawSize:  1, Encoding: S, RegType:  General Purpose, RegSize:  1, RegId: 1, RegCount: 1
         Operand: 3, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-000000000000007E 480fa5c8                        SHLD      rax, rcx, cl
+000000000000007F 480fa5c8                        SHLD      rax, rcx, cl
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: SHIFT, CET tracked: no
         FLAGS access
@@ -641,7 +654,7 @@
         Operand: 2, Acc:  R-,  Type:   Register, Size:  1, RawSize:  1, Encoding: S, RegType:  General Purpose, RegSize:  1, RegId: 1, RegCount: 1
         Operand: 3, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000082 660fbae001                      BT        ax, 0x01
+0000000000000083 660fbae001                      BT        ax, 0x01
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -659,7 +672,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000087 660fa3c8                        BT        ax, cx
+0000000000000088 660fa3c8                        BT        ax, cx
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -677,7 +690,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: R, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-000000000000008B 0fbae001                        BT        eax, 0x01
+000000000000008C 0fbae001                        BT        eax, 0x01
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -695,7 +708,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-000000000000008F 0fa3c8                          BT        eax, ecx
+0000000000000090 0fa3c8                          BT        eax, ecx
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -713,7 +726,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000092 480fbae001                      BT        rax, 0x01
+0000000000000093 480fbae001                      BT        rax, 0x01
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -731,7 +744,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000097 480fa3c8                        BT        rax, rcx
+0000000000000098 480fa3c8                        BT        rax, rcx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -749,7 +762,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-000000000000009B 66670fba2301                    BT        word ptr [ebx], 0x01
+000000000000009C 66670fba2301                    BT        word ptr [ebx], 0x01
         DSIZE: 16, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -768,7 +781,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-00000000000000A1 66670fa30b                      BT        word ptr [ebx], cx
+00000000000000A2 66670fa30b                      BT        word ptr [ebx], cx
         DSIZE: 16, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -787,7 +800,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: R, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-00000000000000A6 660fba2301                      BT        word ptr [rbx], 0x01
+00000000000000A7 660fba2301                      BT        word ptr [rbx], 0x01
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -806,7 +819,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-00000000000000AB 660fa30b                        BT        word ptr [rbx], cx
+00000000000000AC 660fa30b                        BT        word ptr [rbx], cx
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -825,7 +838,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: R, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-00000000000000AF 670fba2301                      BT        dword ptr [ebx], 0x01
+00000000000000B0 670fba2301                      BT        dword ptr [ebx], 0x01
         DSIZE: 32, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -844,7 +857,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000000B4 670fa30b                        BT        dword ptr [ebx], ecx
+00000000000000B5 670fa30b                        BT        dword ptr [ebx], ecx
         DSIZE: 32, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -863,7 +876,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000000B8 0fba2301                        BT        dword ptr [rbx], 0x01
+00000000000000B9 0fba2301                        BT        dword ptr [rbx], 0x01
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -882,7 +895,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000000BC 0fa30b                          BT        dword ptr [rbx], ecx
+00000000000000BD 0fa30b                          BT        dword ptr [rbx], ecx
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -901,7 +914,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000000BF 67480fba2301                    BT        qword ptr [ebx], 0x01
+00000000000000C0 67480fba2301                    BT        qword ptr [ebx], 0x01
         DSIZE: 64, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -920,7 +933,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000000C5 67480fa30b                      BT        qword ptr [ebx], rcx
+00000000000000C6 67480fa30b                      BT        qword ptr [ebx], rcx
         DSIZE: 64, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -939,7 +952,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000000CA 480fba2301                      BT        qword ptr [rbx], 0x01
+00000000000000CB 480fba2301                      BT        qword ptr [rbx], 0x01
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -958,7 +971,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000000CF 480fa30b                        BT        qword ptr [rbx], rcx
+00000000000000D0 480fa30b                        BT        qword ptr [rbx], rcx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -977,7 +990,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000000D3 660fbae801                      BTS       ax, 0x01
+00000000000000D4 660fbae801                      BTS       ax, 0x01
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -995,7 +1008,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-00000000000000D8 660fabc8                        BTS       ax, cx
+00000000000000D9 660fabc8                        BTS       ax, cx
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1013,7 +1026,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: R, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-00000000000000DC 0fbae801                        BTS       eax, 0x01
+00000000000000DD 0fbae801                        BTS       eax, 0x01
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1031,7 +1044,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000000E0 0fabc8                          BTS       eax, ecx
+00000000000000E1 0fabc8                          BTS       eax, ecx
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1049,7 +1062,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000000E3 480fbae801                      BTS       rax, 0x01
+00000000000000E4 480fbae801                      BTS       rax, 0x01
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1067,7 +1080,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000000E8 480fabc8                        BTS       rax, rcx
+00000000000000E9 480fabc8                        BTS       rax, rcx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1085,7 +1098,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000000EC 66670fba2b01                    BTS       word ptr [ebx], 0x01
+00000000000000ED 66670fba2b01                    BTS       word ptr [ebx], 0x01
         DSIZE: 16, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1104,7 +1117,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-00000000000000F2 66670fab0b                      BTS       word ptr [ebx], cx
+00000000000000F3 66670fab0b                      BTS       word ptr [ebx], cx
         DSIZE: 16, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1123,7 +1136,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: R, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-00000000000000F7 660fba2b01                      BTS       word ptr [rbx], 0x01
+00000000000000F8 660fba2b01                      BTS       word ptr [rbx], 0x01
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1142,7 +1155,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-00000000000000FC 660fab0b                        BTS       word ptr [rbx], cx
+00000000000000FD 660fab0b                        BTS       word ptr [rbx], cx
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1161,7 +1174,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: R, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000100 670fba2b01                      BTS       dword ptr [ebx], 0x01
+0000000000000101 670fba2b01                      BTS       dword ptr [ebx], 0x01
         DSIZE: 32, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1180,7 +1193,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000105 670fab0b                        BTS       dword ptr [ebx], ecx
+0000000000000106 670fab0b                        BTS       dword ptr [ebx], ecx
         DSIZE: 32, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1199,7 +1212,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000109 0fba2b01                        BTS       dword ptr [rbx], 0x01
+000000000000010A 0fba2b01                        BTS       dword ptr [rbx], 0x01
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1218,7 +1231,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-000000000000010D 0fab0b                          BTS       dword ptr [rbx], ecx
+000000000000010E 0fab0b                          BTS       dword ptr [rbx], ecx
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1237,7 +1250,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000110 67480fba2b01                    BTS       qword ptr [ebx], 0x01
+0000000000000111 67480fba2b01                    BTS       qword ptr [ebx], 0x01
         DSIZE: 64, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1256,7 +1269,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000116 67480fab0b                      BTS       qword ptr [ebx], rcx
+0000000000000117 67480fab0b                      BTS       qword ptr [ebx], rcx
         DSIZE: 64, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1275,7 +1288,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-000000000000011B 480fba2b01                      BTS       qword ptr [rbx], 0x01
+000000000000011C 480fba2b01                      BTS       qword ptr [rbx], 0x01
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1294,7 +1307,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000120 480fab0b                        BTS       qword ptr [rbx], rcx
+0000000000000121 480fab0b                        BTS       qword ptr [rbx], rcx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1313,7 +1326,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000124 660fbaf001                      BTR       ax, 0x01
+0000000000000125 660fbaf001                      BTR       ax, 0x01
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1331,7 +1344,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000129 660fb3c8                        BTR       ax, cx
+000000000000012A 660fb3c8                        BTR       ax, cx
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1349,7 +1362,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: R, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-000000000000012D 0fbaf001                        BTR       eax, 0x01
+000000000000012E 0fbaf001                        BTR       eax, 0x01
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1367,7 +1380,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000131 0fb3c8                          BTR       eax, ecx
+0000000000000132 0fb3c8                          BTR       eax, ecx
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1385,7 +1398,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000134 480fbaf001                      BTR       rax, 0x01
+0000000000000135 480fbaf001                      BTR       rax, 0x01
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1403,7 +1416,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000139 480fb3c8                        BTR       rax, rcx
+000000000000013A 480fb3c8                        BTR       rax, rcx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1421,7 +1434,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-000000000000013D 66670fba3301                    BTR       word ptr [ebx], 0x01
+000000000000013E 66670fba3301                    BTR       word ptr [ebx], 0x01
         DSIZE: 16, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1440,7 +1453,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000143 66670fb30b                      BTR       word ptr [ebx], cx
+0000000000000144 66670fb30b                      BTR       word ptr [ebx], cx
         DSIZE: 16, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1459,7 +1472,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: R, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000148 660fba3301                      BTR       word ptr [rbx], 0x01
+0000000000000149 660fba3301                      BTR       word ptr [rbx], 0x01
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1478,7 +1491,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-000000000000014D 660fb30b                        BTR       word ptr [rbx], cx
+000000000000014E 660fb30b                        BTR       word ptr [rbx], cx
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1497,7 +1510,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: R, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000151 670fba3301                      BTR       dword ptr [ebx], 0x01
+0000000000000152 670fba3301                      BTR       dword ptr [ebx], 0x01
         DSIZE: 32, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1516,7 +1529,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000156 670fb30b                        BTR       dword ptr [ebx], ecx
+0000000000000157 670fb30b                        BTR       dword ptr [ebx], ecx
         DSIZE: 32, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1535,7 +1548,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-000000000000015A 0fba3301                        BTR       dword ptr [rbx], 0x01
+000000000000015B 0fba3301                        BTR       dword ptr [rbx], 0x01
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1554,7 +1567,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-000000000000015E 0fb30b                          BTR       dword ptr [rbx], ecx
+000000000000015F 0fb30b                          BTR       dword ptr [rbx], ecx
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1573,7 +1586,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000161 67480fba3301                    BTR       qword ptr [ebx], 0x01
+0000000000000162 67480fba3301                    BTR       qword ptr [ebx], 0x01
         DSIZE: 64, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1592,7 +1605,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000167 67480fb30b                      BTR       qword ptr [ebx], rcx
+0000000000000168 67480fb30b                      BTR       qword ptr [ebx], rcx
         DSIZE: 64, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1611,7 +1624,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-000000000000016C 480fba3301                      BTR       qword ptr [rbx], 0x01
+000000000000016D 480fba3301                      BTR       qword ptr [rbx], 0x01
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1630,7 +1643,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000171 480fb30b                        BTR       qword ptr [rbx], rcx
+0000000000000172 480fb30b                        BTR       qword ptr [rbx], rcx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1649,7 +1662,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000175 660fbaf801                      BTC       ax, 0x01
+0000000000000176 660fbaf801                      BTC       ax, 0x01
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1667,7 +1680,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-000000000000017A 660fbbc8                        BTC       ax, cx
+000000000000017B 660fbbc8                        BTC       ax, cx
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: I386, CET tracked: no
         FLAGS access
@@ -1685,7 +1698,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: R, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-000000000000017E 0fbaf801                        BTC       eax, 0x01
+000000000000017F 0fbaf801                        BTC       eax, 0x01
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1703,7 +1716,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000182 0fbbc8                          BTC       eax, ecx
+0000000000000183 0fbbc8                          BTC       eax, ecx
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: I386, CET tracked: no
         FLAGS access
@@ -1721,7 +1734,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000185 480fbaf801                      BTC       rax, 0x01
+0000000000000186 480fbaf801                      BTC       rax, 0x01
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1739,7 +1752,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-000000000000018A 480fbbc8                        BTC       rax, rcx
+000000000000018B 480fbbc8                        BTC       rax, rcx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: I386, CET tracked: no
         FLAGS access
@@ -1757,7 +1770,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-000000000000018E 66670fba3b01                    BTC       word ptr [ebx], 0x01
+000000000000018F 66670fba3b01                    BTC       word ptr [ebx], 0x01
         DSIZE: 16, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1776,7 +1789,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000194 66670fbb0b                      BTC       word ptr [ebx], cx
+0000000000000195 66670fbb0b                      BTC       word ptr [ebx], cx
         DSIZE: 16, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: I386, CET tracked: no
         FLAGS access
@@ -1795,7 +1808,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: R, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000199 660fba3b01                      BTC       word ptr [rbx], 0x01
+000000000000019A 660fba3b01                      BTC       word ptr [rbx], 0x01
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1814,7 +1827,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-000000000000019E 660fbb0b                        BTC       word ptr [rbx], cx
+000000000000019F 660fbb0b                        BTC       word ptr [rbx], cx
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: I386, CET tracked: no
         FLAGS access
@@ -1833,7 +1846,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: R, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-00000000000001A2 670fba3b01                      BTC       dword ptr [ebx], 0x01
+00000000000001A3 670fba3b01                      BTC       dword ptr [ebx], 0x01
         DSIZE: 32, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1852,7 +1865,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000001A7 670fbb0b                        BTC       dword ptr [ebx], ecx
+00000000000001A8 670fbb0b                        BTC       dword ptr [ebx], ecx
         DSIZE: 32, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: I386, CET tracked: no
         FLAGS access
@@ -1871,7 +1884,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000001AB 0fba3b01                        BTC       dword ptr [rbx], 0x01
+00000000000001AC 0fba3b01                        BTC       dword ptr [rbx], 0x01
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1890,7 +1903,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000001AF 0fbb0b                          BTC       dword ptr [rbx], ecx
+00000000000001B0 0fbb0b                          BTC       dword ptr [rbx], ecx
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: I386, CET tracked: no
         FLAGS access
@@ -1909,7 +1922,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000001B2 67480fba3b01                    BTC       qword ptr [ebx], 0x01
+00000000000001B3 67480fba3b01                    BTC       qword ptr [ebx], 0x01
         DSIZE: 64, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1928,7 +1941,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000001B8 67480fbb0b                      BTC       qword ptr [ebx], rcx
+00000000000001B9 67480fbb0b                      BTC       qword ptr [ebx], rcx
         DSIZE: 64, ASIZE: 32, VLEN: -
         ISA Set: I386, Ins cat: I386, CET tracked: no
         FLAGS access
@@ -1947,7 +1960,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000001BD 480fba3b01                      BTC       qword ptr [rbx], 0x01
+00000000000001BE 480fba3b01                      BTC       qword ptr [rbx], 0x01
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: BITBYTE, CET tracked: no
         FLAGS access
@@ -1966,7 +1979,7 @@
         Operand: 1, Acc:  R-,  Type:  Immediate, Size:  1, RawSize:  1, Encoding: I
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000001C2 480fbb0b                        BTC       qword ptr [rbx], rcx
+00000000000001C3 480fbb0b                        BTC       qword ptr [rbx], rcx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I386, Ins cat: I386, CET tracked: no
         FLAGS access
@@ -1985,7 +1998,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000001C6 0fae20                          XSAVE     [rax]
+00000000000001C7 0fae20                          XSAVE     [rax]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: XSAVE, Ins cat: XSAVE, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 26
@@ -2005,7 +2018,7 @@
         Operand: 3, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType: Extended Control, RegSize:  8, RegId: 0, RegCount: 1
         Operand: 4, Acc:  R-,  Type:       Bank, Size: -1, RawSize: -1, Encoding: S
 
-00000000000001C9 0fae28                          XRSTOR    [rax]
+00000000000001CA 0fae28                          XRSTOR    [rax]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: XSAVE, Ins cat: XSAVE, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 26
@@ -2025,7 +2038,7 @@
         Operand: 3, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType: Extended Control, RegSize:  8, RegId: 0, RegCount: 1
         Operand: 4, Acc:  -W,  Type:       Bank, Size: -1, RawSize: -1, Encoding: S
 
-00000000000001CC 480fc723                        XSAVEC64  [rbx]
+00000000000001CD 480fc723                        XSAVEC64  [rbx]
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: XSAVEC, Ins cat: XSAVE, CET tracked: no
         CPUID leaf: 0x0000000d, sub-leaf: 0x00000001, reg: eax, bit: 1
@@ -2045,7 +2058,7 @@
         Operand: 3, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType: Extended Control, RegSize:  8, RegId: 0, RegCount: 1
         Operand: 4, Acc:  R-,  Type:       Bank, Size: -1, RawSize: -1, Encoding: S
 
-00000000000001D0 0fc72b                          XSAVES    [rbx]
+00000000000001D1 0fc72b                          XSAVES    [rbx]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: XSAVES, Ins cat: XSAVE, CET tracked: no
         CPUID leaf: 0x0000000d, sub-leaf: 0x00000001, reg: eax, bit: 3
@@ -2065,7 +2078,7 @@
         Operand: 3, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType: Extended Control, RegSize:  8, RegId: 0, RegCount: 1
         Operand: 4, Acc:  R-,  Type:       Bank, Size: -1, RawSize: -1, Encoding: S
 
-00000000000001D3 0fae03                          FXSAVE    [rbx]
+00000000000001D4 0fae03                          FXSAVE    [rbx]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: FXSAVE, Ins cat: SSE, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 24
@@ -2082,7 +2095,7 @@
                 Segment: 3, Base: 3, 
         Operand: 1, Acc:  R-,  Type:       Bank, Size: -1, RawSize: -1, Encoding: S
 
-00000000000001D6 0fae0b                          FXRSTOR   [rbx]
+00000000000001D7 0fae0b                          FXRSTOR   [rbx]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: FXSAVE, Ins cat: SSE, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 24
@@ -2099,7 +2112,7 @@
                 Segment: 3, Base: 3, 
         Operand: 1, Acc:  -W,  Type:       Bank, Size: -1, RawSize: -1, Encoding: S
 
-00000000000001D9 0f77                            EMMS
+00000000000001DA 0f77                            EMMS
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: MMX, Ins cat: MMX, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 23
@@ -2113,7 +2126,7 @@
                 HLE: no, XACQUIRE only: no, XRELEASE only: no
                 BND: no, BHINT: no, DNT: no
 
-00000000000001DB 670fb110                        CMPXCHG   dword ptr [eax], edx
+00000000000001DC 670fb110                        CMPXCHG   dword ptr [eax], edx
         DSIZE: 32, ASIZE: 32, VLEN: -
         ISA Set: I486REAL, Ins cat: SEMAPHORE, CET tracked: no
         FLAGS access
@@ -2133,7 +2146,7 @@
         Operand: 2, Acc:  RCW,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:  General Purpose, RegSize:  4, RegId: 0, RegCount: 1
         Operand: 3, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000001DF 480fb110                        CMPXCHG   qword ptr [rax], rdx
+00000000000001E0 480fb110                        CMPXCHG   qword ptr [rax], rdx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I486REAL, Ins cat: SEMAPHORE, CET tracked: no
         FLAGS access
@@ -2153,7 +2166,7 @@
         Operand: 2, Acc:  RCW,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:  General Purpose, RegSize:  8, RegId: 0, RegCount: 1
         Operand: 3, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000001E3 0fc70c50                        CMPXCHG8B qword ptr [rax+rdx*2]
+00000000000001E4 0fc70c50                        CMPXCHG8B qword ptr [rax+rdx*2]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: PENTIUMREAL, Ins cat: SEMAPHORE, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 8
@@ -2176,7 +2189,7 @@
         Operand: 4, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:  General Purpose, RegSize:  4, RegId: 3, RegCount: 1
         Operand: 5, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000001E7 67480fc70cbe                    CMPXCHG16B xmmword ptr [esi+edi*4]
+00000000000001E8 67480fc70cbe                    CMPXCHG16B xmmword ptr [esi+edi*4]
         DSIZE: 64, ASIZE: 32, VLEN: -
         ISA Set: CMPXCHG16B, Ins cat: SEMAPHORE, CET tracked: no
         CPUID leaf: 0x00000001, reg: edx, bit: 8
@@ -2199,7 +2212,7 @@
         Operand: 4, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:  General Purpose, RegSize:  8, RegId: 3, RegCount: 1
         Operand: 5, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000001ED 480fc110                        XADD      qword ptr [rax], rdx
+00000000000001EE 480fc110                        XADD      qword ptr [rax], rdx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I486REAL, Ins cat: SEMAPHORE, CET tracked: no
         FLAGS access
@@ -2218,7 +2231,7 @@
         Operand: 1, Acc:  RW,  Type:   Register, Size:  8, RawSize:  8, Encoding: R, RegType:  General Purpose, RegSize:  8, RegId: 2, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000001F1 670fc103                        XADD      dword ptr [ebx], eax
+00000000000001F2 670fc103                        XADD      dword ptr [ebx], eax
         DSIZE: 32, ASIZE: 32, VLEN: -
         ISA Set: I486REAL, Ins cat: SEMAPHORE, CET tracked: no
         FLAGS access
@@ -2237,7 +2250,7 @@
         Operand: 1, Acc:  RW,  Type:   Register, Size:  4, RawSize:  4, Encoding: R, RegType:  General Purpose, RegSize:  4, RegId: 0, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000001F5 0fc8                            BSWAP     eax
+00000000000001F6 0fc8                            BSWAP     eax
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I486REAL, Ins cat: DATAXFER, CET tracked: no
         Valid modes
@@ -2251,7 +2264,7 @@
                 BND: no, BHINT: no, DNT: no
         Operand: 0, Acc:  RW,  Type:   Register, Size:  4, RawSize:  4, Encoding: O, RegType:  General Purpose, RegSize:  4, RegId: 0, RegCount: 1
 
-00000000000001F7 480fc8                          BSWAP     rax
+00000000000001F8 480fc8                          BSWAP     rax
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I486REAL, Ins cat: DATAXFER, CET tracked: no
         Valid modes
@@ -2265,7 +2278,7 @@
                 BND: no, BHINT: no, DNT: no
         Operand: 0, Acc:  RW,  Type:   Register, Size:  8, RawSize:  8, Encoding: O, RegType:  General Purpose, RegSize:  8, RegId: 0, RegCount: 1
 
-00000000000001FA 410fcf                          BSWAP     r15d
+00000000000001FB 410fcf                          BSWAP     r15d
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: I486REAL, Ins cat: DATAXFER, CET tracked: no
         Valid modes
@@ -2279,7 +2292,7 @@
                 BND: no, BHINT: no, DNT: no
         Operand: 0, Acc:  RW,  Type:   Register, Size:  4, RawSize:  4, Encoding: O, RegType:  General Purpose, RegSize:  4, RegId: 15, RegCount: 1
 
-00000000000001FD 490fce                          BSWAP     r14
+00000000000001FE 490fce                          BSWAP     r14
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: I486REAL, Ins cat: DATAXFER, CET tracked: no
         Valid modes
@@ -2293,7 +2306,7 @@
                 BND: no, BHINT: no, DNT: no
         Operand: 0, Acc:  RW,  Type:   Register, Size:  8, RawSize:  8, Encoding: O, RegType:  General Purpose, RegSize:  8, RegId: 14, RegCount: 1
 
-0000000000000200 66f30fb8c1                      POPCNT    ax, cx
+0000000000000201 66f30fb8c1                      POPCNT    ax, cx
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: POPCNT, Ins cat: SSE, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 23
@@ -2312,7 +2325,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: M, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000205 f30fb8c1                        POPCNT    eax, ecx
+0000000000000206 f30fb8c1                        POPCNT    eax, ecx
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: POPCNT, Ins cat: SSE, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 23
@@ -2331,7 +2344,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: M, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000209 f3480fb8c1                      POPCNT    rax, rcx
+000000000000020A f3480fb8c1                      POPCNT    rax, rcx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: POPCNT, Ins cat: SSE, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 23
@@ -2350,7 +2363,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: M, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-000000000000020E 66f30fb803                      POPCNT    ax, word ptr [rbx]
+000000000000020F 66f30fb803                      POPCNT    ax, word ptr [rbx]
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: POPCNT, Ins cat: SSE, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 23
@@ -2370,7 +2383,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000213 f30fb803                        POPCNT    eax, dword ptr [rbx]
+0000000000000214 f30fb803                        POPCNT    eax, dword ptr [rbx]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: POPCNT, Ins cat: SSE, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 23
@@ -2390,7 +2403,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000217 f3480fb803                      POPCNT    rax, qword ptr [rbx]
+0000000000000218 f3480fb803                      POPCNT    rax, qword ptr [rbx]
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: POPCNT, Ins cat: SSE, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 23
@@ -2410,7 +2423,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-000000000000021C 66f30fbdc1                      LZCNT     ax, cx
+000000000000021D 66f30fbdc1                      LZCNT     ax, cx
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: LZCNT, Ins cat: LZCNT, CET tracked: no
         CPUID leaf: 0x80000001, reg: ecx, bit: 5
@@ -2429,7 +2442,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: M, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000221 f30fbdc1                        LZCNT     eax, ecx
+0000000000000222 f30fbdc1                        LZCNT     eax, ecx
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: LZCNT, Ins cat: LZCNT, CET tracked: no
         CPUID leaf: 0x80000001, reg: ecx, bit: 5
@@ -2448,7 +2461,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: M, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000225 f3480fbdc1                      LZCNT     rax, rcx
+0000000000000226 f3480fbdc1                      LZCNT     rax, rcx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: LZCNT, Ins cat: LZCNT, CET tracked: no
         CPUID leaf: 0x80000001, reg: ecx, bit: 5
@@ -2467,7 +2480,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: M, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-000000000000022A 66f30fbd03                      LZCNT     ax, word ptr [rbx]
+000000000000022B 66f30fbd03                      LZCNT     ax, word ptr [rbx]
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: LZCNT, Ins cat: LZCNT, CET tracked: no
         CPUID leaf: 0x80000001, reg: ecx, bit: 5
@@ -2487,7 +2500,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-000000000000022F f30fbd03                        LZCNT     eax, dword ptr [rbx]
+0000000000000230 f30fbd03                        LZCNT     eax, dword ptr [rbx]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: LZCNT, Ins cat: LZCNT, CET tracked: no
         CPUID leaf: 0x80000001, reg: ecx, bit: 5
@@ -2507,7 +2520,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000233 f3480fbd03                      LZCNT     rax, qword ptr [rbx]
+0000000000000234 f3480fbd03                      LZCNT     rax, qword ptr [rbx]
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: LZCNT, Ins cat: LZCNT, CET tracked: no
         CPUID leaf: 0x80000001, reg: ecx, bit: 5
@@ -2527,7 +2540,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000238 66f30fbcc1                      TZCNT     ax, cx
+0000000000000239 66f30fbcc1                      TZCNT     ax, cx
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: BMI1, Ins cat: BMI1, CET tracked: no
         CPUID leaf: 0x00000007, sub-leaf: 0x00000000, reg: ebx, bit: 3
@@ -2546,7 +2559,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  2, RawSize:  2, Encoding: M, RegType:  General Purpose, RegSize:  2, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-000000000000023D f30fbcc1                        TZCNT     eax, ecx
+000000000000023E f30fbcc1                        TZCNT     eax, ecx
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: BMI1, Ins cat: BMI1, CET tracked: no
         CPUID leaf: 0x00000007, sub-leaf: 0x00000000, reg: ebx, bit: 3
@@ -2565,7 +2578,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: M, RegType:  General Purpose, RegSize:  4, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000241 f3480fbcc1                      TZCNT     rax, rcx
+0000000000000242 f3480fbcc1                      TZCNT     rax, rcx
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: BMI1, Ins cat: BMI1, CET tracked: no
         CPUID leaf: 0x00000007, sub-leaf: 0x00000000, reg: ebx, bit: 3
@@ -2584,7 +2597,7 @@
         Operand: 1, Acc:  R-,  Type:   Register, Size:  8, RawSize:  8, Encoding: M, RegType:  General Purpose, RegSize:  8, RegId: 1, RegCount: 1
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000246 66f30fbc03                      TZCNT     ax, word ptr [rbx]
+0000000000000247 66f30fbc03                      TZCNT     ax, word ptr [rbx]
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: BMI1, Ins cat: BMI1, CET tracked: no
         CPUID leaf: 0x00000007, sub-leaf: 0x00000000, reg: ebx, bit: 3
@@ -2604,7 +2617,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-000000000000024B f30fbc03                        TZCNT     eax, dword ptr [rbx]
+000000000000024C f30fbc03                        TZCNT     eax, dword ptr [rbx]
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: BMI1, Ins cat: BMI1, CET tracked: no
         CPUID leaf: 0x00000007, sub-leaf: 0x00000000, reg: ebx, bit: 3
@@ -2624,7 +2637,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-000000000000024F f3480fbc03                      TZCNT     rax, qword ptr [rbx]
+0000000000000250 f3480fbc03                      TZCNT     rax, qword ptr [rbx]
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: BMI1, Ins cat: BMI1, CET tracked: no
         CPUID leaf: 0x00000007, sub-leaf: 0x00000000, reg: ebx, bit: 3
@@ -2644,7 +2657,7 @@
                 Segment: 3, Base: 3, 
         Operand: 2, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-0000000000000254 660fc7f0                        RDRAND    ax
+0000000000000255 660fc7f0                        RDRAND    ax
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: RDRAND, Ins cat: RDRAND, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 30
@@ -2662,7 +2675,7 @@
         Operand: 0, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: M, RegType:  General Purpose, RegSize:  2, RegId: 0, RegCount: 1
         Operand: 1, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000258 0fc7f0                          RDRAND    eax
+0000000000000259 0fc7f0                          RDRAND    eax
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: RDRAND, Ins cat: RDRAND, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 30
@@ -2680,7 +2693,7 @@
         Operand: 0, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: M, RegType:  General Purpose, RegSize:  4, RegId: 0, RegCount: 1
         Operand: 1, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-000000000000025B 480fc7f0                        RDRAND    rax
+000000000000025C 480fc7f0                        RDRAND    rax
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: RDRAND, Ins cat: RDRAND, CET tracked: no
         CPUID leaf: 0x00000001, reg: ecx, bit: 30
@@ -2698,7 +2711,7 @@
         Operand: 0, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: M, RegType:  General Purpose, RegSize:  8, RegId: 0, RegCount: 1
         Operand: 1, Acc:  -W,  Type:   Register, Size:  8, RawSize:  8, Encoding: S, RegType:            Flags, RegSize:  8, RegId: 0, RegCount: 1
 
-000000000000025F 66410fc7fe                      RDSEED    r14w
+0000000000000260 66410fc7fe                      RDSEED    r14w
         DSIZE: 16, ASIZE: 64, VLEN: -
         ISA Set: RDSEED, Ins cat: RDSEED, CET tracked: no
         CPUID leaf: 0x00000007, sub-leaf: 0x00000000, reg: ebx, bit: 18
@@ -2716,7 +2729,7 @@
         Operand: 0, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: M, RegType:  General Purpose, RegSize:  2, RegId: 14, RegCount: 1
         Operand: 1, Acc:  -W,  Type:   Register, Size:  2, RawSize:  2, Encoding: S, RegType:            Flags, RegSize:  2, RegId: 0, RegCount: 1
 
-0000000000000264 410fc7fe                        RDSEED    r14d
+0000000000000265 410fc7fe                        RDSEED    r14d
         DSIZE: 32, ASIZE: 64, VLEN: -
         ISA Set: RDSEED, Ins cat: RDSEED, CET tracked: no
         CPUID leaf: 0x00000007, sub-leaf: 0x00000000, reg: ebx, bit: 18
@@ -2734,7 +2747,7 @@
         Operand: 0, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: M, RegType:  General Purpose, RegSize:  4, RegId: 14, RegCount: 1
         Operand: 1, Acc:  -W,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000268 490fc7fe                        RDSEED    r14
+0000000000000269 490fc7fe                        RDSEED    r14
         DSIZE: 64, ASIZE: 64, VLEN: -
         ISA Set: RDSEED, Ins cat: RDSEED, CET tracked: no
         CPUID leaf: 0x00000007, sub-leaf: 0x00000000, reg: ebx, bit: 18

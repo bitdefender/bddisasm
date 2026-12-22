@@ -388,7 +388,7 @@ class Operand:
 
             # Now the operand size. After parsing the decorator and the operand type, we should be left with
             # the operand size only.
-            if self.Type in ['rK', 'mK', 'vK', 'aK'] and not op in valid_opsizes:
+            if self.Type in ['rK', 'mK', 'vK', 'aK'] and op not in valid_opsizes:
                 self.Size = 'q'
             elif self.Type in ['dfv']:
                 # No size for default flags value.

@@ -174,7 +174,7 @@ VBLENDMPS         ; Vfv{K}{z},Hfv,Wfv|B32       ;         ; evex m:2 p:1 l:x w:0
 VBLENDMPD         ; Vfv{K}{z},Hfv,Wfv|B64       ;         ; evex m:2 p:1 l:x w:1 0x65 /r            ; s:AVX512F, t:BLEND, l:fv, e:E4, w:W|R|R|R
 VPBLENDMB         ; Vfv{K}{z},Hfv,Wfv           ;         ; evex m:2 p:1 l:x w:0 0x66 /r            ; s:AVX512BW, t:BLEND, l:fvm, e:E4, w:W|R|R|R
 VPBLENDMW         ; Vfv{K}{z},Hfv,Wfv           ;         ; evex m:2 p:1 l:x w:1 0x66 /r            ; s:AVX512BW, t:BLEND, l:fvm, e:E4, w:W|R|R|R
-VCVT2PS2PHX       ; Vfv{K}{z},Hfv,Wfv|B32{er}   ;         ; evex m:2 p:1 l:x w:0 0x67 /r            ; s:AVX102, t:AVX10CONVERT, l:fv, e:E4NF, w:W|R|R|R, x:IE|OE|UE|PE|DE
+VCVT2PS2PHX       ; Vfv{K}{z},Hfv,Wfv|B32{er}   ;         ; evex m:2 p:1 l:x w:0 0x67 /r            ; s:AVX102, t:AVX10CONVERT, l:fv, e:E2, w:W|R|R|R, x:IE|OE|UE|PE|DE
 
 VP2INTERSECTD     ; rKq+1,Hfv,Wfv|B32           ;         ; evex m:2 p:3 l:x w:0 0x68 /r            ; s:AVX512VP2INTERSECT, t:AVX512VP2INTERSECT, l:fv, e:E4NF, w:W|R|R
 VP2INTERSECTQ     ; rKq+1,Hfv,Wfv|B64           ;         ; evex m:2 p:3 l:x w:1 0x68 /r            ; s:AVX512VP2INTERSECT, t:AVX512VP2INTERSECT, l:fv, e:E4NF, w:W|R|R
@@ -183,10 +183,12 @@ TCVTROWPS2PHH     ; Voq,mTt,Bd                  ;         ; evex m:2 p:0 l:2 w:0
 TCVTROWPS2PHL     ; Voq,mTt,Bd                  ;         ; evex m:2 p:1 l:2 w:0 0x6D /r:reg        ; s:AMXAVX512, t:AMX, e:AMX_EVEX_E8, w:W|R|R, m:NOTSX
 TCVTROWPS2BF16L   ; Voq,mTt,Bd                  ;         ; evex m:2 p:2 l:2 w:0 0x6D /r:reg        ; s:AMXAVX512, t:AMX, e:AMX_EVEX_E8, w:W|R|R, m:NOTSX
 TCVTROWPS2BF16H   ; Voq,mTt,Bd                  ;         ; evex m:2 p:3 l:2 w:0 0x6D /r:reg        ; s:AMXAVX512, t:AMX, e:AMX_EVEX_E8, w:W|R|R, m:NOTSX
-T2RPNTLVWZ0       ; rTt+1,Mt                    ;         ; evex m:2 p:0 l:0 w:0 0x6E /r:mem sibmem ; s:AMXTRANSPOSE, t:AMX, e:AMX_EVEX_E11, w:W|R, m:NOTSX
-T2RPNTLVWZ1       ; rTt+1,Mt                    ;         ; evex m:2 p:1 l:0 w:0 0x6E /r:mem sibmem ; s:AMXTRANSPOSE, t:AMX, e:AMX_EVEX_E11, w:W|R, m:NOTSX
-T2RPNTLVWZ0T1     ; rTt+1,Mt                    ;         ; evex m:2 p:0 l:0 w:0 0x6F /r:mem sibmem ; s:AMXTRANSPOSE, t:AMX, e:AMX_EVEX_E11, w:W|R, m:NOTSX
-T2RPNTLVWZ1T1     ; rTt+1,Mt                    ;         ; evex m:2 p:1 l:0 w:0 0x6F /r:mem sibmem ; s:AMXTRANSPOSE, t:AMX, e:AMX_EVEX_E11, w:W|R, m:NOTSX
+
+# Removed in APX spec 355828-007US.
+#T2RPNTLVWZ0       ; rTt+1,Mt                    ;         ; evex m:2 p:0 l:0 w:0 0x6E /r:mem sibmem ; s:AMXTRANSPOSE, t:AMX, e:AMX_EVEX_E11, w:W|R, m:NOTSX
+#T2RPNTLVWZ1       ; rTt+1,Mt                    ;         ; evex m:2 p:1 l:0 w:0 0x6E /r:mem sibmem ; s:AMXTRANSPOSE, t:AMX, e:AMX_EVEX_E11, w:W|R, m:NOTSX
+#T2RPNTLVWZ0T1     ; rTt+1,Mt                    ;         ; evex m:2 p:0 l:0 w:0 0x6F /r:mem sibmem ; s:AMXTRANSPOSE, t:AMX, e:AMX_EVEX_E11, w:W|R, m:NOTSX
+#T2RPNTLVWZ1T1     ; rTt+1,Mt                    ;         ; evex m:2 p:1 l:0 w:0 0x6F /r:mem sibmem ; s:AMXTRANSPOSE, t:AMX, e:AMX_EVEX_E11, w:W|R, m:NOTSX
 
 # 0x70 - 0x7F
 VPSHLDVW          ; Vfv{K}{z},Hfv,Wfv           ;         ; evex m:2 p:1 l:x w:1 0x70 /r            ; s:AVX512VBMI2, t:AVX512VBMI, l:fvm, e:E4, w:RW|R|R|R
@@ -198,8 +200,8 @@ VCVTNE2PS2BF16    ; Vfv{K}{z},Hfv,Wfv|B32       ;         ; evex m:2 p:3 l:x w:0
 VPSHRDVD          ; Vfv{K}{z},Hfv,Wfv|B32       ;         ; evex m:2 p:1 l:x w:0 0x73 /r            ; s:AVX512VBMI2, t:AVX512VBMI, l:fv, e:E4, w:RW|R|R|R
 VPSHRDVQ          ; Vfv{K}{z},Hfv,Wfv|B64       ;         ; evex m:2 p:1 l:x w:1 0x73 /r            ; s:AVX512VBMI2, t:AVX512VBMI, l:fv, e:E4, w:RW|R|R|R
 VCVTBIASPH2BF8    ; Vhv{K}{z},Hfv,Wfv|B16       ;         ; evex m:2 p:0 l:x w:0 0x74 /r            ; s:AVX102, t:AVX10CONVERT, l:fv, e:E4NF, w:W|R|R|R
-VCVTNEPH2BF8      ; Vhv{K}{z},Wfv|B16           ;         ; evex m:2 p:2 l:x w:0 0x74 /r            ; s:AVX102, t:AVX10CONVERT, l:fv, e:E4NF, w:W|R|R, x:IE|OE|UE|PE|DE
-VCVTNE2PH2BF8     ; Vfv{K}{z},Hfv,Wfv|B16       ;         ; evex m:2 p:3 l:x w:0 0x74 /r            ; s:AVX102, t:AVX10CONVERT, l:fv, e:E4NF, w:W|R|R|R, x:IE|OE|UE|PE|DE
+VCVTPH2BF8        ; Vhv{K}{z},Wfv|B16           ;         ; evex m:2 p:2 l:x w:0 0x74 /r            ; s:AVX102, t:AVX10CONVERT, l:fv, e:E4NF, w:W|R|R
+VCVT2PH2BF8       ; Vfv{K}{z},Hfv,Wfv|B16       ;         ; evex m:2 p:3 l:x w:0 0x74 /r            ; s:AVX102, t:AVX10CONVERT, l:fv, e:E4NF, w:W|R|R|R
 
 VPERMI2B          ; Vfv{K}{z},Hfv,Wfv           ;         ; evex m:2 p:1 l:x w:0 0x75 /r            ; s:AVX512VBMI, t:AVX512VBMI, l:fvm, e:E4NFnb, w:RW|R|R|R
 VPERMI2W          ; Vfv{K}{z},Hfv,Wfv           ;         ; evex m:2 p:1 l:x w:1 0x75 /r            ; s:AVX512BW, t:AVX512, l:fvm, e:E4NFnb, w:RW|R|R|R

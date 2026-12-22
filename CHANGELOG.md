@@ -4,6 +4,28 @@ All notable (user-facing) changes to this project will be documented in this fil
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [3.2.0] - 2026-12-22
+
+### Added
+- Support for the following new instructions in bddisasm: `UDB`, `VPMLDSABFLYDQ`.
+- New CPUID flag: `AVX_10_V1_AUX`.
+
+### Fixed
+- Stale icache bytes when `SHEMU_OPT_DIRECT_MAPPED_SHELL` is used, `AccessShellcode` fails and the integrator wishes to retry/continue emulation after the emulator returns an error. This may lead to emulating the incorect opcodes.
+- Decoder out-of-bounds read past `InstructionBytes` and into `OpCodeBytes`, `VendMode` and `FeatMode`, when decoding in legacy mode. This does not cross a security boundary (only `INSTRUX` contents are read), and the decoder would properly return an error anyway.
+- Documentation around the `AuxData` and `LogContext` - `LogContext` is not used and is deprecated. Only `AuxData` is used and passed to the `Log` callback.
+- Prioritize `ND_STATUS_INSTRUCTION_TOO_LONG` over `ND_STATUS_BUFFER_TOO_SMALL` whenever an instruction length would exceed 15 bytes, even if the buffer is not large enough (no bytes are accessed in that case).
+
+### Changed
+- Removed MXCSR updates in bddisasm for several conversion instructions.
+- Renamed several instructions in bddisasm from `VCVTNE*` to `VCVT*` form.
+- Changed `VCVT2PS2PHX` exception type from `E4NF` to `E2`.
+
+### Removed
+- Support for 256-bit vector length SAE and ER support via the EVEX.U bit.
+- Support for APX promoted AMX-TRANSPOSE instructions.
+
+
 ## [3.1.2] - 2026-11-03
 
 ### Changed

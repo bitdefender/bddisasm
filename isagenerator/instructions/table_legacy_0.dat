@@ -390,6 +390,7 @@ SAR          ; Ev,CL       ; Fv                ;            0xD3 /7        ; s:I
 AAM          ; Ib          ; AL,AH,Fv          ;            0xD4 ib        ; s:I86, t:DECIMAL, w:R|RW|W|W,  f:AADM, m:NO64
 AAD          ; Ib          ; AL,AH,Fv          ;            0xD5 ib        ; s:I86, t:DECIMAL, w:R|RW|RW|W, f:AADM, m:NO64
 SALC         ;             ; AL,Fv             ;            0xD6           ; s:I86, t:FLAGOP, w:W|R, f:CF=t
+UDB          ;             ;                   ;       mo64 0xD6           ; s:LONGMODE, t:MISC
 XLATB        ;             ; AL,pBXALb         ;            0xD7           ; s:I86, t:MISC, w:W|R
 
 # 0xE0 - 0xEF

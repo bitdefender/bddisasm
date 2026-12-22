@@ -65,6 +65,7 @@ set_to_string(
     case ND_SET_AMXTRANSPOSE:          return "AMX-TRANSPOSE";
     case ND_SET_AVX:                   return "AVX";
     case ND_SET_AVX102:                return "AVX10_2";
+    case ND_SET_AVX10VPMLDSABFLYDQ:    return "AVX10VPMLDSABFLYDQ";
     case ND_SET_AVX2:                  return "AVX2";
     case ND_SET_AVX2GATHER:            return "AVX2GATHER";
     case ND_SET_AVX5124FMAPS:          return "AVX5124FMAPS";
@@ -269,6 +270,7 @@ category_to_string(
     case ND_CAT_MOVDIRI:              return "MOVDIRI";
     case ND_CAT_MPX:                  return "MPX";
     case ND_CAT_NOP:                  return "NOP";
+    case ND_CAT_NTT:                  return "NTT";
     case ND_CAT_PCLMULQDQ:            return "PCLMULQDQ";
     case ND_CAT_PCONFIG:              return "PCONFIG";
     case ND_CAT_POP:                  return "POP";
@@ -650,7 +652,7 @@ print_instruction(
 
         if (0 != Instrux->CpuidFlag.Flag)
         {
-            char *regs[4] = { "eax", "ecx", "edx", "ebx" };
+            const char *regs[4] = { "eax", "ecx", "edx", "ebx" };
 
             printf("        CPUID leaf: 0x%08x", Instrux->CpuidFlag.Leaf);
 
@@ -695,7 +697,7 @@ print_instruction(
         {
             DWORD fidx, all;
             bool individual = false;
-            char *flags[22] = { "CF", NULL, "PF", NULL, "AF", NULL, "ZF", "SF", "TF", "IF", "DF", 
+            const char *flags[22] = { "CF", NULL, "PF", NULL, "AF", NULL, "ZF", "SF", "TF", "IF", "DF", 
                 "OF", "IOPL",NULL, "NT", NULL, "RF", "VM", "AC", "VIF", "VIP", "ID" };
 
             all = Instrux->FlagsAccess.Tested.Raw | Instrux->FlagsAccess.Modified.Raw | Instrux->FlagsAccess.Set.Raw | 

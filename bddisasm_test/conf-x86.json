@@ -735,6 +735,13 @@
         "command": "decode"
     },
     {
+        "f_source": "x86/avx10/avx10_vpmldsabflydq.asm",
+        "f_result": "x86/avx10/avx10_vpmldsabflydq.result",
+        "f_test": "x86/avx10/avx10_vpmldsabflydq.test",
+        "options": "-b64",
+        "command": "decode"
+    },
+    {
         "f_source": "x86/avx10/avx101_64.asm",
         "f_result": "x86/avx10/avx101_64.result",
         "f_test": "x86/avx10/avx101_64.test",

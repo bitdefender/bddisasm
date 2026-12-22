@@ -583,8 +583,6 @@ def dump_mnemonics(mnemonics, fname):
         f.write('const char *gMnemonics[ND_MNEMONICS_COUNT] = \n')
         f.write('{\n')
 
-        i = 0
-        ln = 0
         for m in mnemonics:
             f.write('    "%s",\n' % m)
 
@@ -609,7 +607,7 @@ def dump_constants(constants, constants_sets, constants_types, fname):
 
         for c in constants:
             f.write('    %s,\n' % c)
-
+        f.write('    ND_INS_INVALID_LAST,\n')
         f.write('\n} ND_INS_CLASS;\n\n\n')
 
         # Now the instruction sets.
@@ -618,6 +616,7 @@ def dump_constants(constants, constants_sets, constants_types, fname):
         f.write('    ND_SET_INVALID = 0,\n')
         for c in constants_sets:
             f.write('    %s,\n' % c)
+        f.write('    ND_SET_INVALID_LAST,\n')
         f.write('\n} ND_INS_SET;\n\n\n')
     
         # Now the instruction types.
@@ -626,6 +625,7 @@ def dump_constants(constants, constants_sets, constants_types, fname):
         f.write('    ND_CAT_INVALID = 0,\n')
         for c in constants_types:
             f.write('    %s,\n' % c)
+        f.write('    ND_CAT_INVALID_LAST,\n')
         f.write('\n} ND_INS_CATEGORY;\n\n\n')
     
         # Done!
@@ -639,7 +639,6 @@ def dump_master_table(instructions, fname):
         f.write('\n')
         f.write('#define ND_INSTRUCTIONS_COUNT %d\n' % len(instructions))
         f.write('\n')
-        flags = []
         f.write('const ND_IDBE gInstructions[ND_INSTRUCTIONS_COUNT] = \n')
         f.write('{\n')
         for i in instructions:

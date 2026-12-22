@@ -106,7 +106,7 @@ ShemuHexlify(
     }
 
     // Convert instruction bytes to string.
-    for (ND_UINT32 i = 0; i < ValueSize; i++)
+    for (ND_UINT64 i = 0; i < ValueSize; i++)
     {
         Hex[(i * 2) + 0] = hexDigits[(Value[i] >> 4) & 0xF];
         Hex[(i * 2) + 1] = hexDigits[(Value[i] >> 0) & 0xF];
@@ -465,20 +465,25 @@ ShemuMemFetch(
         // If the entire address is NOT inside the cache, re-fill the entire line, starting with Gla.
         if (!ShemuIsIcachePtr(Context, Gla, 1) || !ShemuIsIcachePtr(Context, Gla + Size - 1, 1))
         {
-            // Re-fill the line.
-            Context->Icache.Address = Gla;
-            Context->Icache.Size = MIN(SHEMU_ICACHE_SIZE, Context->ShellcodeSize - offset);
+            ND_UINT64 fetchSize = MIN(SHEMU_ICACHE_SIZE, Context->ShellcodeSize - offset);
 
-            if (Context->Icache.Size < Size)
+            // Flush the existing cache.
+            ShemuFlushIcache(Context);
+
+            if (fetchSize < Size)
             {
                 return SHEMU_ABORT_RIP_OUTSIDE;
             }
 
             if ((ND_NULL == Context->AccessShellcode) || 
-                !Context->AccessShellcode(Context, Gla, (ND_SIZET)Context->Icache.Size, Context->Icache.Icache, ND_FALSE))
+                !Context->AccessShellcode(Context, Gla, (ND_SIZET)fetchSize, Context->Icache.Icache, ND_FALSE))
             {
                 return SHEMU_ABORT_FETCH_ERROR;
             }
+
+            // Mark the line as valid once it has been fetched.
+            Context->Icache.Address = Gla;
+            Context->Icache.Size = fetchSize;
         }
 
         addr = Context->Icache.Icache;

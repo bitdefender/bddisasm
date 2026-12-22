@@ -13,7 +13,7 @@
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_07_opcode_f8_pp_03_l_00_w_00_modrmreg_00_modrmmod_01_nov_00_no1632_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2706, // URDMSR Rq,Id
+    2699, // URDMSR Rq,Id
     0,
 };
 
@@ -86,7 +86,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_07_opcode_f8_pp_03_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_07_opcode_f8_pp_02_l_00_w_00_modrmreg_00_modrmmod_01_nov_00_no1632_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2710, // UWRMSR Id,Rq
+    2703, // UWRMSR Id,Rq
     0,
 };
 
@@ -244,7 +244,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_07_opcode_f6_pp_03_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_07_opcode_f6_pp_02_l_00_w_00_modrmreg_00_modrmmod_01_nov_00_no1632_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4136, // WRMSRNS Id,Rq
+    4130, // WRMSRNS Id,Rq
     0,
 };
 
@@ -593,7 +593,7 @@ const ND_TABLE_OPCODE gVexMap_mmmmm_07_opcode =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_05_opcode_fd_pp_03_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2645, // TDPBHF8PS rTt,mTt,vTt
+    2637, // TDPBHF8PS rTt,mTt,vTt
     0,
 };
 
@@ -677,7 +677,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_05_opcode_fd_pp_03_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_05_opcode_fd_pp_02_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2651, // TDPHBF8PS rTt,mTt,vTt
+    2643, // TDPHBF8PS rTt,mTt,vTt
     0,
 };
 
@@ -761,7 +761,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_05_opcode_fd_pp_02_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_05_opcode_fd_pp_01_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2652, // TDPHF8PS rTt,mTt,vTt
+    2644, // TDPHF8PS rTt,mTt,vTt
     0,
 };
 
@@ -845,7 +845,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_05_opcode_fd_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_05_opcode_fd_pp_00_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2644, // TDPBF8PS rTt,mTt,vTt
+    2636, // TDPBF8PS rTt,mTt,vTt
     0,
 };
 
@@ -941,7 +941,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_05_opcode_fd_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_05_opcode_f9_pp_01_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2625, // T2RPNTLVWZ1RST1 rTt+1,Mt
+    2618, // T2RPNTLVWZ1RST1 rTt+1,Mt
     0,
 };
 
@@ -1023,7 +1023,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_05_opcode_f9_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_05_opcode_f9_pp_00_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2617, // T2RPNTLVWZ0RST1 rTt+1,Mt
+    2614, // T2RPNTLVWZ0RST1 rTt+1,Mt
     0,
 };
 
@@ -1117,7 +1117,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_05_opcode_f9_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_05_opcode_f8_pp_01_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2623, // T2RPNTLVWZ1RS rTt+1,Mt
+    2617, // T2RPNTLVWZ1RS rTt+1,Mt
     0,
 };
 
@@ -1199,7 +1199,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_05_opcode_f8_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_05_opcode_f8_pp_00_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2615, // T2RPNTLVWZ0RS rTt+1,Mt
+    2613, // T2RPNTLVWZ0RS rTt+1,Mt
     0,
 };
 
@@ -1597,7 +1597,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_f0_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_df_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2737, // VAESKEYGENASSIST Vdq,Wdq,Ib
+    2730, // VAESKEYGENASSIST Vdq,Wdq,Ib
     0,
 };
 
@@ -1637,7 +1637,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_df_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_de_pp_01_l_00_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4075, // VSM3RNDS2 Vdq,Hdq,Wdq,Ib
+    4069, // VSM3RNDS2 Vdq,Hdq,Wdq,Ib
     0,
 };
 
@@ -1678,7 +1678,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_de_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_cf_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3230, // VGF2P8AFFINEINVQB Vx,Hx,Wx,Ib
+    3223, // VGF2P8AFFINEINVQB Vx,Hx,Wx,Ib
     0,
 };
 
@@ -1707,7 +1707,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_cf_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_ce_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3232, // VGF2P8AFFINEQB Vx,Hx,Wx,Ib
+    3225, // VGF2P8AFFINEQB Vx,Hx,Wx,Ib
     0,
 };
 
@@ -1736,14 +1736,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_ce_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_7f_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3185, // VFNMSUBSD Vdq,Hdq,Ldq,Wsd
+    3178, // VFNMSUBSD Vdq,Hdq,Ldq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_7f_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3184, // VFNMSUBSD Vdq,Hdq,Wsd,Ldq
+    3177, // VFNMSUBSD Vdq,Hdq,Wsd,Ldq
     0,
 };
 
@@ -1772,14 +1772,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_7f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_7e_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3187, // VFNMSUBSS Vdq,Hdq,Ldq,Wss
+    3180, // VFNMSUBSS Vdq,Hdq,Ldq,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_7e_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3186, // VFNMSUBSS Vdq,Hdq,Wss,Ldq
+    3179, // VFNMSUBSS Vdq,Hdq,Wss,Ldq
     0,
 };
 
@@ -1808,14 +1808,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_7e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_7d_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3181, // VFNMSUBPD Vx,Hx,Lx,Wx
+    3174, // VFNMSUBPD Vx,Hx,Lx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_7d_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3180, // VFNMSUBPD Vx,Hx,Wx,Lx
+    3173, // VFNMSUBPD Vx,Hx,Wx,Lx
     0,
 };
 
@@ -1844,14 +1844,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_7d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_7c_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3183, // VFNMSUBPS Vx,Hx,Lx,Wx
+    3176, // VFNMSUBPS Vx,Hx,Lx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_7c_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3182, // VFNMSUBPS Vx,Hx,Wx,Lx
+    3175, // VFNMSUBPS Vx,Hx,Wx,Lx
     0,
 };
 
@@ -1880,14 +1880,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_7c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_7b_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3144, // VFNMADDSD Vdq,Hdq,Ldq,Wsd
+    3137, // VFNMADDSD Vdq,Hdq,Ldq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_7b_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3143, // VFNMADDSD Vdq,Hdq,Wsd,Ldq
+    3136, // VFNMADDSD Vdq,Hdq,Wsd,Ldq
     0,
 };
 
@@ -1916,14 +1916,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_7b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_7a_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3146, // VFNMADDSS Vdq,Hdq,Ldq,Wss
+    3139, // VFNMADDSS Vdq,Hdq,Ldq,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_7a_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3145, // VFNMADDSS Vdq,Hdq,Wss,Ldq
+    3138, // VFNMADDSS Vdq,Hdq,Wss,Ldq
     0,
 };
 
@@ -1952,14 +1952,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_7a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_79_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3140, // VFNMADDPD Vx,Hx,Lx,Wx
+    3133, // VFNMADDPD Vx,Hx,Lx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_79_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3139, // VFNMADDPD Vx,Hx,Wx,Lx
+    3132, // VFNMADDPD Vx,Hx,Wx,Lx
     0,
 };
 
@@ -1988,14 +1988,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_79_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_78_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3142, // VFNMADDPS Vx,Hx,Lx,Wx
+    3135, // VFNMADDPS Vx,Hx,Lx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_78_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3141, // VFNMADDPS Vx,Hx,Wx,Lx
+    3134, // VFNMADDPS Vx,Hx,Wx,Lx
     0,
 };
 
@@ -2024,14 +2024,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_78_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_6f_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3101, // VFMSUBSD Vdq,Hdq,Ldq,Wsd
+    3094, // VFMSUBSD Vdq,Hdq,Ldq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_6f_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3100, // VFMSUBSD Vdq,Hdq,Wsd,Ldq
+    3093, // VFMSUBSD Vdq,Hdq,Wsd,Ldq
     0,
 };
 
@@ -2060,14 +2060,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_6f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_6e_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3103, // VFMSUBSS Vdq,Hdq,Ldq,Wss
+    3096, // VFMSUBSS Vdq,Hdq,Ldq,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_6e_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3102, // VFMSUBSS Vdq,Hdq,Wss,Ldq
+    3095, // VFMSUBSS Vdq,Hdq,Wss,Ldq
     0,
 };
 
@@ -2096,14 +2096,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_6e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_6d_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3097, // VFMSUBPD Vx,Hx,Lx,Wx
+    3090, // VFMSUBPD Vx,Hx,Lx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_6d_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3096, // VFMSUBPD Vx,Hx,Wx,Lx
+    3089, // VFMSUBPD Vx,Hx,Wx,Lx
     0,
 };
 
@@ -2132,14 +2132,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_6d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_6c_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3099, // VFMSUBPS Vx,Hx,Lx,Wx
+    3092, // VFMSUBPS Vx,Hx,Lx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_6c_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3098, // VFMSUBPS Vx,Hx,Wx,Lx
+    3091, // VFMSUBPS Vx,Hx,Wx,Lx
     0,
 };
 
@@ -2168,14 +2168,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_6c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_6b_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3022, // VFMADDSD Vdq,Hdq,Ldq,Wsd
+    3015, // VFMADDSD Vdq,Hdq,Ldq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_6b_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3021, // VFMADDSD Vdq,Hdq,Wsd,Ldq
+    3014, // VFMADDSD Vdq,Hdq,Wsd,Ldq
     0,
 };
 
@@ -2204,14 +2204,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_6b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_6a_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3024, // VFMADDSS Vdq,Hdq,Ldq,Wss
+    3017, // VFMADDSS Vdq,Hdq,Ldq,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_6a_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3023, // VFMADDSS Vdq,Hdq,Wss,Ldq
+    3016, // VFMADDSS Vdq,Hdq,Wss,Ldq
     0,
 };
 
@@ -2240,14 +2240,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_6a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_69_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3018, // VFMADDPD Vx,Hx,Lx,Wx
+    3011, // VFMADDPD Vx,Hx,Lx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_69_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3017, // VFMADDPD Vx,Hx,Wx,Lx
+    3010, // VFMADDPD Vx,Hx,Wx,Lx
     0,
 };
 
@@ -2276,14 +2276,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_69_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_68_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3020, // VFMADDPS Vx,Hx,Lx,Wx
+    3013, // VFMADDPS Vx,Hx,Lx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_68_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3019, // VFMADDPS Vx,Hx,Wx,Lx
+    3012, // VFMADDPS Vx,Hx,Wx,Lx
     0,
 };
 
@@ -2312,7 +2312,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_68_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_63_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3531, // VPCMPISTRI Vdq,Wdq,Ib
+    3524, // VPCMPISTRI Vdq,Wdq,Ib
     0,
 };
 
@@ -2352,7 +2352,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_63_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_62_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3532, // VPCMPISTRM Vdq,Wdq,Ib
+    3525, // VPCMPISTRM Vdq,Wdq,Ib
     0,
 };
 
@@ -2392,7 +2392,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_62_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_61_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3521, // VPCMPESTRI Vdq,Wdq,Ib
+    3514, // VPCMPESTRI Vdq,Wdq,Ib
     0,
 };
 
@@ -2432,7 +2432,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_61_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_60_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3522, // VPCMPESTRM Vdq,Wdq,Ib
+    3515, // VPCMPESTRM Vdq,Wdq,Ib
     0,
 };
 
@@ -2472,14 +2472,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_60_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_5f_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3093, // VFMSUBADDPD Vx,Hx,Lx,Wx
+    3086, // VFMSUBADDPD Vx,Hx,Lx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_5f_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3092, // VFMSUBADDPD Vx,Hx,Wx,Lx
+    3085, // VFMSUBADDPD Vx,Hx,Wx,Lx
     0,
 };
 
@@ -2508,14 +2508,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_5f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_5e_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3095, // VFMSUBADDPS Vx,Hx,Lx,Wx
+    3088, // VFMSUBADDPS Vx,Hx,Lx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_5e_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3094, // VFMSUBADDPS Vx,Hx,Wx,Lx
+    3087, // VFMSUBADDPS Vx,Hx,Wx,Lx
     0,
 };
 
@@ -2544,14 +2544,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_5e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_5d_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3041, // VFMADDSUBPD Vx,Hx,Lx,Wx
+    3034, // VFMADDSUBPD Vx,Hx,Lx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_5d_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3040, // VFMADDSUBPD Vx,Hx,Wx,Lx
+    3033, // VFMADDSUBPD Vx,Hx,Wx,Lx
     0,
 };
 
@@ -2580,14 +2580,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_5d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_5c_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3043, // VFMADDSUBPS Vx,Hx,Lx,Wx
+    3036, // VFMADDSUBPS Vx,Hx,Lx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_5c_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3042, // VFMADDSUBPS Vx,Hx,Wx,Lx
+    3035, // VFMADDSUBPS Vx,Hx,Wx,Lx
     0,
 };
 
@@ -2616,7 +2616,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_5c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_4c_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3491, // VPBLENDVB Vx,Hx,Wx,Lx
+    3484, // VPBLENDVB Vx,Hx,Wx,Lx
     0,
 };
 
@@ -2645,7 +2645,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_4c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_4b_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2754, // VBLENDVPD Vx,Hx,Wx,Lx
+    2747, // VBLENDVPD Vx,Hx,Wx,Lx
     0,
 };
 
@@ -2674,7 +2674,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_4b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_4a_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2755, // VBLENDVPS Vx,Hx,Wx,Lx
+    2748, // VBLENDVPS Vx,Hx,Wx,Lx
     0,
 };
 
@@ -2703,14 +2703,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_4a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_49_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3597, // VPERMIL2PD Vx,Hx,Lx,Wx,m2zIb
+    3590, // VPERMIL2PD Vx,Hx,Lx,Wx,m2zIb
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_49_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3596, // VPERMIL2PD Vx,Hx,Wx,Lx,m2zIb
+    3589, // VPERMIL2PD Vx,Hx,Wx,Lx,m2zIb
     0,
 };
 
@@ -2739,14 +2739,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_49_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_48_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3599, // VPERMIL2PS Vx,Hx,Lx,Wx,m2zIb
+    3592, // VPERMIL2PS Vx,Hx,Lx,Wx,m2zIb
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_48_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3598, // VPERMIL2PS Vx,Hx,Wx,Lx,m2zIb
+    3591, // VPERMIL2PS Vx,Hx,Wx,Lx,m2zIb
     0,
 };
 
@@ -2775,7 +2775,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_48_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_46_pp_01_l_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3586, // VPERM2I128 Vqq,Hqq,Wqq,Ib
+    3579, // VPERM2I128 Vqq,Hqq,Wqq,Ib
     0,
 };
 
@@ -2816,7 +2816,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_46_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_44_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3508, // VPCLMULQDQ Vx,Hx,Wx,Ib
+    3501, // VPCLMULQDQ Vx,Hx,Wx,Ib
     0,
 };
 
@@ -2835,7 +2835,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_44_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_42_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3414, // VMPSADBW Vx,Hx,Wx,Ib
+    3407, // VMPSADBW Vx,Hx,Wx,Ib
     0,
 };
 
@@ -2854,7 +2854,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_42_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_41_pp_01_l_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2951, // VDPPD Vdq,Hdq,Wdq,Ib
+    2944, // VDPPD Vdq,Hdq,Wdq,Ib
     0,
 };
 
@@ -2885,7 +2885,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_41_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_40_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2953, // VDPPS Vx,Hx,Wx,Ib
+    2946, // VDPPS Vx,Hx,Wx,Ib
     0,
 };
 
@@ -2904,7 +2904,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_40_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_39_pp_01_l_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2965, // VEXTRACTI128 Wdq,Vqq,Ib
+    2958, // VEXTRACTI128 Wdq,Vqq,Ib
     0,
 };
 
@@ -2954,7 +2954,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_39_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_38_pp_01_l_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3244, // VINSERTI128 Vqq,Hqq,Wdq,Ib
+    3237, // VINSERTI128 Vqq,Hqq,Wdq,Ib
     0,
 };
 
@@ -3411,14 +3411,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_30_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_22_pp_01_l_00_wi_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3684, // VPINSRQ Vdq,Hdq,Ey,Ib
+    3677, // VPINSRQ Vdq,Hdq,Ey,Ib
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_22_pp_01_l_00_wi_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3682, // VPINSRD Vdq,Hdq,Ey,Ib
+    3675, // VPINSRD Vdq,Hdq,Ey,Ib
     0,
 };
 
@@ -3459,14 +3459,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_22_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_21_pp_01_l_00_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3252, // VINSERTPS Vdq,Hdq,Udq,Ib
+    3245, // VINSERTPS Vdq,Hdq,Udq,Ib
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_21_pp_01_l_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3251, // VINSERTPS Vdq,Hdq,Md,Ib
+    3244, // VINSERTPS Vdq,Hdq,Md,Ib
     0,
 };
 
@@ -3507,14 +3507,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_21_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_20_pp_01_l_00_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3680, // VPINSRB Vdq,Hdq,Rd,Ib
+    3673, // VPINSRB Vdq,Hdq,Rd,Ib
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_20_pp_01_l_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3679, // VPINSRB Vdq,Hdq,Mb,Ib
+    3672, // VPINSRB Vdq,Hdq,Mb,Ib
     0,
 };
 
@@ -3555,7 +3555,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_20_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_1d_pp_01_l_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2854, // VCVTPS2PH Wdq,Vqq,Ib
+    2847, // VCVTPS2PH Wdq,Vqq,Ib
     0,
 };
 
@@ -3581,7 +3581,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_03_opcode_1d_pp_01_l_01_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_1d_pp_01_l_00_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2853, // VCVTPS2PH Wq,Vdq,Ib
+    2846, // VCVTPS2PH Wq,Vdq,Ib
     0,
 };
 
@@ -3631,7 +3631,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_1d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_19_pp_01_l_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2960, // VEXTRACTF128 Wdq,Vqq,Ib
+    2953, // VEXTRACTF128 Wdq,Vqq,Ib
     0,
 };
 
@@ -3681,7 +3681,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_19_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_18_pp_01_l_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3239, // VINSERTF128 Vqq,Hqq,Wdq,Ib
+    3232, // VINSERTF128 Vqq,Hqq,Wdq,Ib
     0,
 };
 
@@ -3722,7 +3722,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_18_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_17_pp_01_l_00_modrmmod_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2973, // VEXTRACTPS Ry,Vdq,Ib
+    2966, // VEXTRACTPS Ry,Vdq,Ib
     0,
 };
 
@@ -3738,7 +3738,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_03_opcode_17_pp_01_l_00_modrmmod_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_17_pp_01_l_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2972, // VEXTRACTPS Md,Vdq,Ib
+    2965, // VEXTRACTPS Md,Vdq,Ib
     0,
 };
 
@@ -3788,7 +3788,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_17_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_16_pp_01_l_00_wi_01_modrmmod_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3640, // VPEXTRQ Ry,Vdq,Ib
+    3633, // VPEXTRQ Ry,Vdq,Ib
     0,
 };
 
@@ -3804,7 +3804,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_03_opcode_16_pp_01_l_00_wi_01_modrmmod_01_no
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_16_pp_01_l_00_wi_01_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3639, // VPEXTRQ Mq,Vdq,Ib
+    3632, // VPEXTRQ Mq,Vdq,Ib
     0,
 };
 
@@ -3830,7 +3830,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_03_opcode_16_pp_01_l_00_wi_01_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_16_pp_01_l_00_wi_00_modrmmod_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3636, // VPEXTRD Ry,Vdq,Ib
+    3629, // VPEXTRD Ry,Vdq,Ib
     0,
 };
 
@@ -3846,7 +3846,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_03_opcode_16_pp_01_l_00_wi_00_modrmmod_01_no
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_16_pp_01_l_00_wi_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3635, // VPEXTRD Md,Vdq,Ib
+    3628, // VPEXTRD Md,Vdq,Ib
     0,
 };
 
@@ -3906,7 +3906,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_16_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_15_pp_01_l_00_modrmmod_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3646, // VPEXTRW Ry,Vdq,Ib
+    3639, // VPEXTRW Ry,Vdq,Ib
     0,
 };
 
@@ -3922,7 +3922,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_03_opcode_15_pp_01_l_00_modrmmod_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_15_pp_01_l_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3645, // VPEXTRW Mw,Vdq,Ib
+    3638, // VPEXTRW Mw,Vdq,Ib
     0,
 };
 
@@ -3972,7 +3972,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_15_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_14_pp_01_l_00_modrmmod_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3632, // VPEXTRB Ry,Vdq,Ib
+    3625, // VPEXTRB Ry,Vdq,Ib
     0,
 };
 
@@ -3988,7 +3988,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_03_opcode_14_pp_01_l_00_modrmmod_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_14_pp_01_l_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3631, // VPEXTRB Mb,Vdq,Ib
+    3624, // VPEXTRB Mb,Vdq,Ib
     0,
 };
 
@@ -4038,7 +4038,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_14_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_0f_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3475, // VPALIGNR Vx,Hx,Wx,Ib
+    3468, // VPALIGNR Vx,Hx,Wx,Ib
     0,
 };
 
@@ -4057,7 +4057,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_0f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_0e_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3492, // VPBLENDW Vx,Hx,Wx,Ib
+    3485, // VPBLENDW Vx,Hx,Wx,Ib
     0,
 };
 
@@ -4076,7 +4076,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_0e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_0d_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2752, // VBLENDPD Vx,Hx,Wx,Ib
+    2745, // VBLENDPD Vx,Hx,Wx,Ib
     0,
 };
 
@@ -4095,7 +4095,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_0d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_0c_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2753, // VBLENDPS Vx,Hx,Wx,Ib
+    2746, // VBLENDPS Vx,Hx,Wx,Ib
     0,
 };
 
@@ -4114,7 +4114,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_0c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_0b_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4028, // VROUNDSD Vsd,Hsd,Wsd,Ib
+    4022, // VROUNDSD Vsd,Hsd,Wsd,Ib
     0,
 };
 
@@ -4133,7 +4133,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_0b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_0a_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4029, // VROUNDSS Vss,Hss,Wss,Ib
+    4023, // VROUNDSS Vss,Hss,Wss,Ib
     0,
 };
 
@@ -4152,7 +4152,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_0a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_09_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4026, // VROUNDPD Vx,Wx,Ib
+    4020, // VROUNDPD Vx,Wx,Ib
     0,
 };
 
@@ -4180,7 +4180,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_09_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_08_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4027, // VROUNDPS Vx,Wx,Ib
+    4021, // VROUNDPS Vx,Wx,Ib
     0,
 };
 
@@ -4208,7 +4208,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_08_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_06_pp_01_l_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3585, // VPERM2F128 Vqq,Hqq,Wqq,Ib
+    3578, // VPERM2F128 Vqq,Hqq,Wqq,Ib
     0,
 };
 
@@ -4249,7 +4249,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_06_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_05_pp_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3603, // VPERMILPD Vx,Wx,Ib
+    3596, // VPERMILPD Vx,Wx,Ib
     0,
 };
 
@@ -4287,7 +4287,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_05_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_04_pp_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3607, // VPERMILPS Vx,Wx,Ib
+    3600, // VPERMILPS Vx,Wx,Ib
     0,
 };
 
@@ -4325,7 +4325,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_04_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_02_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3486, // VPBLENDD Vx,Hx,Wx,Ib
+    3479, // VPBLENDD Vx,Hx,Wx,Ib
     0,
 };
 
@@ -4354,7 +4354,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_02_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_01_pp_01_l_01_w_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3611, // VPERMPD Vqq,Wqq,Ib
+    3604, // VPERMPD Vqq,Wqq,Ib
     0,
 };
 
@@ -4404,7 +4404,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_03_opcode_01_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_03_opcode_00_pp_01_l_01_w_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3617, // VPERMQ Vqq,Wqq,Ib
+    3610, // VPERMQ Vqq,Wqq,Ib
     0,
 };
 
@@ -5654,7 +5654,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_e0_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_df_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2731, // VAESDECLAST Vx,Hx,Wx
+    2724, // VAESDECLAST Vx,Hx,Wx
     0,
 };
 
@@ -5673,7 +5673,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_df_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_de_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2729, // VAESDEC Vx,Hx,Wx
+    2722, // VAESDEC Vx,Hx,Wx
     0,
 };
 
@@ -5692,7 +5692,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_de_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_dd_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2735, // VAESENCLAST Vx,Hx,Wx
+    2728, // VAESENCLAST Vx,Hx,Wx
     0,
 };
 
@@ -5711,7 +5711,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_dd_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_dc_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2733, // VAESENC Vx,Hx,Wx
+    2726, // VAESENC Vx,Hx,Wx
     0,
 };
 
@@ -5730,7 +5730,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_dc_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_db_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2736, // VAESIMC Vdq,Wdq
+    2729, // VAESIMC Vdq,Wdq
     0,
 };
 
@@ -5770,7 +5770,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_db_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_da_pp_03_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4079, // VSM4RNDS4 Vx,Hx,Wx
+    4073, // VSM4RNDS4 Vx,Hx,Wx
     0,
 };
 
@@ -5787,7 +5787,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_da_pp_03_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_da_pp_02_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4077, // VSM4KEY4 Vx,Hx,Wx
+    4071, // VSM4KEY4 Vx,Hx,Wx
     0,
 };
 
@@ -5804,7 +5804,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_da_pp_02_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_da_pp_01_l_00_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4074, // VSM3MSG2 Vdq,Hdq,Wdq
+    4068, // VSM3MSG2 Vdq,Hdq,Wdq
     0,
 };
 
@@ -5833,7 +5833,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_da_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_da_pp_00_l_00_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4073, // VSM3MSG1 Vdq,Hdq,Wdq
+    4067, // VSM3MSG1 Vdq,Hdq,Wdq
     0,
 };
 
@@ -5874,7 +5874,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_da_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_d3_pp_02_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3576, // VPDPWSUDS Vx,Hx,Wx
+    3569, // VPDPWSUDS Vx,Hx,Wx
     0,
 };
 
@@ -5891,7 +5891,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_d3_pp_02_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_d3_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3580, // VPDPWUSDS Vx,Hx,Wx
+    3573, // VPDPWUSDS Vx,Hx,Wx
     0,
 };
 
@@ -5908,7 +5908,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_d3_pp_01_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_d3_pp_00_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3584, // VPDPWUUDS Vx,Hx,Wx
+    3577, // VPDPWUUDS Vx,Hx,Wx
     0,
 };
 
@@ -5937,7 +5937,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_d3_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_d2_pp_02_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3574, // VPDPWSUD Vx,Hx,Wx
+    3567, // VPDPWSUD Vx,Hx,Wx
     0,
 };
 
@@ -5954,7 +5954,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_d2_pp_02_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_d2_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3578, // VPDPWUSD Vx,Hx,Wx
+    3571, // VPDPWUSD Vx,Hx,Wx
     0,
 };
 
@@ -5971,7 +5971,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_d2_pp_01_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_d2_pp_00_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3582, // VPDPWUUD Vx,Hx,Wx
+    3575, // VPDPWUUD Vx,Hx,Wx
     0,
 };
 
@@ -6000,7 +6000,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_d2_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_cf_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3234, // VGF2P8MULB Vx,Hx,Wx
+    3227, // VGF2P8MULB Vx,Hx,Wx
     0,
 };
 
@@ -6029,7 +6029,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_cf_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_cd_pp_03_l_01_w_00_modrmmod_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4063, // VSHA512MSG2 Vqq,Uqq
+    4057, // VSHA512MSG2 Vqq,Uqq
     0,
 };
 
@@ -6089,7 +6089,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_cd_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_cc_pp_03_l_01_w_00_modrmmod_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4062, // VSHA512MSG1 Vqq,Udq
+    4056, // VSHA512MSG1 Vqq,Udq
     0,
 };
 
@@ -6149,7 +6149,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_cc_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_cb_pp_03_l_01_w_00_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4064, // VSHA512RNDS2 Vqq,Hqq,Udq
+    4058, // VSHA512RNDS2 Vqq,Hqq,Udq
     0,
 };
 
@@ -6200,14 +6200,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_cb_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_bf_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3176, // VFNMSUB231SD Vdq,Hdq,Wsd
+    3169, // VFNMSUB231SD Vdq,Hdq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_bf_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3179, // VFNMSUB231SS Vdq,Hdq,Wss
+    3172, // VFNMSUB231SS Vdq,Hdq,Wss
     0,
 };
 
@@ -6236,14 +6236,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_bf_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_be_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3171, // VFNMSUB231PD Vx,Hx,Wx
+    3164, // VFNMSUB231PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_be_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3174, // VFNMSUB231PS Vx,Hx,Wx
+    3167, // VFNMSUB231PS Vx,Hx,Wx
     0,
 };
 
@@ -6272,14 +6272,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_be_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_bd_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3135, // VFNMADD231SD Vdq,Hdq,Wsd
+    3128, // VFNMADD231SD Vdq,Hdq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_bd_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3138, // VFNMADD231SS Vdq,Hdq,Wss
+    3131, // VFNMADD231SS Vdq,Hdq,Wss
     0,
 };
 
@@ -6308,14 +6308,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_bd_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_bc_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3130, // VFNMADD231PD Vx,Hx,Wx
+    3123, // VFNMADD231PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_bc_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3133, // VFNMADD231PS Vx,Hx,Wx
+    3126, // VFNMADD231PS Vx,Hx,Wx
     0,
 };
 
@@ -6344,14 +6344,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_bc_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_bb_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3073, // VFMSUB231SD Vdq,Hdq,Wsd
+    3066, // VFMSUB231SD Vdq,Hdq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_bb_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3076, // VFMSUB231SS Vdq,Hdq,Wss
+    3069, // VFMSUB231SS Vdq,Hdq,Wss
     0,
 };
 
@@ -6380,14 +6380,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_bb_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_ba_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3068, // VFMSUB231PD Vx,Hx,Wx
+    3061, // VFMSUB231PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_ba_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3071, // VFMSUB231PS Vx,Hx,Wx
+    3064, // VFMSUB231PS Vx,Hx,Wx
     0,
 };
 
@@ -6416,14 +6416,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_ba_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b9_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3011, // VFMADD231SD Vdq,Hdq,Wsd
+    3004, // VFMADD231SD Vdq,Hdq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b9_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3014, // VFMADD231SS Vdq,Hdq,Wss
+    3007, // VFMADD231SS Vdq,Hdq,Wss
     0,
 };
 
@@ -6452,14 +6452,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_b9_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b8_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3006, // VFMADD231PD Vx,Hx,Wx
+    2999, // VFMADD231PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b8_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3009, // VFMADD231PS Vx,Hx,Wx
+    3002, // VFMADD231PS Vx,Hx,Wx
     0,
 };
 
@@ -6488,14 +6488,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_b8_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b7_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3088, // VFMSUBADD231PD Vx,Hx,Wx
+    3081, // VFMSUBADD231PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b7_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3091, // VFMSUBADD231PS Vx,Hx,Wx
+    3084, // VFMSUBADD231PS Vx,Hx,Wx
     0,
 };
 
@@ -6524,14 +6524,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_b7_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b6_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3036, // VFMADDSUB231PD Vx,Hx,Wx
+    3029, // VFMADDSUB231PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b6_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3039, // VFMADDSUB231PS Vx,Hx,Wx
+    3032, // VFMADDSUB231PS Vx,Hx,Wx
     0,
 };
 
@@ -6560,7 +6560,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_b6_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b5_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3704, // VPMADD52HUQ Vx,Hx,Wx
+    3697, // VPMADD52HUQ Vx,Hx,Wx
     0,
 };
 
@@ -6589,7 +6589,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_b5_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b4_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3706, // VPMADD52LUQ Vx,Hx,Wx
+    3699, // VPMADD52LUQ Vx,Hx,Wx
     0,
 };
 
@@ -6618,7 +6618,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_b4_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b1_pp_02_w_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2748, // VBCSTNEBF162PS Vx,Mw
+    2741, // VBCSTNEBF162PS Vx,Mw
     0,
 };
 
@@ -6654,7 +6654,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_b1_pp_02_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b1_pp_01_w_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2749, // VBCSTNESH2PS Vx,Mw
+    2742, // VBCSTNESH2PS Vx,Mw
     0,
 };
 
@@ -6702,7 +6702,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_b1_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b0_pp_03_w_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2815, // VCVTNEOBF162PS Vx,Mx
+    2808, // VCVTNEOBF162PS Vx,Mx
     0,
 };
 
@@ -6738,7 +6738,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_b0_pp_03_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b0_pp_02_w_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2813, // VCVTNEEBF162PS Vx,Mx
+    2806, // VCVTNEEBF162PS Vx,Mx
     0,
 };
 
@@ -6774,7 +6774,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_b0_pp_02_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b0_pp_01_w_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2814, // VCVTNEEPH2PS Vx,Mx
+    2807, // VCVTNEEPH2PS Vx,Mx
     0,
 };
 
@@ -6810,7 +6810,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_b0_pp_01_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_b0_pp_00_w_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2816, // VCVTNEOPH2PS Vx,Mx
+    2809, // VCVTNEOPH2PS Vx,Mx
     0,
 };
 
@@ -6858,14 +6858,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_b0_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_af_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3165, // VFNMSUB213SD Vdq,Hdq,Wsd
+    3158, // VFNMSUB213SD Vdq,Hdq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_af_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3168, // VFNMSUB213SS Vdq,Hdq,Wss
+    3161, // VFNMSUB213SS Vdq,Hdq,Wss
     0,
 };
 
@@ -6894,14 +6894,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_af_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_ae_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3160, // VFNMSUB213PD Vx,Hx,Wx
+    3153, // VFNMSUB213PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_ae_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3163, // VFNMSUB213PS Vx,Hx,Wx
+    3156, // VFNMSUB213PS Vx,Hx,Wx
     0,
 };
 
@@ -6930,14 +6930,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_ae_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_ad_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3124, // VFNMADD213SD Vdq,Hdq,Wsd
+    3117, // VFNMADD213SD Vdq,Hdq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_ad_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3127, // VFNMADD213SS Vdq,Hdq,Wss
+    3120, // VFNMADD213SS Vdq,Hdq,Wss
     0,
 };
 
@@ -6966,14 +6966,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_ad_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_ac_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3119, // VFNMADD213PD Vx,Hx,Wx
+    3112, // VFNMADD213PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_ac_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3122, // VFNMADD213PS Vx,Hx,Wx
+    3115, // VFNMADD213PS Vx,Hx,Wx
     0,
 };
 
@@ -7002,14 +7002,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_ac_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_ab_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3062, // VFMSUB213SD Vdq,Hdq,Wsd
+    3055, // VFMSUB213SD Vdq,Hdq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_ab_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3065, // VFMSUB213SS Vdq,Hdq,Wss
+    3058, // VFMSUB213SS Vdq,Hdq,Wss
     0,
 };
 
@@ -7038,14 +7038,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_ab_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_aa_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3057, // VFMSUB213PD Vx,Hx,Wx
+    3050, // VFMSUB213PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_aa_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3060, // VFMSUB213PS Vx,Hx,Wx
+    3053, // VFMSUB213PS Vx,Hx,Wx
     0,
 };
 
@@ -7074,14 +7074,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_aa_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_a9_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3000, // VFMADD213SD Vdq,Hdq,Wsd
+    2993, // VFMADD213SD Vdq,Hdq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_a9_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3003, // VFMADD213SS Vdq,Hdq,Wss
+    2996, // VFMADD213SS Vdq,Hdq,Wss
     0,
 };
 
@@ -7110,14 +7110,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_a9_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_a8_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2995, // VFMADD213PD Vx,Hx,Wx
+    2988, // VFMADD213PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_a8_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2998, // VFMADD213PS Vx,Hx,Wx
+    2991, // VFMADD213PS Vx,Hx,Wx
     0,
 };
 
@@ -7146,14 +7146,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_a8_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_a7_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3083, // VFMSUBADD213PD Vx,Hx,Wx
+    3076, // VFMSUBADD213PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_a7_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3086, // VFMSUBADD213PS Vx,Hx,Wx
+    3079, // VFMSUBADD213PS Vx,Hx,Wx
     0,
 };
 
@@ -7182,14 +7182,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_a7_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_a6_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3031, // VFMADDSUB213PD Vx,Hx,Wx
+    3024, // VFMADDSUB213PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_a6_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3034, // VFMADDSUB213PS Vx,Hx,Wx
+    3027, // VFMADDSUB213PS Vx,Hx,Wx
     0,
 };
 
@@ -7218,14 +7218,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_a6_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_9f_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3154, // VFNMSUB132SD Vdq,Hdq,Wsd
+    3147, // VFNMSUB132SD Vdq,Hdq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_9f_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3157, // VFNMSUB132SS Vdq,Hdq,Wss
+    3150, // VFNMSUB132SS Vdq,Hdq,Wss
     0,
 };
 
@@ -7254,14 +7254,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_9f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_9e_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3149, // VFNMSUB132PD Vx,Hx,Wx
+    3142, // VFNMSUB132PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_9e_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3152, // VFNMSUB132PS Vx,Hx,Wx
+    3145, // VFNMSUB132PS Vx,Hx,Wx
     0,
 };
 
@@ -7290,14 +7290,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_9e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_9d_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3113, // VFNMADD132SD Vdq,Hdq,Wsd
+    3106, // VFNMADD132SD Vdq,Hdq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_9d_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3116, // VFNMADD132SS Vdq,Hdq,Wss
+    3109, // VFNMADD132SS Vdq,Hdq,Wss
     0,
 };
 
@@ -7326,14 +7326,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_9d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_9c_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3108, // VFNMADD132PD Vx,Hx,Wx
+    3101, // VFNMADD132PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_9c_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3111, // VFNMADD132PS Vx,Hx,Wx
+    3104, // VFNMADD132PS Vx,Hx,Wx
     0,
 };
 
@@ -7362,14 +7362,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_9c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_9b_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3051, // VFMSUB132SD Vdq,Hdq,Wsd
+    3044, // VFMSUB132SD Vdq,Hdq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_9b_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3054, // VFMSUB132SS Vdq,Hdq,Wss
+    3047, // VFMSUB132SS Vdq,Hdq,Wss
     0,
 };
 
@@ -7398,14 +7398,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_9b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_9a_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3046, // VFMSUB132PD Vx,Hx,Wx
+    3039, // VFMSUB132PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_9a_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3049, // VFMSUB132PS Vx,Hx,Wx
+    3042, // VFMSUB132PS Vx,Hx,Wx
     0,
 };
 
@@ -7434,14 +7434,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_9a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_99_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2989, // VFMADD132SD Vdq,Hdq,Wsd
+    2982, // VFMADD132SD Vdq,Hdq,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_99_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2992, // VFMADD132SS Vdq,Hdq,Wss
+    2985, // VFMADD132SS Vdq,Hdq,Wss
     0,
 };
 
@@ -7470,14 +7470,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_99_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_98_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2984, // VFMADD132PD Vx,Hx,Wx
+    2977, // VFMADD132PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_98_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2987, // VFMADD132PS Vx,Hx,Wx
+    2980, // VFMADD132PS Vx,Hx,Wx
     0,
 };
 
@@ -7506,14 +7506,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_98_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_97_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3078, // VFMSUBADD132PD Vx,Hx,Wx
+    3071, // VFMSUBADD132PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_97_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3081, // VFMSUBADD132PS Vx,Hx,Wx
+    3074, // VFMSUBADD132PS Vx,Hx,Wx
     0,
 };
 
@@ -7542,14 +7542,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_97_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_96_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3026, // VFMADDSUB132PD Vx,Hx,Wx
+    3019, // VFMADDSUB132PD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_96_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3029, // VFMADDSUB132PS Vx,Hx,Wx
+    3022, // VFMADDSUB132PS Vx,Hx,Wx
     0,
 };
 
@@ -7578,7 +7578,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_96_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_93_pp_01_w_01_modrmmod_00_modrmrm_04_vxnevr_vxnevv_vrnevv_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3212, // VGATHERQPD Vx,Mvm64n,Hx
+    3205, // VGATHERQPD Vx,Mvm64n,Hx
     0,
 };
 
@@ -7620,7 +7620,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_02_opcode_93_pp_01_w_01_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_93_pp_01_w_00_modrmmod_00_modrmrm_04_vxnevr_vxnevv_vrnevv_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3214, // VGATHERQPS Vdq,Mvm64n,Hdq
+    3207, // VGATHERQPS Vdq,Mvm64n,Hdq
     0,
 };
 
@@ -7684,7 +7684,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_93_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_92_pp_01_w_01_modrmmod_00_modrmrm_04_vxnevr_vxnevv_vrnevv_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3200, // VGATHERDPD Vx,Mvm32h,Hx
+    3193, // VGATHERDPD Vx,Mvm32h,Hx
     0,
 };
 
@@ -7726,7 +7726,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_02_opcode_92_pp_01_w_01_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_92_pp_01_w_00_modrmmod_00_modrmrm_04_vxnevr_vxnevv_vrnevv_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3202, // VGATHERDPS Vx,Mvm32n,Hx
+    3195, // VGATHERDPS Vx,Mvm32n,Hx
     0,
 };
 
@@ -7790,7 +7790,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_92_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_91_pp_01_w_01_modrmmod_00_modrmrm_04_vxnevr_vxnevv_vrnevv_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3654, // VPGATHERQQ Vx,Mvm64n,Hx
+    3647, // VPGATHERQQ Vx,Mvm64n,Hx
     0,
 };
 
@@ -7832,7 +7832,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_02_opcode_91_pp_01_w_01_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_91_pp_01_w_00_modrmmod_00_modrmrm_04_vxnevr_vxnevv_vrnevv_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3652, // VPGATHERQD Vdq,Mvm64n,Hdq
+    3645, // VPGATHERQD Vdq,Mvm64n,Hdq
     0,
 };
 
@@ -7896,7 +7896,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_91_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_90_pp_01_w_01_modrmmod_00_modrmrm_04_vxnevr_vxnevv_vrnevv_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3650, // VPGATHERDQ Vx,Mvm32h,Hx
+    3643, // VPGATHERDQ Vx,Mvm32h,Hx
     0,
 };
 
@@ -7938,7 +7938,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_02_opcode_90_pp_01_w_01_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_90_pp_01_w_00_modrmmod_00_modrmrm_04_vxnevr_vxnevv_vrnevv_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3648, // VPGATHERDD Vx,Mvm32n,Hx
+    3641, // VPGATHERDD Vx,Mvm32n,Hx
     0,
 };
 
@@ -8002,7 +8002,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_90_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_8e_pp_01_w_01_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3714, // VPMASKMOVQ Mx,Hx,Vx
+    3707, // VPMASKMOVQ Mx,Hx,Vx
     0,
 };
 
@@ -8019,7 +8019,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_02_opcode_8e_pp_01_w_01_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_8e_pp_01_w_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3712, // VPMASKMOVD Mx,Hx,Vx
+    3705, // VPMASKMOVD Mx,Hx,Vx
     0,
 };
 
@@ -8058,7 +8058,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_8e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_8c_pp_01_w_01_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3713, // VPMASKMOVQ Vx,Hx,Mx
+    3706, // VPMASKMOVQ Vx,Hx,Mx
     0,
 };
 
@@ -8075,7 +8075,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_02_opcode_8c_pp_01_w_01_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_8c_pp_01_w_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3711, // VPMASKMOVD Vx,Hx,Mx
+    3704, // VPMASKMOVD Vx,Hx,Mx
     0,
 };
 
@@ -8114,7 +8114,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_8c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_79_pp_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3506, // VPBROADCASTW Vx,Ww
+    3499, // VPBROADCASTW Vx,Ww
     0,
 };
 
@@ -8152,7 +8152,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_79_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_78_pp_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3495, // VPBROADCASTB Vx,Wb
+    3488, // VPBROADCASTB Vx,Wb
     0,
 };
 
@@ -8190,7 +8190,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_78_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_72_pp_02_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2822, // VCVTNEPS2BF16 Vx,Wx
+    2811, // VCVTNEPS2BF16 Vx,Wx
     0,
 };
 
@@ -8228,7 +8228,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_72_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_6f_pp_01_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2627, // T2RPNTLVWZ1T1 rTt+1,Mt
+    2619, // T2RPNTLVWZ1T1 rTt+1,Mt
     0,
 };
 
@@ -8310,7 +8310,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_6f_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_6f_pp_00_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2619, // T2RPNTLVWZ0T1 rTt+1,Mt
+    2615, // T2RPNTLVWZ0T1 rTt+1,Mt
     0,
 };
 
@@ -8404,7 +8404,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_6f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_6e_pp_01_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2621, // T2RPNTLVWZ1 rTt+1,Mt
+    2616, // T2RPNTLVWZ1 rTt+1,Mt
     0,
 };
 
@@ -8486,7 +8486,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_6e_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_6e_pp_00_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2613, // T2RPNTLVWZ0 rTt+1,Mt
+    2612, // T2RPNTLVWZ0 rTt+1,Mt
     0,
 };
 
@@ -8580,7 +8580,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_6e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_6c_pp_03_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2682, // TTDPFP16PS rTt,mTt,vTt
+    2674, // TTDPFP16PS rTt,mTt,vTt
     0,
 };
 
@@ -8664,7 +8664,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_6c_pp_03_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_6c_pp_02_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2681, // TTDPBF16PS rTt,mTt,vTt
+    2673, // TTDPBF16PS rTt,mTt,vTt
     0,
 };
 
@@ -8748,7 +8748,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_6c_pp_02_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_6c_pp_01_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2628, // TCMMIMFP16PS rTt,mTt,vTt
+    2620, // TCMMIMFP16PS rTt,mTt,vTt
     0,
 };
 
@@ -8832,7 +8832,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_6c_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_6c_pp_00_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2629, // TCMMRLFP16PS rTt,mTt,vTt
+    2621, // TCMMRLFP16PS rTt,mTt,vTt
     0,
 };
 
@@ -8928,7 +8928,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_6c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_6b_pp_03_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2679, // TTCMMIMFP16PS rTt,mTt,vTt
+    2671, // TTCMMIMFP16PS rTt,mTt,vTt
     0,
 };
 
@@ -9012,7 +9012,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_6b_pp_03_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_6b_pp_02_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2680, // TTCMMRLFP16PS rTt,mTt,vTt
+    2672, // TTCMMRLFP16PS rTt,mTt,vTt
     0,
 };
 
@@ -9096,7 +9096,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_6b_pp_02_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_6b_pp_01_l_00_w_00_modrmmod_01_nov_00_no1632_00_trlt8_00_tmlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2631, // TCONJTFP16 rTt,mTt
+    2623, // TCONJTFP16 rTt,mTt
     0,
 };
 
@@ -9171,7 +9171,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_6b_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_6b_pp_00_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2630, // TCONJTCMMIMFP16PS rTt,mTt,vTt
+    2622, // TCONJTCMMIMFP16PS rTt,mTt,vTt
     0,
 };
 
@@ -9267,7 +9267,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_6b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_5f_pp_02_l_00_w_00_modrmmod_01_nov_00_no1632_00_trlt8_00_tmlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2684, // TTRANSPOSED rTt,mTt
+    2676, // TTRANSPOSED rTt,mTt
     0,
 };
 
@@ -9354,7 +9354,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_5f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_5e_pp_03_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2646, // TDPBSSD rTt,mTt,vTt
+    2638, // TDPBSSD rTt,mTt,vTt
     0,
 };
 
@@ -9438,7 +9438,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_5e_pp_03_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_5e_pp_02_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2647, // TDPBSUD rTt,mTt,vTt
+    2639, // TDPBSUD rTt,mTt,vTt
     0,
 };
 
@@ -9522,7 +9522,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_5e_pp_02_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_5e_pp_01_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2648, // TDPBUSD rTt,mTt,vTt
+    2640, // TDPBUSD rTt,mTt,vTt
     0,
 };
 
@@ -9606,7 +9606,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_5e_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_5e_pp_00_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2649, // TDPBUUD rTt,mTt,vTt
+    2641, // TDPBUUD rTt,mTt,vTt
     0,
 };
 
@@ -9702,7 +9702,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_5e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_5c_pp_03_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2650, // TDPFP16PS rTt,mTt,vTt
+    2642, // TDPFP16PS rTt,mTt,vTt
     0,
 };
 
@@ -9786,7 +9786,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_5c_pp_03_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_5c_pp_02_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2643, // TDPBF16PS rTt,mTt,vTt
+    2635, // TDPBF16PS rTt,mTt,vTt
     0,
 };
 
@@ -9882,7 +9882,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_5c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_5a_pp_01_l_01_w_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2762, // VBROADCASTI128 Vqq,Mdq
+    2755, // VBROADCASTI128 Vqq,Mdq
     0,
 };
 
@@ -9942,7 +9942,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_5a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_59_pp_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3503, // VPBROADCASTQ Vx,Wq
+    3496, // VPBROADCASTQ Vx,Wq
     0,
 };
 
@@ -9980,7 +9980,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_59_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_58_pp_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3498, // VPBROADCASTD Vx,Wd
+    3491, // VPBROADCASTD Vx,Wd
     0,
 };
 
@@ -10018,7 +10018,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_58_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_53_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3572, // VPDPWSSDS Vx,Hx,Wx
+    3565, // VPDPWSSDS Vx,Hx,Wx
     0,
 };
 
@@ -10047,7 +10047,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_53_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_52_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3570, // VPDPWSSD Vx,Hx,Wx
+    3563, // VPDPWSSD Vx,Hx,Wx
     0,
 };
 
@@ -10076,7 +10076,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_52_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_51_pp_03_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3556, // VPDPBSSDS Vx,Hx,Wx
+    3549, // VPDPBSSDS Vx,Hx,Wx
     0,
 };
 
@@ -10093,7 +10093,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_51_pp_03_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_51_pp_02_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3560, // VPDPBSUDS Vx,Hx,Wx
+    3553, // VPDPBSUDS Vx,Hx,Wx
     0,
 };
 
@@ -10110,7 +10110,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_51_pp_02_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_51_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3564, // VPDPBUSDS Vx,Hx,Wx
+    3557, // VPDPBUSDS Vx,Hx,Wx
     0,
 };
 
@@ -10127,7 +10127,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_51_pp_01_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_51_pp_00_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3568, // VPDPBUUDS Vx,Hx,Wx
+    3561, // VPDPBUUDS Vx,Hx,Wx
     0,
 };
 
@@ -10156,7 +10156,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_51_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_50_pp_03_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3554, // VPDPBSSD Vx,Hx,Wx
+    3547, // VPDPBSSD Vx,Hx,Wx
     0,
 };
 
@@ -10173,7 +10173,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_50_pp_03_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_50_pp_02_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3558, // VPDPBSUD Vx,Hx,Wx
+    3551, // VPDPBSUD Vx,Hx,Wx
     0,
 };
 
@@ -10190,7 +10190,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_50_pp_02_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_50_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3562, // VPDPBUSD Vx,Hx,Wx
+    3555, // VPDPBUSD Vx,Hx,Wx
     0,
 };
 
@@ -10207,7 +10207,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_50_pp_01_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_50_pp_00_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3566, // VPDPBUUD Vx,Hx,Wx
+    3559, // VPDPBUUD Vx,Hx,Wx
     0,
 };
 
@@ -10236,7 +10236,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_50_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_4b_pp_03_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2663, // TILELOADD rTt,Mt
+    2655, // TILELOADD rTt,Mt
     0,
 };
 
@@ -10318,7 +10318,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_4b_pp_03_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_4b_pp_02_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2674, // TILESTORED Mt,rTt
+    2666, // TILESTORED Mt,rTt
     0,
 };
 
@@ -10400,7 +10400,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_4b_pp_02_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_4b_pp_01_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2669, // TILELOADDT1 rTt,Mt
+    2661, // TILELOADDT1 rTt,Mt
     0,
 };
 
@@ -10494,7 +10494,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_4b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_4a_pp_03_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2665, // TILELOADDRS rTt,Mt
+    2657, // TILELOADDRS rTt,Mt
     0,
 };
 
@@ -10576,7 +10576,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_4a_pp_03_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_4a_pp_01_l_00_w_00_modrmmod_00_modrmrm_04_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2667, // TILELOADDRST1 rTt,Mt
+    2659, // TILELOADDRST1 rTt,Mt
     0,
 };
 
@@ -10670,7 +10670,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_4a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_49_pp_03_l_00_w_00_modrmmod_01_modrmrm_00_nov_00_no1632_00_trlt8_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2675, // TILEZERO rTt
+    2667, // TILEZERO rTt
     0,
 };
 
@@ -10825,7 +10825,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_49_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_49_pp_00_l_00_w_00_modrmreg_00_modrmmod_01_modrmrm_00_nov_00_no1632_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2672, // TILERELEASE
+    2664, // TILERELEASE
     0,
 };
 
@@ -10951,7 +10951,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_49_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_48_pp_01_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2677, // TMMULTF32PS rTt,mTt,vTt
+    2669, // TMMULTF32PS rTt,mTt,vTt
     0,
 };
 
@@ -11035,7 +11035,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_02_opcode_48_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_48_pp_00_l_00_w_00_modrmmod_01_no1632_00_trlt8_00_tmlt8_00_tvlt8_00_trnetm_trnetv_tvnetm_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2683, // TTMMULTF32PS rTt,mTt,vTt
+    2675, // TTMMULTF32PS rTt,mTt,vTt
     0,
 };
 
@@ -11131,14 +11131,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_48_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_47_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3910, // VPSLLVQ Vx,Hx,Wx
+    3904, // VPSLLVQ Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_47_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3908, // VPSLLVD Vx,Hx,Wx
+    3902, // VPSLLVD Vx,Hx,Wx
     0,
 };
 
@@ -11167,7 +11167,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_47_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_46_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3923, // VPSRAVD Vx,Hx,Wx
+    3917, // VPSRAVD Vx,Hx,Wx
     0,
 };
 
@@ -11196,14 +11196,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_46_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_45_pp_01_w_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3943, // VPSRLVQ Vx,Hx,Wx
+    3937, // VPSRLVQ Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_45_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3941, // VPSRLVD Vx,Hx,Wx
+    3935, // VPSRLVD Vx,Hx,Wx
     0,
 };
 
@@ -11232,7 +11232,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_45_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_41_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3670, // VPHMINPOSUW Vdq,Wdq
+    3663, // VPHMINPOSUW Vdq,Wdq
     0,
 };
 
@@ -11272,7 +11272,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_41_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_40_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3815, // VPMULLD Vx,Hx,Wx
+    3809, // VPMULLD Vx,Hx,Wx
     0,
 };
 
@@ -11291,7 +11291,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_40_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_3f_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3725, // VPMAXUD Vx,Hx,Wx
+    3718, // VPMAXUD Vx,Hx,Wx
     0,
 };
 
@@ -11310,7 +11310,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_3f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_3e_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3728, // VPMAXUW Vx,Hx,Wx
+    3721, // VPMAXUW Vx,Hx,Wx
     0,
 };
 
@@ -11329,7 +11329,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_3e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_3d_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3718, // VPMAXSD Vx,Hx,Wx
+    3711, // VPMAXSD Vx,Hx,Wx
     0,
 };
 
@@ -11348,7 +11348,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_3d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_3c_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3716, // VPMAXSB Vx,Hx,Wx
+    3709, // VPMAXSB Vx,Hx,Wx
     0,
 };
 
@@ -11367,7 +11367,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_3c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_3b_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3739, // VPMINUD Vx,Hx,Wx
+    3732, // VPMINUD Vx,Hx,Wx
     0,
 };
 
@@ -11386,7 +11386,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_3b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_3a_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3742, // VPMINUW Vx,Hx,Wx
+    3735, // VPMINUW Vx,Hx,Wx
     0,
 };
 
@@ -11405,7 +11405,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_3a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_39_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3732, // VPMINSD Vx,Hx,Wx
+    3725, // VPMINSD Vx,Hx,Wx
     0,
 };
 
@@ -11424,7 +11424,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_39_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_38_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3730, // VPMINSB Vx,Hx,Wx
+    3723, // VPMINSB Vx,Hx,Wx
     0,
 };
 
@@ -11443,7 +11443,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_38_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_37_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3528, // VPCMPGTQ Vx,Hx,Wx
+    3521, // VPCMPGTQ Vx,Hx,Wx
     0,
 };
 
@@ -11462,7 +11462,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_37_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_36_pp_01_l_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3589, // VPERMD Vqq,Hqq,Wqq
+    3582, // VPERMD Vqq,Hqq,Wqq
     0,
 };
 
@@ -11503,7 +11503,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_36_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_35_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3799, // VPMOVZXDQ Vqq,Wdq
+    3793, // VPMOVZXDQ Vqq,Wdq
     0,
 };
 
@@ -11519,7 +11519,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_02_opcode_35_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_35_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3798, // VPMOVZXDQ Vdq,Wq
+    3792, // VPMOVZXDQ Vdq,Wq
     0,
 };
 
@@ -11559,7 +11559,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_35_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_34_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3805, // VPMOVZXWQ Vqq,Wq
+    3799, // VPMOVZXWQ Vqq,Wq
     0,
 };
 
@@ -11575,7 +11575,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_02_opcode_34_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_34_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3804, // VPMOVZXWQ Vdq,Wd
+    3798, // VPMOVZXWQ Vdq,Wd
     0,
 };
 
@@ -11615,7 +11615,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_34_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_33_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3802, // VPMOVZXWD Vqq,Wdq
+    3796, // VPMOVZXWD Vqq,Wdq
     0,
 };
 
@@ -11631,7 +11631,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_02_opcode_33_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_33_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3801, // VPMOVZXWD Vdq,Wq
+    3795, // VPMOVZXWD Vdq,Wq
     0,
 };
 
@@ -11671,7 +11671,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_33_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_32_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3793, // VPMOVZXBQ Vqq,Wd
+    3787, // VPMOVZXBQ Vqq,Wd
     0,
 };
 
@@ -11687,7 +11687,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_02_opcode_32_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_32_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3792, // VPMOVZXBQ Vdq,Ww
+    3786, // VPMOVZXBQ Vdq,Ww
     0,
 };
 
@@ -11727,7 +11727,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_32_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_31_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3790, // VPMOVZXBD Vqq,Wq
+    3784, // VPMOVZXBD Vqq,Wq
     0,
 };
 
@@ -11743,7 +11743,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_02_opcode_31_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_31_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3789, // VPMOVZXBD Vdq,Wd
+    3783, // VPMOVZXBD Vdq,Wd
     0,
 };
 
@@ -11783,7 +11783,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_31_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_30_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3796, // VPMOVZXBW Vqq,Wdq
+    3790, // VPMOVZXBW Vqq,Wdq
     0,
 };
 
@@ -11799,7 +11799,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_02_opcode_30_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_30_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3795, // VPMOVZXBW Vdq,Wq
+    3789, // VPMOVZXBW Vdq,Wq
     0,
 };
 
@@ -11839,7 +11839,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_30_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_2f_pp_01_w_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3257, // VMASKMOVPD Mx,Hx,Vx
+    3250, // VMASKMOVPD Mx,Hx,Vx
     0,
 };
 
@@ -11878,7 +11878,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_2f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_2e_pp_01_w_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3259, // VMASKMOVPS Mx,Hx,Vx
+    3252, // VMASKMOVPS Mx,Hx,Vx
     0,
 };
 
@@ -11917,7 +11917,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_2e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_2d_pp_01_w_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3256, // VMASKMOVPD Vx,Hx,Mx
+    3249, // VMASKMOVPD Vx,Hx,Mx
     0,
 };
 
@@ -11956,7 +11956,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_2d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_2c_pp_01_w_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3258, // VMASKMOVPS Vx,Hx,Mx
+    3251, // VMASKMOVPS Vx,Hx,Mx
     0,
 };
 
@@ -11995,7 +11995,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_2c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_2b_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3455, // VPACKUSDW Vx,Hx,Wx
+    3448, // VPACKUSDW Vx,Hx,Wx
     0,
 };
 
@@ -12014,7 +12014,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_2b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_2a_pp_01_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3358, // VMOVNTDQA Vx,Mx
+    3351, // VMOVNTDQA Vx,Mx
     0,
 };
 
@@ -12052,7 +12052,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_2a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_29_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3518, // VPCMPEQQ Vx,Hx,Wx
+    3511, // VPCMPEQQ Vx,Hx,Wx
     0,
 };
 
@@ -12071,7 +12071,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_29_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_28_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3807, // VPMULDQ Vx,Hx,Wx
+    3801, // VPMULDQ Vx,Hx,Wx
     0,
 };
 
@@ -12090,7 +12090,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_28_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_25_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3773, // VPMOVSXDQ Vqq,Wdq
+    3767, // VPMOVSXDQ Vqq,Wdq
     0,
 };
 
@@ -12106,7 +12106,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_02_opcode_25_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_25_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3772, // VPMOVSXDQ Vdq,Wq
+    3766, // VPMOVSXDQ Vdq,Wq
     0,
 };
 
@@ -12146,7 +12146,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_25_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_24_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3779, // VPMOVSXWQ Vqq,Wq
+    3773, // VPMOVSXWQ Vqq,Wq
     0,
 };
 
@@ -12162,7 +12162,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_02_opcode_24_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_24_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3778, // VPMOVSXWQ Vdq,Wd
+    3772, // VPMOVSXWQ Vdq,Wd
     0,
 };
 
@@ -12202,7 +12202,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_24_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_23_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3776, // VPMOVSXWD Vqq,Wdq
+    3770, // VPMOVSXWD Vqq,Wdq
     0,
 };
 
@@ -12218,7 +12218,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_02_opcode_23_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_23_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3775, // VPMOVSXWD Vdq,Wq
+    3769, // VPMOVSXWD Vdq,Wq
     0,
 };
 
@@ -12258,7 +12258,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_23_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_22_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3767, // VPMOVSXBQ Vqq,Wd
+    3761, // VPMOVSXBQ Vqq,Wd
     0,
 };
 
@@ -12274,7 +12274,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_02_opcode_22_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_22_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3766, // VPMOVSXBQ Vdq,Ww
+    3760, // VPMOVSXBQ Vdq,Ww
     0,
 };
 
@@ -12314,7 +12314,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_22_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_21_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3764, // VPMOVSXBD Vqq,Wq
+    3758, // VPMOVSXBD Vqq,Wq
     0,
 };
 
@@ -12330,7 +12330,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_02_opcode_21_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_21_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3763, // VPMOVSXBD Vdq,Wd
+    3757, // VPMOVSXBD Vdq,Wd
     0,
 };
 
@@ -12370,7 +12370,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_21_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_20_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3770, // VPMOVSXBW Vqq,Wdq
+    3764, // VPMOVSXBW Vqq,Wdq
     0,
 };
 
@@ -12386,7 +12386,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_02_opcode_20_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_20_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3769, // VPMOVSXBW Vdq,Wq
+    3763, // VPMOVSXBW Vdq,Wq
     0,
 };
 
@@ -12426,7 +12426,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_20_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_1e_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3446, // VPABSD Vx,Wx
+    3439, // VPABSD Vx,Wx
     0,
 };
 
@@ -12454,7 +12454,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_1e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_1d_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3449, // VPABSW Vx,Wx
+    3442, // VPABSW Vx,Wx
     0,
 };
 
@@ -12482,7 +12482,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_1d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_1c_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3444, // VPABSB Vx,Wx
+    3437, // VPABSB Vx,Wx
     0,
 };
 
@@ -12510,7 +12510,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_1c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_1a_pp_01_l_01_w_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2756, // VBROADCASTF128 Vqq,Mdq
+    2749, // VBROADCASTF128 Vqq,Mdq
     0,
 };
 
@@ -12570,7 +12570,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_1a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_19_pp_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2769, // VBROADCASTSD Vqq,Wsd
+    2762, // VBROADCASTSD Vqq,Wsd
     0,
 };
 
@@ -12608,7 +12608,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_19_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_18_pp_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2771, // VBROADCASTSS Vx,Wss
+    2764, // VBROADCASTSS Vx,Wss
     0,
 };
 
@@ -12646,7 +12646,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_18_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_17_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3967, // VPTEST Vx,Wx
+    3961, // VPTEST Vx,Wx
     0,
 };
 
@@ -12674,7 +12674,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_17_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_16_pp_01_l_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3614, // VPERMPS Vqq,Hqq,Wqq
+    3607, // VPERMPS Vqq,Hqq,Wqq
     0,
 };
 
@@ -12715,7 +12715,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_16_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_13_pp_01_l_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2838, // VCVTPH2PS Vqq,Wdq
+    2831, // VCVTPH2PS Vqq,Wdq
     0,
 };
 
@@ -12741,7 +12741,7 @@ const ND_TABLE_EX_W gVexMap_mmmmm_02_opcode_13_pp_01_l_01_w =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_13_pp_01_l_00_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2837, // VCVTPH2PS Vdq,Wq
+    2830, // VCVTPH2PS Vdq,Wq
     0,
 };
 
@@ -12791,7 +12791,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_13_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_0f_pp_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4103, // VTESTPD Vx,Wx
+    4097, // VTESTPD Vx,Wx
     0,
 };
 
@@ -12829,7 +12829,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_0f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_0e_pp_01_w_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4104, // VTESTPS Vx,Wx
+    4098, // VTESTPS Vx,Wx
     0,
 };
 
@@ -12867,7 +12867,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_0e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_0d_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3602, // VPERMILPD Vx,Hx,Wx
+    3595, // VPERMILPD Vx,Hx,Wx
     0,
 };
 
@@ -12896,7 +12896,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_0d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_0c_pp_01_w_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3606, // VPERMILPS Vx,Hx,Wx
+    3599, // VPERMILPS Vx,Hx,Wx
     0,
 };
 
@@ -12925,7 +12925,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_0c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_0b_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3809, // VPMULHRSW Vx,Hx,Wx
+    3803, // VPMULHRSW Vx,Hx,Wx
     0,
 };
 
@@ -12944,7 +12944,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_0b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_0a_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3895, // VPSIGND Vx,Hx,Wx
+    3889, // VPSIGND Vx,Hx,Wx
     0,
 };
 
@@ -12963,7 +12963,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_0a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_09_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3896, // VPSIGNW Vx,Hx,Wx
+    3890, // VPSIGNW Vx,Hx,Wx
     0,
 };
 
@@ -12982,7 +12982,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_09_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_08_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3894, // VPSIGNB Vx,Hx,Wx
+    3888, // VPSIGNB Vx,Hx,Wx
     0,
 };
 
@@ -13001,7 +13001,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_08_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_07_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3674, // VPHSUBSW Vx,Hx,Wx
+    3667, // VPHSUBSW Vx,Hx,Wx
     0,
 };
 
@@ -13020,7 +13020,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_07_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_06_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3672, // VPHSUBD Vx,Hx,Wx
+    3665, // VPHSUBD Vx,Hx,Wx
     0,
 };
 
@@ -13039,7 +13039,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_06_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_05_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3675, // VPHSUBW Vx,Hx,Wx
+    3668, // VPHSUBW Vx,Hx,Wx
     0,
 };
 
@@ -13058,7 +13058,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_05_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_04_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3708, // VPMADDUBSW Vx,Hx,Wx
+    3701, // VPMADDUBSW Vx,Hx,Wx
     0,
 };
 
@@ -13077,7 +13077,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_04_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_03_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3660, // VPHADDSW Vx,Hx,Wx
+    3653, // VPHADDSW Vx,Hx,Wx
     0,
 };
 
@@ -13096,7 +13096,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_03_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_02_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3658, // VPHADDD Vx,Hx,Wx
+    3651, // VPHADDD Vx,Hx,Wx
     0,
 };
 
@@ -13115,7 +13115,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_02_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_01_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3667, // VPHADDW Vx,Hx,Wx
+    3660, // VPHADDW Vx,Hx,Wx
     0,
 };
 
@@ -13134,7 +13134,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_02_opcode_01_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_02_opcode_00_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3886, // VPSHUFB Vx,Hx,Wx
+    3880, // VPSHUFB Vx,Hx,Wx
     0,
 };
 
@@ -13417,7 +13417,7 @@ const ND_TABLE_OPCODE gVexMap_mmmmm_02_opcode =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_fe_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3461, // VPADDD Vx,Hx,Wx
+    3454, // VPADDD Vx,Hx,Wx
     0,
 };
 
@@ -13436,7 +13436,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_fe_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_fd_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3473, // VPADDW Vx,Hx,Wx
+    3466, // VPADDW Vx,Hx,Wx
     0,
 };
 
@@ -13455,7 +13455,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_fd_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_fc_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3459, // VPADDB Vx,Hx,Wx
+    3452, // VPADDB Vx,Hx,Wx
     0,
 };
 
@@ -13474,7 +13474,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_fc_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_fb_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3954, // VPSUBQ Vx,Hx,Wx
+    3948, // VPSUBQ Vx,Hx,Wx
     0,
 };
 
@@ -13493,7 +13493,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_fb_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_fa_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3952, // VPSUBD Vx,Hx,Wx
+    3946, // VPSUBD Vx,Hx,Wx
     0,
 };
 
@@ -13512,7 +13512,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_fa_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_f9_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3964, // VPSUBW Vx,Hx,Wx
+    3958, // VPSUBW Vx,Hx,Wx
     0,
 };
 
@@ -13531,7 +13531,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_f9_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_f8_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3950, // VPSUBB Vx,Hx,Wx
+    3944, // VPSUBB Vx,Hx,Wx
     0,
 };
 
@@ -13550,7 +13550,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_f8_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_f7_pp_01_l_00_modrmmod_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3255, // VMASKMOVDQU Vdq,Udq
+    3248, // VMASKMOVDQU Vdq,Udq
     0,
 };
 
@@ -13600,7 +13600,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_f7_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_f6_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3852, // VPSADBW Vx,Hx,Wx
+    3846, // VPSADBW Vx,Hx,Wx
     0,
 };
 
@@ -13619,7 +13619,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_f6_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_f5_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3710, // VPMADDWD Vx,Hx,Wx
+    3703, // VPMADDWD Vx,Hx,Wx
     0,
 };
 
@@ -13638,7 +13638,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_f5_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_f4_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3821, // VPMULUDQ Vx,Hx,Wx
+    3815, // VPMULUDQ Vx,Hx,Wx
     0,
 };
 
@@ -13657,7 +13657,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_f4_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_f3_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3906, // VPSLLQ Vx,Hx,Wdq
+    3900, // VPSLLQ Vx,Hx,Wdq
     0,
 };
 
@@ -13676,7 +13676,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_f3_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_f2_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3900, // VPSLLD Vx,Hx,Wdq
+    3894, // VPSLLD Vx,Hx,Wdq
     0,
 };
 
@@ -13695,7 +13695,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_f2_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_f1_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3915, // VPSLLW Vx,Hx,Wdq
+    3909, // VPSLLW Vx,Hx,Wdq
     0,
 };
 
@@ -13714,7 +13714,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_f1_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_f0_pp_03_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3253, // VLDDQU Vx,Mx
+    3246, // VLDDQU Vx,Mx
     0,
 };
 
@@ -13752,7 +13752,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_f0_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_ef_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3992, // VPXOR Vx,Hx,Wx
+    3986, // VPXOR Vx,Hx,Wx
     0,
 };
 
@@ -13771,7 +13771,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_ef_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_ee_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3721, // VPMAXSW Vx,Hx,Wx
+    3714, // VPMAXSW Vx,Hx,Wx
     0,
 };
 
@@ -13790,7 +13790,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_ee_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_ed_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3467, // VPADDSW Vx,Hx,Wx
+    3460, // VPADDSW Vx,Hx,Wx
     0,
 };
 
@@ -13809,7 +13809,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_ed_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_ec_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3465, // VPADDSB Vx,Hx,Wx
+    3458, // VPADDSB Vx,Hx,Wx
     0,
 };
 
@@ -13828,7 +13828,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_ec_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_eb_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3826, // VPOR Vx,Hx,Wx
+    3820, // VPOR Vx,Hx,Wx
     0,
 };
 
@@ -13847,7 +13847,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_eb_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_ea_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3735, // VPMINSW Vx,Hx,Wx
+    3728, // VPMINSW Vx,Hx,Wx
     0,
 };
 
@@ -13866,7 +13866,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_ea_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e9_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3958, // VPSUBSW Vx,Hx,Wx
+    3952, // VPSUBSW Vx,Hx,Wx
     0,
 };
 
@@ -13885,7 +13885,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_e9_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e8_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3956, // VPSUBSB Vx,Hx,Wx
+    3950, // VPSUBSB Vx,Hx,Wx
     0,
 };
 
@@ -13904,7 +13904,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_e8_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e7_pp_01_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3356, // VMOVNTDQ Mx,Vx
+    3349, // VMOVNTDQ Mx,Vx
     0,
 };
 
@@ -13942,7 +13942,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_e7_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e6_pp_03_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2824, // VCVTPD2DQ Vdq,Wx
+    2813, // VCVTPD2DQ Vdq,Wx
     0,
 };
 
@@ -13958,7 +13958,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_e6_pp_03_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e6_pp_02_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2801, // VCVTDQ2PD Vqq,Wdq
+    2798, // VCVTDQ2PD Vqq,Wdq
     0,
 };
 
@@ -13974,7 +13974,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_e6_pp_02_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e6_pp_02_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2800, // VCVTDQ2PD Vdq,Wq
+    2797, // VCVTDQ2PD Vdq,Wq
     0,
 };
 
@@ -14002,7 +14002,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_01_opcode_e6_pp_02_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e6_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2887, // VCVTTPD2DQ Vdq,Wx
+    2880, // VCVTTPD2DQ Vdq,Wx
     0,
 };
 
@@ -14030,7 +14030,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_e6_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e5_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3813, // VPMULHW Vx,Hx,Wx
+    3807, // VPMULHW Vx,Hx,Wx
     0,
 };
 
@@ -14049,7 +14049,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_e5_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e4_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3811, // VPMULHUW Vx,Hx,Wx
+    3805, // VPMULHUW Vx,Hx,Wx
     0,
 };
 
@@ -14068,7 +14068,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_e4_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e3_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3485, // VPAVGW Vx,Hx,Wx
+    3478, // VPAVGW Vx,Hx,Wx
     0,
 };
 
@@ -14087,7 +14087,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_e3_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e2_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3919, // VPSRAD Vx,Hx,Wdq
+    3913, // VPSRAD Vx,Hx,Wdq
     0,
 };
 
@@ -14106,7 +14106,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_e2_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e1_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3929, // VPSRAW Vx,Hx,Wdq
+    3923, // VPSRAW Vx,Hx,Wdq
     0,
 };
 
@@ -14125,7 +14125,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_e1_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_e0_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3483, // VPAVGB Vx,Hx,Wx
+    3476, // VPAVGB Vx,Hx,Wx
     0,
 };
 
@@ -14144,7 +14144,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_e0_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_df_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3478, // VPANDN Vx,Hx,Wx
+    3471, // VPANDN Vx,Hx,Wx
     0,
 };
 
@@ -14163,7 +14163,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_df_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_de_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3723, // VPMAXUB Vx,Hx,Wx
+    3716, // VPMAXUB Vx,Hx,Wx
     0,
 };
 
@@ -14182,7 +14182,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_de_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_dd_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3471, // VPADDUSW Vx,Hx,Wx
+    3464, // VPADDUSW Vx,Hx,Wx
     0,
 };
 
@@ -14201,7 +14201,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_dd_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_dc_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3469, // VPADDUSB Vx,Hx,Wx
+    3462, // VPADDUSB Vx,Hx,Wx
     0,
 };
 
@@ -14220,7 +14220,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_dc_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_db_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3476, // VPAND Vx,Hx,Wx
+    3469, // VPAND Vx,Hx,Wx
     0,
 };
 
@@ -14239,7 +14239,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_db_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_da_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3737, // VPMINUB Vx,Hx,Wx
+    3730, // VPMINUB Vx,Hx,Wx
     0,
 };
 
@@ -14258,7 +14258,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_da_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_d9_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3962, // VPSUBUSW Vx,Hx,Wx
+    3956, // VPSUBUSW Vx,Hx,Wx
     0,
 };
 
@@ -14277,7 +14277,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_d9_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_d8_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3960, // VPSUBUSB Vx,Hx,Wx
+    3954, // VPSUBUSB Vx,Hx,Wx
     0,
 };
 
@@ -14296,7 +14296,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_d8_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_d7_pp_01_modrmmod_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3751, // VPMOVMSKB Gy,Ux
+    3745, // VPMOVMSKB Gy,Ux
     0,
 };
 
@@ -14334,7 +14334,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_d7_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_d6_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3370, // VMOVQ Wq,Vdq
+    3363, // VMOVQ Wq,Vdq
     0,
 };
 
@@ -14374,7 +14374,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_d6_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_d5_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3818, // VPMULLW Vx,Hx,Wx
+    3812, // VPMULLW Vx,Hx,Wx
     0,
 };
 
@@ -14393,7 +14393,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_d5_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_d4_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3463, // VPADDQ Vx,Hx,Wx
+    3456, // VPADDQ Vx,Hx,Wx
     0,
 };
 
@@ -14412,7 +14412,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_d4_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_d3_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3939, // VPSRLQ Vx,Hx,Wdq
+    3933, // VPSRLQ Vx,Hx,Wdq
     0,
 };
 
@@ -14431,7 +14431,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_d3_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_d2_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3933, // VPSRLD Vx,Hx,Wdq
+    3927, // VPSRLD Vx,Hx,Wdq
     0,
 };
 
@@ -14450,7 +14450,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_d2_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_d1_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3948, // VPSRLW Vx,Hx,Wdq
+    3942, // VPSRLW Vx,Hx,Wdq
     0,
 };
 
@@ -14469,14 +14469,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_d1_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_d0_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2727, // VADDSUBPS Vps,Hps,Wps
+    2720, // VADDSUBPS Vps,Hps,Wps
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_d0_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2726, // VADDSUBPD Vpd,Hpd,Wpd
+    2719, // VADDSUBPD Vpd,Hpd,Wpd
     0,
 };
 
@@ -14495,14 +14495,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_d0_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_c6_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4070, // VSHUFPD Vpd,Hpd,Wpd,Ib
+    4064, // VSHUFPD Vpd,Hpd,Wpd,Ib
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_c6_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4072, // VSHUFPS Vps,Hps,Wps,Ib
+    4066, // VSHUFPS Vps,Hps,Wps,Ib
     0,
 };
 
@@ -14521,7 +14521,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_c6_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_c5_pp_01_l_00_modrmmod_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3644, // VPEXTRW Gy,Udq,Ib
+    3637, // VPEXTRW Gy,Udq,Ib
     0,
 };
 
@@ -14571,14 +14571,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_c5_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_c4_pp_01_l_00_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3688, // VPINSRW Vdq,Hdq,Rd,Ib
+    3681, // VPINSRW Vdq,Hdq,Rd,Ib
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_c4_pp_01_l_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3687, // VPINSRW Vdq,Hdq,Mw,Ib
+    3680, // VPINSRW Vdq,Hdq,Mw,Ib
     0,
 };
 
@@ -14619,28 +14619,28 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_c4_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_c2_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2779, // VCMPSD Vsd,Hsd,Wsd,Ib
+    2772, // VCMPSD Vsd,Hsd,Wsd,Ib
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_c2_pp_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2782, // VCMPSS Vss,Hss,Wss,Ib
+    2775, // VCMPSS Vss,Hss,Wss,Ib
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_c2_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2774, // VCMPPD Vpd,Hpd,Wpd,Ib
+    2767, // VCMPPD Vpd,Hpd,Wpd,Ib
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_c2_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2777, // VCMPPS Vss,Hss,Wss,Ib
+    2770, // VCMPPS Vss,Hss,Wss,Ib
     0,
 };
 
@@ -14795,7 +14795,7 @@ const ND_TABLE_MODRM_REG gVexMap_mmmmm_01_opcode_ae_pp_02_modrmreg =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_ae_pp_00_modrmreg_03_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4091, // VSTMXCSR Md
+    4085, // VSTMXCSR Md
     0,
 };
 
@@ -14821,7 +14821,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_ae_pp_00_modrmreg_03_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_ae_pp_00_modrmreg_02_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3254, // VLDMXCSR Md
+    3247, // VLDMXCSR Md
     0,
 };
 
@@ -16159,7 +16159,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_90_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_7f_pp_02_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3324, // VMOVDQU Wx,Vx
+    3317, // VMOVDQU Wx,Vx
     0,
 };
 
@@ -16175,7 +16175,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_7f_pp_02_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_7f_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3318, // VMOVDQA Wx,Vx
+    3311, // VMOVDQA Wx,Vx
     0,
 };
 
@@ -16203,7 +16203,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_7f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_7e_pp_02_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3369, // VMOVQ Vdq,Wq
+    3362, // VMOVQ Vdq,Wq
     0,
 };
 
@@ -16231,7 +16231,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_01_opcode_7e_pp_02_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_7e_pp_01_l_00_wi_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3368, // VMOVQ Ey,Vq
+    3361, // VMOVQ Ey,Vq
     0,
 };
 
@@ -16247,7 +16247,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_7e_pp_01_l_00_wi_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_7e_pp_01_l_00_wi_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3311, // VMOVD Ey,Vd
+    3304, // VMOVD Ey,Vd
     0,
 };
 
@@ -16297,14 +16297,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_7e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_7d_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3238, // VHSUBPS Vps,Hps,Wps
+    3231, // VHSUBPS Vps,Hps,Wps
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_7d_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3237, // VHSUBPD Vpd,Hpd,Wpd
+    3230, // VHSUBPD Vpd,Hpd,Wpd
     0,
 };
 
@@ -16323,14 +16323,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_7d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_7c_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3236, // VHADDPS Vps,Hps,Wps
+    3229, // VHADDPS Vps,Hps,Wps
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_7c_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3235, // VHADDPD Vpd,Hpd,Wpd
+    3228, // VHADDPD Vpd,Hpd,Wpd
     0,
 };
 
@@ -16349,7 +16349,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_7c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_77_pp_00_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4125, // VZEROALL
+    4119, // VZEROALL
     0,
 };
 
@@ -16365,7 +16365,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_77_pp_00_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_77_pp_00_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4126, // VZEROUPPER
+    4120, // VZEROUPPER
     0,
 };
 
@@ -16405,7 +16405,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_77_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_76_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3516, // VPCMPEQD Vx,Hx,Wx
+    3509, // VPCMPEQD Vx,Hx,Wx
     0,
 };
 
@@ -16424,7 +16424,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_76_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_75_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3520, // VPCMPEQW Vx,Hx,Wx
+    3513, // VPCMPEQW Vx,Hx,Wx
     0,
 };
 
@@ -16443,7 +16443,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_75_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_74_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3514, // VPCMPEQB Vx,Hx,Wx
+    3507, // VPCMPEQB Vx,Hx,Wx
     0,
 };
 
@@ -16462,7 +16462,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_74_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_73_pp_01_modrmreg_07_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3902, // VPSLLDQ Hx,Ux,Ib
+    3896, // VPSLLDQ Hx,Ux,Ib
     0,
 };
 
@@ -16479,7 +16479,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_73_pp_01_modrmreg_07_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_73_pp_01_modrmreg_06_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3905, // VPSLLQ Hx,Ux,Ib
+    3899, // VPSLLQ Hx,Ux,Ib
     0,
 };
 
@@ -16496,7 +16496,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_73_pp_01_modrmreg_06_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_73_pp_01_modrmreg_03_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3935, // VPSRLDQ Hx,Ux,Ib
+    3929, // VPSRLDQ Hx,Ux,Ib
     0,
 };
 
@@ -16513,7 +16513,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_73_pp_01_modrmreg_03_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_73_pp_01_modrmreg_02_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3938, // VPSRLQ Hx,Ux,Ib
+    3932, // VPSRLQ Hx,Ux,Ib
     0,
 };
 
@@ -16558,7 +16558,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_73_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_72_pp_01_modrmreg_06_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3899, // VPSLLD Hx,Ux,Ib
+    3893, // VPSLLD Hx,Ux,Ib
     0,
 };
 
@@ -16575,7 +16575,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_72_pp_01_modrmreg_06_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_72_pp_01_modrmreg_04_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3918, // VPSRAD Hx,Ux,Ib
+    3912, // VPSRAD Hx,Ux,Ib
     0,
 };
 
@@ -16592,7 +16592,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_72_pp_01_modrmreg_04_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_72_pp_01_modrmreg_02_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3932, // VPSRLD Hx,Ux,Ib
+    3926, // VPSRLD Hx,Ux,Ib
     0,
 };
 
@@ -16637,7 +16637,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_72_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_71_pp_01_modrmreg_06_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3914, // VPSLLW Hx,Ux,Ib
+    3908, // VPSLLW Hx,Ux,Ib
     0,
 };
 
@@ -16654,7 +16654,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_71_pp_01_modrmreg_06_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_71_pp_01_modrmreg_04_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3928, // VPSRAW Hx,Ux,Ib
+    3922, // VPSRAW Hx,Ux,Ib
     0,
 };
 
@@ -16671,7 +16671,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_71_pp_01_modrmreg_04_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_71_pp_01_modrmreg_02_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3947, // VPSRLW Hx,Ux,Ib
+    3941, // VPSRLW Hx,Ux,Ib
     0,
 };
 
@@ -16716,7 +16716,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_71_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_70_pp_03_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3893, // VPSHUFLW Vx,Wx,Ib
+    3887, // VPSHUFLW Vx,Wx,Ib
     0,
 };
 
@@ -16732,7 +16732,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_70_pp_03_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_70_pp_02_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3891, // VPSHUFHW Vx,Wx,Ib
+    3885, // VPSHUFHW Vx,Wx,Ib
     0,
 };
 
@@ -16748,7 +16748,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_70_pp_02_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_70_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3889, // VPSHUFD Vx,Wx,Ib
+    3883, // VPSHUFD Vx,Wx,Ib
     0,
 };
 
@@ -16776,7 +16776,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_70_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_6f_pp_02_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3323, // VMOVDQU Vx,Wx
+    3316, // VMOVDQU Vx,Wx
     0,
 };
 
@@ -16792,7 +16792,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_6f_pp_02_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_6f_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3317, // VMOVDQA Vx,Wx
+    3310, // VMOVDQA Vx,Wx
     0,
 };
 
@@ -16820,7 +16820,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_6f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_6e_pp_01_l_00_wi_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3367, // VMOVQ Vdq,Ey
+    3360, // VMOVQ Vdq,Ey
     0,
 };
 
@@ -16836,7 +16836,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_6e_pp_01_l_00_wi_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_6e_pp_01_l_00_wi_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3310, // VMOVD Vdq,Ey
+    3303, // VMOVD Vdq,Ey
     0,
 };
 
@@ -16886,7 +16886,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_6e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_6d_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3981, // VPUNPCKHQDQ Vx,Hx,Wx
+    3975, // VPUNPCKHQDQ Vx,Hx,Wx
     0,
 };
 
@@ -16905,7 +16905,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_6d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_6c_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3989, // VPUNPCKLQDQ Vx,Hx,Wx
+    3983, // VPUNPCKLQDQ Vx,Hx,Wx
     0,
 };
 
@@ -16924,7 +16924,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_6c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_6b_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3451, // VPACKSSDW Vx,Hx,Wx
+    3444, // VPACKSSDW Vx,Hx,Wx
     0,
 };
 
@@ -16943,7 +16943,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_6b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_6a_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3979, // VPUNPCKHDQ Vx,Hx,Wx
+    3973, // VPUNPCKHDQ Vx,Hx,Wx
     0,
 };
 
@@ -16962,7 +16962,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_6a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_69_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3983, // VPUNPCKHWD Vx,Hx,Wx
+    3977, // VPUNPCKHWD Vx,Hx,Wx
     0,
 };
 
@@ -16981,7 +16981,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_69_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_68_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3977, // VPUNPCKHBW Vx,Hx,Wx
+    3971, // VPUNPCKHBW Vx,Hx,Wx
     0,
 };
 
@@ -17000,7 +17000,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_68_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_67_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3457, // VPACKUSWB Vx,Hx,Wx
+    3450, // VPACKUSWB Vx,Hx,Wx
     0,
 };
 
@@ -17019,7 +17019,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_67_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_66_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3526, // VPCMPGTD Vx,Hx,Wx
+    3519, // VPCMPGTD Vx,Hx,Wx
     0,
 };
 
@@ -17038,7 +17038,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_66_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_65_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3530, // VPCMPGTW Vx,Hx,Wx
+    3523, // VPCMPGTW Vx,Hx,Wx
     0,
 };
 
@@ -17057,7 +17057,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_65_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_64_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3524, // VPCMPGTB Vx,Hx,Wx
+    3517, // VPCMPGTB Vx,Hx,Wx
     0,
 };
 
@@ -17076,7 +17076,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_64_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_63_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3453, // VPACKSSWB Vx,Hx,Wx
+    3446, // VPACKSSWB Vx,Hx,Wx
     0,
 };
 
@@ -17095,7 +17095,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_63_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_62_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3987, // VPUNPCKLDQ Vx,Hx,Wx
+    3981, // VPUNPCKLDQ Vx,Hx,Wx
     0,
 };
 
@@ -17114,7 +17114,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_62_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_61_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3991, // VPUNPCKLWD Vx,Hx,Wx
+    3985, // VPUNPCKLWD Vx,Hx,Wx
     0,
 };
 
@@ -17133,7 +17133,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_61_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_60_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3985, // VPUNPCKLBW Vx,Hx,Wx
+    3979, // VPUNPCKLBW Vx,Hx,Wx
     0,
 };
 
@@ -17152,28 +17152,28 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_60_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5f_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3267, // VMAXSD Vsd,Hsd,Wsd
+    3260, // VMAXSD Vsd,Hsd,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5f_pp_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3270, // VMAXSS Vss,Hss,Wss
+    3263, // VMAXSS Vss,Hss,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5f_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3262, // VMAXPD Vpd,Hpd,Wpd
+    3255, // VMAXPD Vpd,Hpd,Wpd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5f_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3265, // VMAXPS Vps,Hps,Wps
+    3258, // VMAXPS Vps,Hps,Wps
     0,
 };
 
@@ -17192,28 +17192,28 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_5f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5e_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2946, // VDIVSD Vsd,Hsd,Wsd
+    2939, // VDIVSD Vsd,Hsd,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5e_pp_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2949, // VDIVSS Vss,Hss,Wss
+    2942, // VDIVSS Vss,Hss,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5e_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2941, // VDIVPD Vpd,Hpd,Wpd
+    2934, // VDIVPD Vpd,Hpd,Wpd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5e_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2944, // VDIVPS Vps,Hps,Wps
+    2937, // VDIVPS Vps,Hps,Wps
     0,
 };
 
@@ -17232,28 +17232,28 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_5e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5d_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3290, // VMINSD Vsd,Hsd,Wsd
+    3283, // VMINSD Vsd,Hsd,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5d_pp_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3293, // VMINSS Vss,Hss,Wss
+    3286, // VMINSS Vss,Hss,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5d_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3285, // VMINPD Vpd,Hpd,Wpd
+    3278, // VMINPD Vpd,Hpd,Wpd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5d_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3288, // VMINPS Vps,Hps,Wps
+    3281, // VMINPS Vps,Hps,Wps
     0,
 };
 
@@ -17272,28 +17272,28 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_5d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5c_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4099, // VSUBSD Vsd,Hsd,Wsd
+    4093, // VSUBSD Vsd,Hsd,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5c_pp_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4102, // VSUBSS Vss,Hss,Wss
+    4096, // VSUBSS Vss,Hss,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5c_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4094, // VSUBPD Vpd,Hpd,Wpd
+    4088, // VSUBPD Vpd,Hpd,Wpd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5c_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4097, // VSUBPS Vps,Hps,Wps
+    4091, // VSUBPS Vps,Hps,Wps
     0,
 };
 
@@ -17312,7 +17312,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_5c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5b_pp_02_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2904, // VCVTTPS2DQ Vps,Wps
+    2897, // VCVTTPS2DQ Vps,Wps
     0,
 };
 
@@ -17328,7 +17328,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_5b_pp_02_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5b_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2846, // VCVTPS2DQ Vps,Wps
+    2839, // VCVTPS2DQ Vps,Wps
     0,
 };
 
@@ -17344,7 +17344,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_5b_pp_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5b_pp_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2804, // VCVTDQ2PS Vps,Wps
+    2801, // VCVTDQ2PS Vps,Wps
     0,
 };
 
@@ -17372,21 +17372,21 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_5b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5a_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2866, // VCVTSD2SS Vss,Hx,Wsd
+    2859, // VCVTSD2SS Vss,Hx,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5a_pp_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2879, // VCVTSS2SD Vsd,Hx,Wss
+    2872, // VCVTSS2SD Vsd,Hx,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5a_pp_01_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2828, // VCVTPD2PS Vdq,Wqq
+    2817, // VCVTPD2PS Vdq,Wqq
     0,
 };
 
@@ -17402,7 +17402,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_5a_pp_01_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5a_pp_01_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2827, // VCVTPD2PS Vdq,Wdq
+    2816, // VCVTPD2PS Vdq,Wdq
     0,
 };
 
@@ -17430,7 +17430,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_01_opcode_5a_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5a_pp_00_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2851, // VCVTPS2PD Vqq,Wdq
+    2844, // VCVTPS2PD Vqq,Wdq
     0,
 };
 
@@ -17446,7 +17446,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_5a_pp_00_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_5a_pp_00_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2850, // VCVTPS2PD Vpd,Wq
+    2843, // VCVTPS2PD Vpd,Wq
     0,
 };
 
@@ -17486,28 +17486,28 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_5a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_59_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3428, // VMULSD Vsd,Hsd,Wsd
+    3421, // VMULSD Vsd,Hsd,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_59_pp_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3431, // VMULSS Vss,Hss,Wss
+    3424, // VMULSS Vss,Hss,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_59_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3423, // VMULPD Vpd,Hpd,Wpd
+    3416, // VMULPD Vpd,Hpd,Wpd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_59_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3426, // VMULPS Vps,Hps,Wps
+    3419, // VMULPS Vps,Hps,Wps
     0,
 };
 
@@ -17526,28 +17526,28 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_59_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_58_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2722, // VADDSD Vsd,Hsd,Wsd
+    2715, // VADDSD Vsd,Hsd,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_58_pp_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2725, // VADDSS Vss,Hss,Wss
+    2718, // VADDSS Vss,Hss,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_58_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2717, // VADDPD Vpd,Hpd,Wpd
+    2710, // VADDPD Vpd,Hpd,Wpd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_58_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2720, // VADDPS Vps,Hps,Wps
+    2713, // VADDPS Vps,Hps,Wps
     0,
 };
 
@@ -17566,14 +17566,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_58_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_57_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4122, // VXORPD Vpd,Hpd,Wpd
+    4116, // VXORPD Vpd,Hpd,Wpd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_57_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4124, // VXORPS Vps,Hps,Wps
+    4118, // VXORPS Vps,Hps,Wps
     0,
 };
 
@@ -17592,14 +17592,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_57_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_56_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3436, // VORPD Vpd,Hpd,Wpd
+    3429, // VORPD Vpd,Hpd,Wpd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_56_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3438, // VORPS Vps,Hps,Wps
+    3431, // VORPS Vps,Hps,Wps
     0,
 };
 
@@ -17618,14 +17618,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_56_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_55_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2741, // VANDNPD Vpd,Hpd,Wpd
+    2734, // VANDNPD Vpd,Hpd,Wpd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_55_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2743, // VANDNPS Vps,Hps,Wps
+    2736, // VANDNPS Vps,Hps,Wps
     0,
 };
 
@@ -17644,14 +17644,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_55_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_54_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2745, // VANDPD Vpd,Hpd,Wpd
+    2738, // VANDPD Vpd,Hpd,Wpd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_54_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2747, // VANDPS Vps,Hps,Wps
+    2740, // VANDPS Vps,Hps,Wps
     0,
 };
 
@@ -17670,14 +17670,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_54_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_53_pp_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4011, // VRCPSS Vss,Hss,Wss
+    4005, // VRCPSS Vss,Hss,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_53_pp_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4009, // VRCPPS Vps,Wps
+    4003, // VRCPPS Vps,Wps
     0,
 };
 
@@ -17705,14 +17705,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_53_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_52_pp_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4042, // VRSQRTSS Vss,Hss,Wss
+    4036, // VRSQRTSS Vss,Hss,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_52_pp_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4040, // VRSQRTPS Vx,Wx
+    4034, // VRSQRTPS Vx,Wx
     0,
 };
 
@@ -17740,21 +17740,21 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_52_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_51_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4087, // VSQRTSD Vsd,Hsd,Wsd
+    4081, // VSQRTSD Vsd,Hsd,Wsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_51_pp_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4090, // VSQRTSS Vss,Hss,Wss
+    4084, // VSQRTSS Vss,Hss,Wss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_51_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4082, // VSQRTPD Vx,Wx
+    4076, // VSQRTPD Vx,Wx
     0,
 };
 
@@ -17770,7 +17770,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_51_pp_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_51_pp_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4085, // VSQRTPS Vx,Wx
+    4079, // VSQRTPS Vx,Wx
     0,
 };
 
@@ -17798,7 +17798,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_51_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_50_pp_01_modrmmod_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3353, // VMOVMSKPD Gy,Ux
+    3346, // VMOVMSKPD Gy,Ux
     0,
 };
 
@@ -17824,7 +17824,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_50_pp_01_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_50_pp_00_modrmmod_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3354, // VMOVMSKPS Gy,Ux
+    3347, // VMOVMSKPS Gy,Ux
     0,
 };
 
@@ -19533,7 +19533,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_41_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_2f_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2784, // VCOMISD Vsd,Wsd
+    2777, // VCOMISD Vsd,Wsd
     0,
 };
 
@@ -19549,7 +19549,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_2f_pp_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_2f_pp_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2787, // VCOMISS Vss,Wss
+    2780, // VCOMISS Vss,Wss
     0,
 };
 
@@ -19577,7 +19577,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_2f_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_2e_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4106, // VUCOMISD Vsd,Wsd
+    4100, // VUCOMISD Vsd,Wsd
     0,
 };
 
@@ -19593,7 +19593,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_2e_pp_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_2e_pp_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4109, // VUCOMISS Vss,Wss
+    4103, // VUCOMISS Vss,Wss
     0,
 };
 
@@ -19621,7 +19621,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_2e_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_2d_pp_03_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2864, // VCVTSD2SI Gy,Wsd
+    2857, // VCVTSD2SI Gy,Wsd
     0,
 };
 
@@ -19637,7 +19637,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_2d_pp_03_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_2d_pp_02_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2882, // VCVTSS2SI Gy,Wss
+    2875, // VCVTSS2SI Gy,Wss
     0,
 };
 
@@ -19665,7 +19665,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_2d_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_2c_pp_03_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2915, // VCVTTSD2SI Gy,Wsd
+    2908, // VCVTTSD2SI Gy,Wsd
     0,
 };
 
@@ -19681,7 +19681,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_2c_pp_03_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_2c_pp_02_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2922, // VCVTTSS2SI Gy,Wss
+    2915, // VCVTTSS2SI Gy,Wss
     0,
 };
 
@@ -19709,7 +19709,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_2c_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_2b_pp_01_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3360, // VMOVNTPD Mx,Vx
+    3353, // VMOVNTPD Mx,Vx
     0,
 };
 
@@ -19735,7 +19735,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_2b_pp_01_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_2b_pp_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3362, // VMOVNTPS Mx,Vx
+    3355, // VMOVNTPS Mx,Vx
     0,
 };
 
@@ -19773,14 +19773,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_2b_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_2a_pp_03_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2874, // VCVTSI2SD Vsd,Hsd,Ey
+    2867, // VCVTSI2SD Vsd,Hsd,Ey
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_2a_pp_02_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    2877, // VCVTSI2SS Vss,Hss,Ey
+    2870, // VCVTSI2SS Vss,Hss,Ey
     0,
 };
 
@@ -19799,7 +19799,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_2a_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_29_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3301, // VMOVAPD Wx,Vx
+    3294, // VMOVAPD Wx,Vx
     0,
 };
 
@@ -19815,7 +19815,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_29_pp_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_29_pp_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3305, // VMOVAPS Wx,Vx
+    3298, // VMOVAPS Wx,Vx
     0,
 };
 
@@ -19843,7 +19843,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_29_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_28_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3300, // VMOVAPD Vx,Wx
+    3293, // VMOVAPD Vx,Wx
     0,
 };
 
@@ -19859,7 +19859,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_28_pp_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_28_pp_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3304, // VMOVAPS Vx,Wx
+    3297, // VMOVAPS Vx,Wx
     0,
 };
 
@@ -19887,7 +19887,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_28_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_17_pp_01_l_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3338, // VMOVHPD Mq,Vdq
+    3331, // VMOVHPD Mq,Vdq
     0,
 };
 
@@ -19925,7 +19925,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_01_opcode_17_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_17_pp_00_l_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3342, // VMOVHPS Mq,Vdq
+    3335, // VMOVHPS Mq,Vdq
     0,
 };
 
@@ -19975,7 +19975,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_17_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_16_pp_02_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3388, // VMOVSHDUP Vx,Wx
+    3381, // VMOVSHDUP Vx,Wx
     0,
 };
 
@@ -19991,7 +19991,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_16_pp_02_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_16_pp_01_l_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3337, // VMOVHPD Vdq,Hdq,Mq
+    3330, // VMOVHPD Vdq,Hdq,Mq
     0,
 };
 
@@ -20020,14 +20020,14 @@ const ND_TABLE_EX_L gVexMap_mmmmm_01_opcode_16_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_16_pp_00_l_00_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3344, // VMOVLHPS Vdq,Hdq,Udq
+    3337, // VMOVLHPS Vdq,Hdq,Udq
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_16_pp_00_l_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3341, // VMOVHPS Vdq,Hdq,Mq
+    3334, // VMOVHPS Vdq,Hdq,Mq
     0,
 };
 
@@ -20068,14 +20068,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_16_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_15_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4114, // VUNPCKHPD Vx,Hx,Wx
+    4108, // VUNPCKHPD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_15_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4116, // VUNPCKHPS Vx,Hx,Wx
+    4110, // VUNPCKHPS Vx,Hx,Wx
     0,
 };
 
@@ -20094,14 +20094,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_15_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_14_pp_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4118, // VUNPCKLPD Vx,Hx,Wx
+    4112, // VUNPCKLPD Vx,Hx,Wx
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_14_pp_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    4120, // VUNPCKLPS Vx,Hx,Wx
+    4114, // VUNPCKLPS Vx,Hx,Wx
     0,
 };
 
@@ -20120,7 +20120,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_14_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_13_pp_01_l_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3348, // VMOVLPD Mq,Vdq
+    3341, // VMOVLPD Mq,Vdq
     0,
 };
 
@@ -20158,7 +20158,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_01_opcode_13_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_13_pp_00_l_00_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3352, // VMOVLPS Mq,Vdq
+    3345, // VMOVLPS Mq,Vdq
     0,
 };
 
@@ -20208,7 +20208,7 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_13_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_12_pp_03_l_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3316, // VMOVDDUP Vqq,Wqq
+    3309, // VMOVDDUP Vqq,Wqq
     0,
 };
 
@@ -20224,7 +20224,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_12_pp_03_l_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_12_pp_03_l_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3315, // VMOVDDUP Vdq,Wq
+    3308, // VMOVDDUP Vdq,Wq
     0,
 };
 
@@ -20252,7 +20252,7 @@ const ND_TABLE_EX_L gVexMap_mmmmm_01_opcode_12_pp_03_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_12_pp_02_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3390, // VMOVSLDUP Vx,Wx
+    3383, // VMOVSLDUP Vx,Wx
     0,
 };
 
@@ -20268,7 +20268,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_12_pp_02_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_12_pp_01_l_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3347, // VMOVLPD Vdq,Hdq,Mq
+    3340, // VMOVLPD Vdq,Hdq,Mq
     0,
 };
 
@@ -20297,14 +20297,14 @@ const ND_TABLE_EX_L gVexMap_mmmmm_01_opcode_12_pp_01_l =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_12_pp_00_l_00_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3334, // VMOVHLPS Vdq,Hdq,Udq
+    3327, // VMOVHLPS Vdq,Hdq,Udq
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_12_pp_00_l_00_modrmmod_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3351, // VMOVLPS Vdq,Hdq,Mq
+    3344, // VMOVLPS Vdq,Hdq,Mq
     0,
 };
 
@@ -20345,14 +20345,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_12_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_11_pp_03_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3381, // VMOVSD Usd,Hsd,Vsd
+    3374, // VMOVSD Usd,Hsd,Vsd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_11_pp_03_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3382, // VMOVSD Mq,Vsd
+    3375, // VMOVSD Mq,Vsd
     0,
 };
 
@@ -20378,14 +20378,14 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_11_pp_03_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_11_pp_02_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3397, // VMOVSS Uss,Hss,Vss
+    3390, // VMOVSS Uss,Hss,Vss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_11_pp_02_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3398, // VMOVSS Md,Vss
+    3391, // VMOVSS Md,Vss
     0,
 };
 
@@ -20411,7 +20411,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_11_pp_02_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_11_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3402, // VMOVUPD Wx,Vx
+    3395, // VMOVUPD Wx,Vx
     0,
 };
 
@@ -20427,7 +20427,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_11_pp_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_11_pp_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3406, // VMOVUPS Wx,Vx
+    3399, // VMOVUPS Wx,Vx
     0,
 };
 
@@ -20455,14 +20455,14 @@ const ND_TABLE_EX_PP gVexMap_mmmmm_01_opcode_11_pp =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_10_pp_03_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3379, // VMOVSD Vdq,Hdq,Usd
+    3372, // VMOVSD Vdq,Hdq,Usd
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_10_pp_03_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3380, // VMOVSD Vdq,Mq
+    3373, // VMOVSD Vdq,Mq
     0,
 };
 
@@ -20488,14 +20488,14 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_10_pp_03_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_10_pp_02_modrmmod_01_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3395, // VMOVSS Vdq,Hdq,Uss
+    3388, // VMOVSS Vdq,Hdq,Uss
     0,
 };
 
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_10_pp_02_modrmmod_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3396, // VMOVSS Vdq,Md
+    3389, // VMOVSS Vdq,Md
     0,
 };
 
@@ -20521,7 +20521,7 @@ const ND_TABLE_MODRM_MOD gVexMap_mmmmm_01_opcode_10_pp_02_modrmmod =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_10_pp_01_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3401, // VMOVUPD Vx,Wx
+    3394, // VMOVUPD Vx,Wx
     0,
 };
 
@@ -20537,7 +20537,7 @@ const ND_TABLE_FILTER gVexMap_mmmmm_01_opcode_10_pp_01_nov =
 const ND_TABLE_INSTRUCTION gVexMap_mmmmm_01_opcode_10_pp_00_nov_00_leaf = 
 {
     ND_ILUT_INSTRUCTION,
-    3405, // VMOVUPS Vx,Wx
+    3398, // VMOVUPS Vx,Wx
     0,
 };
 

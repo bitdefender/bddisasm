@@ -16,7 +16,7 @@
 typedef void
 (*ShemuPrint)(
     char *Data,         // Data to be printed.
-    void *Context       // Optional, caller-defined, context.
+    void *AuxData       // Optional, caller-defined, context. The Context->AuxData field will be passed as this argument.
     );
 
 
@@ -233,7 +233,8 @@ typedef struct _SHEMU_CONTEXT
 
     // Optional auxiliary data, provided by the integrator. Can be NULL, or can point to integrator specific data.
     // Shemu will not use this data in any way, but callbacks that receive a SHEMU_CONTEXT pointer (such as
-    // #AccessMemory) can use it to reference integrator private information.
+    // #AccessMemory) can use it to reference integrator private information. The Log function will also receive
+    // this field as an argument - not LogContext, which is not used/deprecated.
     void                *AuxData;
 
     // If provided, will be used for tracing. Can be NULL.
@@ -247,7 +248,7 @@ typedef struct _SHEMU_CONTEXT
     // used only for accesses to memory that are not part of the Shellcode or the Stack.
     ShemuMemAccess      AccessShellcode;
 
-    // Optional context to be passed to Log. Can be NULL.
+    // Deprecated. Not used. The log function passes AuxData as an auxiliary log context information.
     void                *LogContext;
 
 } SHEMU_CONTEXT, *PSHEMU_CONTEXT;

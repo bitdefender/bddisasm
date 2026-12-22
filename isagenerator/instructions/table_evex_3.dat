@@ -151,6 +151,7 @@ VGF2P8AFFINEQB    ; Vfv{K}{z},Hfv,Wfv|B64,Ib    ;         ; evex m:3 p:1 l:x w:1
 VGF2P8AFFINEINVQB ; Vfv{K}{z},Hfv,Wfv|B64,Ib    ;         ; evex m:3 p:1 l:x w:1 0xCF /r ib         ; s:GFNI, t:GFNI, l:fv, e:E4NF, w:W|R|R|R|R
 
 # 0xD0 - 0xDF
+VPMLDSABFLYDQ     ; Vfv,Hfv,Wfv,Ib              ;         ; evex m:3 p:1 l:x w:1 0xDC /r ib         ; s:AVX10VPMLDSABFLYDQ, t:NTT, l:fv, e:E4, w:RW|R|R|R
 
 # 0xE0 - 0xEF
 

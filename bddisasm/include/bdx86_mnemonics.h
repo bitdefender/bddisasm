@@ -12,7 +12,7 @@
 
 #ifndef BDDISASM_NO_MNEMONIC
 
-#define ND_MNEMONICS_COUNT 1952
+#define ND_MNEMONICS_COUNT 1954
 
 const char *gMnemonics[ND_MNEMONICS_COUNT] = 
 {
@@ -976,6 +976,7 @@ const char *gMnemonics[ND_MNEMONICS_COUNT] =
     "UD0",
     "UD1",
     "UD2",
+    "UDB",
     "UIRET",
     "UMONITOR",
     "UMWAIT",
@@ -1048,6 +1049,10 @@ const char *gMnemonics[ND_MNEMONICS_COUNT] =
     "VCOMXSD",
     "VCOMXSH",
     "VCOMXSS",
+    "VCVT2PH2BF8",
+    "VCVT2PH2BF8S",
+    "VCVT2PH2HF8",
+    "VCVT2PH2HF8S",
     "VCVT2PS2PHX",
     "VCVTBIASPH2BF8",
     "VCVTBIASPH2BF8S",
@@ -1057,10 +1062,6 @@ const char *gMnemonics[ND_MNEMONICS_COUNT] =
     "VCVTDQ2PH",
     "VCVTDQ2PS",
     "VCVTHF82PH",
-    "VCVTNE2PH2BF8",
-    "VCVTNE2PH2BF8S",
-    "VCVTNE2PH2HF8",
-    "VCVTNE2PH2HF8S",
     "VCVTNE2PS2BF16",
     "VCVTNEBF162IBS",
     "VCVTNEBF162IUBS",
@@ -1068,10 +1069,6 @@ const char *gMnemonics[ND_MNEMONICS_COUNT] =
     "VCVTNEEPH2PS",
     "VCVTNEOBF162PS",
     "VCVTNEOPH2PS",
-    "VCVTNEPH2BF8",
-    "VCVTNEPH2BF8S",
-    "VCVTNEPH2HF8",
-    "VCVTNEPH2HF8S",
     "VCVTNEPS2BF16",
     "VCVTPD2DQ",
     "VCVTPD2PH",
@@ -1079,7 +1076,11 @@ const char *gMnemonics[ND_MNEMONICS_COUNT] =
     "VCVTPD2QQ",
     "VCVTPD2UDQ",
     "VCVTPD2UQQ",
+    "VCVTPH2BF8",
+    "VCVTPH2BF8S",
     "VCVTPH2DQ",
+    "VCVTPH2HF8",
+    "VCVTPH2HF8S",
     "VCVTPH2IBS",
     "VCVTPH2IUBS",
     "VCVTPH2PD",
@@ -1665,6 +1666,7 @@ const char *gMnemonics[ND_MNEMONICS_COUNT] =
     "VPMINUD",
     "VPMINUQ",
     "VPMINUW",
+    "VPMLDSABFLYDQ",
     "VPMOVB2M",
     "VPMOVD2M",
     "VPMOVDB",

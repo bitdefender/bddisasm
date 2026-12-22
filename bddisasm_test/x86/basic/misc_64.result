@@ -275,11 +275,9 @@
         Operand: 0, Acc:  -W,  Type:   Register, Size:  1, RawSize:  1, Encoding: S, RegType:  General Purpose, RegSize:  1, RegId: 4, RegCount: 1
         Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
-0000000000000017 d6                              SALC
+0000000000000017 d6                              UDB
         DSIZE: 32, ASIZE: 64, VLEN: -
-        ISA Set: I86, Ins cat: FLAGOP, CET tracked: no
-        FLAGS access
-                CF: t, 
+        ISA Set: LONGMODE, Ins cat: MISC, CET tracked: no
         Valid modes
                 R0: yes, R1: yes, R2: yes, R3: yes
                 Real: yes, V8086: yes, Prot: yes, Compat: yes, Long: yes
@@ -289,8 +287,6 @@
                 REP: no, REPcc: no, LOCK: no
                 HLE: no, XACQUIRE only: no, XRELEASE only: no
                 BND: no, BHINT: no, DNT: no
-        Operand: 0, Acc:  -W,  Type:   Register, Size:  1, RawSize:  1, Encoding: S, RegType:  General Purpose, RegSize:  1, RegId: 0, RegCount: 1
-        Operand: 1, Acc:  R-,  Type:   Register, Size:  4, RawSize:  4, Encoding: S, RegType:            Flags, RegSize:  4, RegId: 0, RegCount: 1
 
 0000000000000018 66678d03                        LEA       ax, [ebx]
         DSIZE: 16, ASIZE: 32, VLEN: -

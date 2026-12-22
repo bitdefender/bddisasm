@@ -19,7 +19,7 @@
     
     sahf
     lahf
-    salc
+    db 0xD6     ; UDB
     
     lea     ax, [ebx]
     lea     eax, [ebx]
