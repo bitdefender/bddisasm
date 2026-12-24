@@ -1191,8 +1191,8 @@ ShemuX86GetOperandValue(
         // global system information, it may host shellcodes, and is hard-coded at this address. We
         // only consider accesses to some SUD fields, in order to avoid false-positives.
         if ((gla >= 0x7FFE02D4 && gla < 0x7FFE02D5) || // KdDebuggerEnabled 
-            (gla >= 0x7FFE0308 && gla < 0x7FFE1310) || // SystemCall
-            (gla >= 0x7FFE0330 && gla < 0x7FFE1338))   // Cookie
+            (gla >= 0x7FFE0308 && gla < 0x7FFE0310) || // SystemCall
+            (gla >= 0x7FFE0330 && gla < 0x7FFE0338))   // Cookie
         {
             Context->Flags |= SHEMU_FLAG_SUD_ACCESS;
         }

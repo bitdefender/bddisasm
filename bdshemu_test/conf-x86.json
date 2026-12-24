@@ -161,6 +161,20 @@
         "command": "shemu"
     },
     {
+        "f_source": "x86/basic/test_32_sud03.asm",
+        "f_result": "x86/basic/test_32_sud03.result",
+        "f_test": "x86/basic/test_32_sud03.test",
+        "options": "-b32 -skipdecoded",
+        "command": "shemu"
+    },
+    {
+        "f_source": "x86/basic/test_32_sud04.asm",
+        "f_result": "x86/basic/test_32_sud04.result",
+        "f_test": "x86/basic/test_32_sud04.test",
+        "options": "-b32 -skipdecoded",
+        "command": "shemu"
+    },
+    {
         "f_source": "x86/basic/test_32_sys01.asm",
         "f_result": "x86/basic/test_32_sys01.result",
         "f_test": "x86/basic/test_32_sys01.test",

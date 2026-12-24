@@ -373,7 +373,7 @@ typedef enum SHEMU_FLAG_ID
 // will set this flag:
 // 1. KdDebuggerEnabled (offset 0x2D4)
 // 2. SystemCall (offset 0x308)
-// 3. Cookie (offset 0x300)
+// 3. Cookie (offset 0x330)
 #define SHEMU_FLAG_SUD_ACCESS                   SHEMU_FLAG(shemuFlagIdSudAccess)
 
 
