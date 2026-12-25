@@ -58,7 +58,7 @@
 #define ShemuShellBmpStateCheck(Context, Start, Count, Flags)    \
     ShemuBmpStateCheck(SHELLBMP(Context), SHELLBMP_SIZE(Context), Start, Count, Flags)
 
-#define ShemuStackBmpStateSet(Contxt, Start, Count, Flags)      \
+#define ShemuStackBmpStateSet(Context, Start, Count, Flags)     \
     ShemuBmpStateUpdate(STACKBMP(Context), STACKBMP_SIZE(Context), Start, Count, Flags, ND_FALSE)
 
 #define ShemuStackBmpStateClear(Context, Start, Count, Flags)   \
