@@ -56,12 +56,12 @@ typedef struct _DISASM_OPTIONS
     bool            Print;              // Print instruction disassembly, if true.
     uint8_t         Mode;               // Mode - 16, 32 or 64-bit mode.
     uint8_t         Ring;               // Ring - 0, 1, 2 or 3.
-    uint8_t         Vendor;             // Preffered vendor.
+    uint8_t         Vendor;             // Preferred vendor.
     uint32_t        Feature;            // Used features.
     char            *FileName;          // Input file, if any.
     char            *OutputName;        // Decoded code output file, if any.
     size_t          ShemuRegs[ND_MAX_GPR_REGS];
-    bool            UseShemuRegs;       // If truue, the registers in ShemuRegs will be used for shemu input.
+    bool            UseShemuRegs;       // If true, the registers in ShemuRegs will be used for shemu input.
     bool            BypassSelfWrites;   // If true, shemu emulation will ignore self-modifications made by the shellcode.
     bool            SkipWriteDecoded;   // If true, shemu emulation will no longer write the decoded file.
 
